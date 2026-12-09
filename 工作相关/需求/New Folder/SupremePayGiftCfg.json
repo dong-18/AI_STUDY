@@ -1,0 +1,13 @@
+{
+"SupremePayGiftCfg":
+[
+{"id":"1","pid":"1","itemId":"1990","amount":"6","packageId":"320019920"},
+{"id":"2","pid":"1","itemId":"1991","amount":"68","packageId":"320019921"},
+{"id":"3","pid":"1","itemId":"1992","amount":"128","packageId":"320019922"},
+{"id":"4","pid":"1","itemId":"1993","amount":"198","packageId":"320019923"},
+{"id":"5","pid":"1","itemId":"1994","amount":"328","packageId":"320019924"},
+{"id":"6","pid":"1","itemId":"1995","amount":"648","packageId":"320019925"}
+]
+}
+
+

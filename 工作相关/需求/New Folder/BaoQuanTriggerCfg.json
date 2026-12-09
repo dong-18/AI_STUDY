@@ -1,0 +1,8 @@
+{
+"BaoQuanTriggerCfg":
+[
+{"channelId":"1000","index":"1","needDiamond":"6000","itemId":"100966","needTicket":"100","needPayTimes":"1","startCoinRangeList":[200000000000000,100000000000000000],"sceneIdList":[587,596,636,666]}
+]
+}
+
+

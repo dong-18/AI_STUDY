@@ -1,0 +1,9 @@
+{
+"NationDayCfg":
+[
+{"round":"1","gameExpLimit":"3000","plusPackageId":"-1","normalPackageId":"-1","weekExpLimit":"-1","drawItemId":"320012043","sceneStr":".*","giftMap":{"1705":"98-0-320019842"},"itemTransform":"60000","keyBonusMap":{"0-7":["1706-6-60-320019721","1707-30-50-320019722","1708-128-50-320019723"],"8-15":["1709-98-60-320019724","1710-168-50-320019725","1711-328-50-320019726"]},"universalStickerItemId":"320012000","stickerItemTransform":"60000","bigPackageId":"320019841","exchangeRatio":"5","stickerLimit":"99999","downRateList":[0,70,40,30],"bigAwardCount":"50","nonsuchAwardId":"1"},
+{"round":"2","gameExpLimit":"3000","plusPackageId":"-1","normalPackageId":"-1","weekExpLimit":"-1","drawItemId":"320012043","sceneStr":".*","giftMap":{"1705":"98-0-320019842"},"itemTransform":"60000","keyBonusMap":{"0-7":["1706-6-60-320019721","1707-30-50-320019722","1708-128-50-320019723"],"8-15":["1709-98-60-320019724","1710-168-50-320019725","1711-328-50-320019726"]},"universalStickerItemId":"320012000","stickerItemTransform":"60000","bigPackageId":"320019841","exchangeRatio":"5","stickerLimit":"99999","downRateList":[0,70,40,30],"bigAwardCount":"50","nonsuchAwardId":"1"}
+]
+}
+
+

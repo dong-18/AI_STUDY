@@ -1,0 +1,15 @@
+{
+"WealthyGodLuckyExchangeV2Cfg":
+[
+{"id":"1","pid":"6","awardName":"女娲-角色","gainNum":"1","packageId":"620023892","debrisNum":"8888","limitNumber":"1"},
+{"id":"2","pid":"6","awardName":"女娲-动态头像","gainNum":"1","packageId":"620023893","debrisNum":"1200","limitNumber":"1"},
+{"id":"3","pid":"6","awardName":"女娲-称号","gainNum":"1","packageId":"620023894","debrisNum":"1200","limitNumber":"1"},
+{"id":"4","pid":"6","awardName":"女娲-动态头像框","gainNum":"1","packageId":"620023895","debrisNum":"600","limitNumber":"1"},
+{"id":"5","pid":"6","awardName":"女娲-生气","gainNum":"1","packageId":"620023896","debrisNum":"1200","limitNumber":"1"},
+{"id":"6","pid":"6","awardName":"女娲-哭唧唧","gainNum":"1","packageId":"620023897","debrisNum":"1200","limitNumber":"1"},
+{"id":"7","pid":"6","awardName":"女娲-聊天框","gainNum":"1","packageId":"620023898","debrisNum":"600","limitNumber":"1"},
+{"id":"8","pid":"6","awardName":"女娲-明牌按钮","gainNum":"1","packageId":"620023899","debrisNum":"600","limitNumber":"1"}
+]
+}
+
+

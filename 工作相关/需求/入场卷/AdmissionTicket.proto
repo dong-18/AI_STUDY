@@ -1,0 +1,36 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "AdmissionTicketProto";
+import "proto/PlatEvent.proto";
+
+//14957 获得入场卷信息
+message Req_GetAdmissionTicketInfo{
+}
+
+message Rsp_GetAdmissionTicketInfo{
+  	 repeated AdmissionTicketgift_info giftsInfo = 1; //礼包信息
+	optional EAwardRet ret = 2;
+}
+message AdmissionTicketgift_info{
+	optional int32 itemId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 price= 3;//价格
+	optional int32 type= 4;//类型 1是组合类型 0单个
+	optional int32 level= 5;//特权等级
+	optional int64 moneySupply= 6;//货币量
+	optional int32 gameIndex= 7;//场次
+	optional int32 originalPrice= 8;//原来价格
+	optional int32 up= 9;//特权等级上限
+	optional int32 down= 10;//特权等级下限
+}
+//14958 使用入场卷
+message Req_SetReferralTrafficInfo{
+	optional int32 sceneId= 1;//场次id
+}
+
+message Rsp_SetReferralTrafficInfo{
+	optional EAwardRet ret = 1;
+	optional int64 num= 2;//给的指尖币数量
+}

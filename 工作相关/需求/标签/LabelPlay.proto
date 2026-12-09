@@ -1,0 +1,16 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "LabelPlayProto";
+import "proto/PlatEvent.proto";
+
+//15155 获得入场卷信息
+message Req_GetLabelPlayInfo{
+	optional string labelKey= 1;//key
+}
+
+message Rsp_GetLabelPlayInfo{
+	optional string label= 1;//标签
+	optional EAwardRet ret = 2;
+}

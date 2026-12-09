@@ -1,0 +1,8 @@
+{
+"SparrowBattleBaseCfg":
+[
+{"channelIndex":"1000","startDate":"2024-12-09 00:00:00","endDate":"2026-09-31 00:00:00","dailyRound":"100","singleRoundScore":"20","periodDayStart":"00:00:00","periodSeconds":"86400","luckyBuffDailyLimit":"5","bigProgressAwardLimit":"3","fingerCoinScoreMap":{"12000000000000000":20}}
+]
+}
+
+

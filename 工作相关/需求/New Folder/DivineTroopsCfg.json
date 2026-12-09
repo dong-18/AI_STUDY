@@ -1,0 +1,11 @@
+{
+"DivineTroopsCfg":
+[
+{"itemId":"2001","conversionRate":"20","chopId":"1301","subEffectId":"100920","downLimit":"1","divineTroopItemId":"1002001","chopItemId":"1001301","extraChopItemId":"|1301|"},
+{"itemId":"2002","conversionRate":"20","chopId":"1302","subEffectId":"100924","downLimit":"1","divineTroopItemId":"1002002","chopItemId":"1001302","extraChopItemId":"|1302|1303|1304|"},
+{"itemId":"2003","conversionRate":"20","chopId":"1305","subEffectId":"100928","downLimit":"1","divineTroopItemId":"1002003","chopItemId":"1001305","extraChopItemId":"|1305|1306|1307|"},
+{"itemId":"2004","conversionRate":"20","chopId":"1310","subEffectId":"100939","downLimit":"1","divineTroopItemId":"1002004","chopItemId":"1001310","extraChopItemId":"|1310|"}
+]
+}
+
+

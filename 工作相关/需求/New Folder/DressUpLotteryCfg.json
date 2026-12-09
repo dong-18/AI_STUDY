@@ -1,0 +1,11 @@
+{
+"DressUpLotteryCfg":
+[
+{"id":"1","channelIndex":"1000","poolID":"1","startDate":"2024-07-01 00:00:00","endDate":"2024-07-25 23:59:59","fixNeedGold":"10","dailyFreeDrawTimes":"10"},
+{"id":"2","channelIndex":"1000","poolID":"2","startDate":"2024-07-26 00:00:00","endDate":"2024-07-28 23:59:59","fixNeedGold":"10","dailyFreeDrawTimes":"10"},
+{"id":"3","channelIndex":"1000","poolID":"3","startDate":"2024-07-29 00:00:00","endDate":"2024-08-04 23:59:59","fixNeedGold":"10","dailyFreeDrawTimes":"10"},
+{"id":"4","channelIndex":"1000","poolID":"4","startDate":"2024-08-05 00:00:00","endDate":"2024-08-11 23:59:59","fixNeedGold":"10","dailyFreeDrawTimes":"10"}
+]
+}
+
+

@@ -1,0 +1,10 @@
+{
+"FoodEncyclopediaCfg":
+[
+{"round":"1","wanNengFragmentItemId":"1003264","exchangeItemId":"1003263","dayGameDropLimit":"2","gameDropWeithMap":{"1":[150,70,27,3],"2":[150,70,27,3],"3":[150,70,27,3],"4":[150,70,27,3],"5":[150,70,27,3],"6":[150,70,27,3]},"packageCardItemList":[1003267,1003268,1003269],"spePackageCardItemList":[1003270,1003271,1003272],"cardExchangeList":[620022749,620022750,620022751,620022752],"gameScoreList":[4,4,10,10,10,20],"achieveIdList":[[3028],[3029,3030,3031,3032,3034],[3035],[3036]]},
+{"round":"2","wanNengFragmentItemId":"1003264","exchangeItemId":"1003263","dayGameDropLimit":"2","gameDropWeithMap":{"1":[150,70,27,3],"2":[150,70,27,3],"3":[150,70,27,3],"4":[150,70,27,3],"5":[150,70,27,3],"6":[150,70,27,3]},"packageCardItemList":[1003267,1003268,1003269],"spePackageCardItemList":[1003270,1003271,1003272],"cardExchangeList":[620022749,620022750,620022751,620022752],"gameScoreList":[4,4,10,10,10,20],"achieveIdList":[[3028],[3029,3030,3031,3032,3034],[3035],[3036]]},
+{"round":"3","wanNengFragmentItemId":"1003264","exchangeItemId":"1003263","dayGameDropLimit":"2","gameDropWeithMap":{"1":[150,70,27,3],"2":[150,70,27,3],"3":[150,70,27,3],"4":[150,70,27,3],"5":[150,70,27,3],"6":[150,70,27,3]},"packageCardItemList":[1003267,1003268,1003269],"spePackageCardItemList":[1003270,1003271,1003272],"cardExchangeList":[620022749,620022750,620022751,620022752],"gameScoreList":[4,4,10,10,10,20],"achieveIdList":[[3028],[3029,3030,3031,3032,3034],[3035],[3036]]}
+]
+}
+
+

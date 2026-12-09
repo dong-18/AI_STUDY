@@ -1,0 +1,12 @@
+{
+"BaoQuanPoolCfg":
+[
+{"channelId":"1000","poolId":"1","needRoundList":[1,2],"sceneIdList":[587,596,636,666]},
+{"channelId":"1000","poolId":"2","needRoundList":[2,3],"sceneIdList":[587,596,636,666]},
+{"channelId":"1000","poolId":"3","needRoundList":[3,4],"sceneIdList":[587,596,636,666]},
+{"channelId":"1000","poolId":"4","needRoundList":[4,5],"sceneIdList":[587,596,636,666]},
+{"channelId":"1000","poolId":"5","needRoundList":[5,6],"sceneIdList":[587,596,636,666]}
+]
+}
+
+

@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="zh">
+<title>麻将配牌</title>
+{include file="view/include"}
+<script src="/static/js/jquery-3.3.1.min.js"></script>
+<link href="/static/css/toastr.min.css" rel="stylesheet">
+<script src="/static/js/toastr.min.js"></script>
+<script src="/static/js/vue.global.min.3.3.10.js"></script>
+<script src="/static/js/axios.js"></script>
+
+<head>
+        <style>
+                .container {
+                        padding-left: 20px;
+                }
+
+                .cardList {
+                        margin-top: 10px;
+                }
+
+                .cardContainer .numContainer {
+                        margin-left: 10px;
+                        color: red;
+                        font-size: 25px;
+                        cursor: pointer;
+                }
+
+                .cardContainer {
+                        margin-right: 30px;
+                }
+
+                .card {
+                        background-color: #eee;
+                        border: none;
+                        border-radius: 5px;
+                        box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+                        color: #333;
+                        font-weight: bold;
+                        height: 40px;
+                        padding: 5px 20px;
+                        text-align: center;
+                        text-shadow: 1px 1px #fff;
+                        margin-top: 5px;
+                        cursor: pointer;
+                        width: 95px;
+                        text-size-adjust: auto;
+                        /* 根据容器大小调整文本大小 */
+
+                }
+
+                .small-font {
+                        font-size: 12px;
+                }
+
+                .card:hover {
+                        background-color: #ccc;
+                        color: #181414;
+                }
+
+                .card:active {
+                        transform: translateY(2px);
+                }
+
+
+                input[type=radio] {
+                        height: 15px;
+                        width: 15px;
+                        cursor: pointer;
+                }
+
+                .matchList {
+                        padding-left: 20px;
+                }
+
+                .matchList .userSpan {
+                        padding-right: 10px;
+                }
+
+                .matchItem {
+                        margin-top: 20px;
+                        margin-bottom: 30px;
+                }
+
+                input {
+                        height: 20px;
+                }
+
+                input[type=radio] {
+                        height: 15px;
+                        width: 15px;
+                }
+
+                .selectedCardList {
+                        margin-top: 10px;
+                }
+
+                .selectedCardList .card {
+                        height: 30px;
+                        width: 80px;
+                        margin-bottom: 5px;
+                        margin-right: 10px;
+                        font-weight: bold;
+                }
+
+                .submit {
+                        float: right;
+                        margin-right: 300px;
+                        margin-top: 40px;
+                }
+
+                .submitButton {
+                        height: 40px;
+                        width: 80px;
+                        font: 1em sans-serif;
+                        background-color: #007bff;
+                        color: #fff;
+                        border: none;
+                        border-radius: 5px;
+                        cursor: pointer;
+                }
+
+                .btn {
+                        height: 40px;
+                        width: 80px;
+                        font: 1em sans-serif;
+                        background-color: #007bff;
+                        color: #fff;
+                        border: none;
+                        border-radius: 5px;
+                        cursor: pointer;
+                }
+
+                .bg_blue {
+                        background-color: #007bff;
+
+                }
+
+                .bg_yellow {
+                        background-color: #74b321;
+                }
+
+                .select-wrapper {
+                        display: inline-block;
+                        position: relative;
+                }
+
+                .select-wrapper:before {
+                        content: "";
+                        position: absolute;
+                        top: 50%;
+                        right: 8px;
+                        width: 0;
+                        height: 0;
+                        border-left: 6px solid transparent;
+                        border-right: 6px solid transparent;
+                        border-top: 6px solid #000;
+                        transform: translateY(-50%);
+                }
+
+                select {
+                        appearance: none;
+                        -webkit-appearance: none;
+                        background: #fff;
+                        border: 2px solid #000;
+                        border-radius: 0;
+                        padding: 8px 32px 8px 16px;
+                        font-size: 16px;
+                        font-weight: bold;
+                        color: #000;
+                        width: 100%;
+                }
+
+                select:focus {
+                        outline: none;
+                        border: 2px solid #00f;
+                }
+
+                .select-wrapper:hover select {
+                        border: 2px solid #00f;
+                }
+
+                .select-wrapper-auto {
+                        display: inline-block;
+                        width: 180px;
+                }
+
+                .numSpan {
+                        padding-left: 10px;
+                        color: red;
+                        font-size: 20px;
+                }
+        </style>
+
+        <script>
+                // 复制的方法
+                function copyText(text, callback) { // text: 要复制的内容， callback: 回调
+                        var tag = document.createElement('input');
+                        tag.setAttribute('id', 'cp_hgz_input');
+                        tag.value = text;
+                        document.getElementsByTagName('body')[0].appendChild(tag);
+                        document.getElementById('cp_hgz_input').select();
+                        document.execCommand('copy');
+                        document.getElementById('cp_hgz_input').remove();
+                        if (callback) { callback(text) }
+                }
+                toastr.options = {
+                        // toastr配置
+                        "closeButton": false, //是否显示关闭按钮
+                        "debug": false, //是否使用debug模式
+                        "progressBar": false, //是否显示进度条，当为false时候不显示；当为true时候，显示进度条，当进度条缩短到0时候，消息通知弹窗消失
+                        "positionClass": "toast-top-center",//显示的动画位置
+                        "showDuration": "400", //显示的动画时间
+                        "hideDuration": "1000", //消失的动画时间
+                        "timeOut": "2000", //展现时间
+                        "extendedTimeOut": "1000", //加长展示时间
+                        "showEasing": "swing", //显示时的动画缓冲方式
+                        "hideEasing": "linear", //消失时的动画缓冲方式
+                        "showMethod": "fadeIn", //显示时的动画方式
+                        "hideMethod": "fadeOut" //消失时的动画方式
+                }
+                $(function () {
+                        var WAN_DESC = ['零', '一万', '二万', '三万', '四万', '五万', '六万', '七万', '八万', '九万'];
+                        var TIAO_DESC = ['零', '一条', '二条', '三条', '四条', '五条', '六条', '七条', '八条', '九条', '条赖'];
+                        var BING_DESC = ['零', '一饼', '二饼', '三饼', '四饼', '五饼', '六饼', '七饼', '八饼', '九饼', '饼赖'];
+                        var FENG_DESC = ['零', '东风', '南风', '西风', '北风'];
+                        var JIAN_DESC = ['零', '中', '发', '白'];
+                        var HUA_DESC = ['零', '春', '夏', '秋', '冬', '梅', '兰', '竹', '菊'];
+                        var EG_DESC = ['', '', '', '', '', '', '', '', '', '', '', 'Half'];
+                        var X_COLOR_DESC = ['', '赤', '钻', '', '经书'];
+
+
+                        //五行麻将
+                        var WU_XING_DESC = ['', '金', '木', '水', '火', '土', '金-阳', '木-阳', '水-阳', '火-阳', '土-阳'];
+                        var GUA_DESC = ['', '阴', '阳', '乾', '坤', '震', '巽', '坎', '离', '艮', '兑'];
+                        var BING_QI_DESC = ['', '棒', '剑', '戟', '枪', '斧'];
+
+                        //12生肖
+                        var FLS_DESC = ['', '福', '禄', '寿'];
+                        var XIAO_DESC = ['', '鼠', '牛', '虎', '兔', '龙', '蛇', '马', '羊', '猴', '鸡', '狗', '猪'];
+
+
+                        //三国麻将
+                        //var QUN_XIONG_DESC = ['', '董卓', '小乔', '吕布', '貂蝉']
+                        var QUN_XIONG_DESC = ['', '董卓', '貂蝉', '吕布', '']
+                        // var WEI_DESC = ['', '曹操', '郭嘉', '张辽', '典韦']
+                        var WEI_DESC = ['', '曹操', '郭嘉', '张辽', '']
+                        // var SHU_DESC = ['', '刘备', '诸葛亮', '关羽', '张飞']
+                        var SHU_DESC = ['', '刘备', '诸葛亮', '关羽', '']
+                        // var WU_DESC = ['', '孙权', '周瑜', '吕蒙', '甘宁']
+                        var WU_DESC = ['', '孙权', '周瑜', '吕蒙', '']
+                        var XI_DESC = ['', '龙玺', '狮玺', '龟玺']
+                        var SG_BAO_DESC = ['', '宝藏']
+
+                        //西游
+                        var FO_DESC = ['', '孙悟空', '猪八戒', '沙僧', '佛赖']
+                        var SHEN_DESC = ['', '太上老君', '玉帝', '杨戬', '神赖']
+                        var MO_DESC = ['', '铁扇公主', '牛魔王', '红孩儿', '魔赖']
+                        var YAO_DESC = ['', '金角', '银角', '白骨精', '妖赖']
+                        var TANG_SENG_DESC = ['', '唐僧']
+                        var XYLAI_DESC = ['', '仙丹', '蟠桃', '人参果', '玉净瓶', '紧箍癞子', '绿丹', '黑丹', '红丹', '金丹']
+                        var XY_DICE_DESC = ['', '红骰', '紫骰', '金骰']
+
+                        // 功夫
+                        var CHEATS_DESC = ['', '绝学秘籍', '内功秘籍', '外功秘籍']
+                        var KUNGFU_DESC = ['', '拳', '掌', '腿', '指', '水', '火', '毒', '雷', '刀', '剑', '枪', '驽']
+                        var JIYUAN_DESC = ['', '缘']
+
+                        // 满汉全席
+                        var CATE_TOOL_DESC = ["", "金铲铲"];
+                        var BANQUET_CATE_DESC = ["", "鸡", "猪", "虾", "蟹", "生菜", "土豆", "豆腐", "蘑菇", "葱", "姜", "蒜", "辣椒"];
+
+                        var $cardPool = $("#cardPool")
+                        var $matchList = $("#matchList")
+                        initMatchList()
+                        // initCardList(1, WAN_DESC, 4, 0)
+                        // initCardList(2, TIAO_DESC, 4, 0)
+                        // initCardList(3, BING_DESC, 4, 0)
+
+
+                        // initCardList(4, FENG_DESC, 4, 0)
+                        // initCardList(5, JIAN_DESC, 4, 0)
+                        // initCardList(6, HUA_DESC, 1, 0)
+                        // initCardList(7, FLS_DESC, 4, 0)
+                        // initCardList(7, WU_XING_DESC, 4, 0)
+                        // initCardList(8, XIAO_DESC, 4, 0)
+                        // initCardList(9, GUA_DESC, 1, 0)
+                        // initCardList(1, WAN_DESC, 2, 1)
+                        // initCardList(2, TIAO_DESC, 2, 1)
+                        // initCardList(3, BING_DESC, 2, 1)
+                        // initCardList(1, WAN_DESC, 1, 2)
+                        // initCardList(2, TIAO_DESC, 1, 2)
+                        // initCardList(3, BING_DESC, 1, 2)
+                        // $("#num81").html(8)
+                        // $("#num83").html(8)
+
+                        //         <select>
+                        //         <option value="1">四季常春</option>
+                        //         <option value="2" selected>十二生肖</option>
+                        //         <option value="3">阴阳五行</option>
+                        //         <option value="4">三国麻将</option>
+                        //         <option value="5">日麻</option>
+                        //         <option value="6">血流红中</option>
+                        // </select>
+                        // initSiJi()
+
+                        initXiYou()
+                        $('select#playSelect').trigger('change')
+
+                        function initSiJi() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(4, FENG_DESC, 4, 0)
+                                initCardList(5, JIAN_DESC, 4, 0)
+                                initCardList(6, HUA_DESC, 1, 0)
+                        }
+
+                        function init12SX() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(7, FLS_DESC, 4, 0)
+                                initCardList(8, XIAO_DESC, 4, 0)
+                        }
+
+                        function initYingYangWuXing() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(7, WU_XING_DESC, 4, 0)
+                                initCardList(8, BING_QI_DESC, 4, 0)
+                                initCardList(9, GUA_DESC, 1, 0)
+                        }
+
+                        function initSanGuo() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(7, QUN_XIONG_DESC, 4, 0)
+                                initCardList(8, WEI_DESC, 4, 0)
+                                initCardList(9, SHU_DESC, 4, 0)
+                                initCardList(10, WU_DESC, 4, 0)
+                                initCardList(11, XI_DESC, 3, 0)
+                                initCardList(12, SG_BAO_DESC, 8, 0)
+                        }
+                        function initRiMa() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(4, FENG_DESC, 4, 0)
+                                initCardList(5, JIAN_DESC, 4, 0)
+                                initCardList(6, HUA_DESC, 1, 0)
+                                initCardList(7, EG_DESC, 4, 0)
+                                initCardList(1, WAN_DESC, 2, 1)
+                                initCardList(2, TIAO_DESC, 2, 1)
+                                initCardList(3, BING_DESC, 2, 1)
+                                $("#num81").html(8)
+                                $("#num83").html(8)
+                        }
+                        function initXueLiuHongZhong() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(5, JIAN_DESC, 4, 0)
+                                $("#num81").html(8)
+                                $("#num82").parent().remove()
+                                $("#num83").parent().remove()
+                        }
+                        function initXiYou(createJingShu) {
+                                $cardPool.empty()
+                                initCardList(2, TIAO_DESC, 14, 0)
+                                initCardList(3, BING_DESC, 14, 0)
+                                initCardList(7, FO_DESC, 14, 0)
+                                initCardList(8, SHEN_DESC, 14, 0)
+                                initCardList(9, MO_DESC, 14, 0)
+                                initCardList(10, YAO_DESC, 14, 0)
+                                initCardList(11, XYLAI_DESC, 14, 0)
+                                initCardList(12, XY_DICE_DESC, 14, 0)
+                                if (createJingShu) {
+                                        initCardList(2, TIAO_DESC, 14, 4)
+                                        initCardList(3, BING_DESC, 14, 4)
+                                        initCardList(7, FO_DESC, 14, 4)
+                                        initCardList(8, SHEN_DESC, 14, 4)
+                                        initCardList(9, MO_DESC, 14, 4)
+                                        initCardList(10, YAO_DESC, 14, 4)
+                                        initCardList(11, XYLAI_DESC, 14, 4)
+                                        initCardList(12, XY_DICE_DESC, 14, 4)
+                                }
+
+                        }
+                        function initKungFu() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(7, CHEATS_DESC, 4, 0)
+                                initCardList(8, KUNGFU_DESC, 4, 0)
+                                initCardList(9, JIYUAN_DESC, 10, 0)
+                        }
+                        function intManHan() {
+                                $cardPool.empty()
+                                initCardList(1, WAN_DESC, 4, 0)
+                                initCardList(2, TIAO_DESC, 4, 0)
+                                initCardList(3, BING_DESC, 4, 0)
+                                initCardList(7, CATE_TOOL_DESC, 9, 0)
+                                initCardList(8, BANQUET_CATE_DESC, 4, 0)
+                        }
+
+                        $('select#playSelect').change(function () {
+                                var playType = $(this).val()
+                                console.log("playType", playType)
+                                if (playType == 1) {
+                                        initSiJi()
+                                } else if (playType == 2) {
+                                        init12SX()
+                                } else if (playType == 3) {
+                                        initYingYangWuXing()
+                                } else if (playType == 4) {
+                                        initSanGuo()
+                                } else if (playType == 5) {
+                                        initRiMa()
+                                } else if (playType == 6) {
+                                        initXueLiuHongZhong()
+                                } else if (playType == 7) {
+                                        initXiYou(false)
+                                } else if (playType == 8) {
+                                        initKungFu()
+                                } else if (playType == 9) {
+                                        intManHan()
+                                } else if (playType == 10) {
+                                        initXiYou(true)
+                                }
+                                $("#showCode").text("显示代码")
+                                $("#showCode").removeClass('bg_yellow')
+                                $("#showCode").addClass('bg_blue')
+                        })
+
+
+                        function addCard($card) {
+                                let $selectedCardList = $("input[name=matchUser]:checked").parent().children(".selectedCardList")
+                                let $selectedCard = $card.clone(false)
+                                let cardText = $selectedCard.text()
+                                $selectedCard.text(cardText.split(":")[0])
+                                $selectedCard.addClass('small-font')
+                                $selectedCard.click(function () {
+                                        this.remove()
+                                        let $numContainer = $("#num" + $(this).attr("value"));
+                                        let num = parseInt($numContainer.html())
+                                        console.log($numContainer)
+                                        num++;
+                                        $numContainer.html(num)
+                                })
+                                $selectedCardList.append($selectedCard)
+                        }
+                        function initCardList(color, desc, total, x) {
+                                let cardList = document.createElement("div")
+                                cardList.className = 'cardList'
+                                for (let point = 1; point < desc.length; point++) {
+                                        let cardContainer = document.createElement("span")
+                                        cardContainer.className = "cardContainer"
+                                        let card = document.createElement("button")
+                                        card.className = "card"
+                                        let c = color;
+                                        if (x == 1 && point != 5) {
+                                                continue;
+                                        }
+                                        if (x == 2 && point != 3) {
+                                                continue;
+                                        }
+                                        if (desc[point] == '') {
+                                                continue
+                                        }
+                                        card.value = point + c * 16 + x * 1000;
+                                        card.id = 'card' + card.value
+                                        card.innerHTML = X_COLOR_DESC[x] + desc[point]
+                                        card.mulDesc = X_COLOR_DESC[x] + desc[point] + ":" + card.value
+                                        card.desc = X_COLOR_DESC[x] + desc[point]
+                                        let numContainer = document.createElement("span")
+                                        numContainer.className = "numContainer"
+                                        numContainer.innerHTML = total
+                                        numContainer.totalNum = total
+                                        numContainer.id = 'num' + card.value
+                                        cardContainer.append(card)
+                                        cardContainer.append(numContainer)
+                                        cardList.append(cardContainer)
+
+                                        card.onclick = function () {
+                                                let num = numContainer.innerHTML
+                                                let $this = $(this)
+                                                if (num > 0) {
+                                                        num--
+                                                        addCard($this)
+                                                        numContainer.innerHTML = num
+                                                }
+                                        }
+                                        numContainer.onclick = function () {
+                                                let num = this.innerHTML
+                                                if (num > 0) {
+                                                        let $card = $(this).prev().clone()
+                                                        for (let i = 0; i < num; i++) {
+                                                                addCard($card)
+                                                        }
+                                                        num = 0
+                                                }
+                                                this.innerHTML = num
+                                        }
+                                }
+                                $cardPool.append(cardList)
+                        }
+
+                        function initMatchList() {
+                                for (let i = 1; i <= 4; i++) {
+                                        let matchItem = document.createElement("div")
+                                        matchItem.className = "matchItem"
+                                        let userSpan = document.createElement("span")
+                                        userSpan.className = "userSpan"
+                                        userSpan.innerHTML = "user" + i
+                                        let userInput = document.createElement("input")
+                                        userInput.className = "userInput"
+                                        let userRadio = document.createElement("input")
+                                        userRadio.type = "radio"
+                                        userRadio.name = "matchUser"
+                                        if (i == 1) {
+                                                userRadio.checked = true
+                                        }
+
+                                        let clearButton = document.createElement("button")
+                                        clearButton.innerText = "清除"
+                                        let selectedCardList = document.createElement("div")
+                                        selectedCardList.className = "selectedCardList"
+                                        $(clearButton).click(function () {
+                                                $(selectedCardList).children().each(function () {
+                                                        $(this).trigger("click")
+                                                })
+                                        })
+                                        const observer = new MutationObserver((mutations) => {
+                                                mutations.forEach((mutation) => {
+                                                        const changedNode = mutation.target;
+                                                        let $numSpan = $(changedNode).parent().children('.numSpan')
+                                                        console.log($(changedNode).children('button').length)
+                                                        $numSpan.html($(changedNode).children('button').length)
+                                                });
+                                        });
+                                        // 配置观察器选项（可选）
+                                        const config = { attributes: false, childList: true, subtree: false };
+                                        observer.observe(selectedCardList, config);
+                                        let copyButton = document.createElement("button")
+                                        copyButton.innerText = "复制"
+                                        $(copyButton).click(function () {
+                                                var str = "";
+                                                $(selectedCardList).children().each(function () {
+                                                        str += $(this).val() + "|";
+                                                })
+                                                copyText(str, function () {
+                                                        toastr.success("复制成功！！！")
+                                                })
+                                        })
+                                        let importButton = document.createElement('button')
+                                        importButton.innerText = "导入"
+                                        $(importButton).click(function () {
+                                                let $tempButton = $(this)
+                                                //获取剪切板字符串
+                                                navigator.clipboard.readText().then(function (text) {
+                                                        if (text == "") {
+                                                                toastr.error("剪切板为空！！！")
+                                                                return
+                                                        }
+                                                        if (text.indexOf("|") == -1) {
+                                                                toastr.error("剪切板内容不合法！！！")
+                                                                return
+                                                        }
+                                                        let cardList = text.split("|")
+                                                        for (let i = 0; i < cardList.length; i++) {
+                                                                let cardValue = parseInt(cardList[i])
+                                                                let cardId = "card" + cardValue
+                                                                let $card = $("#" + cardId)
+                                                                //校验牌数量
+                                                                let $numContainer = $("#num" + cardValue)
+                                                                console.log($numContainer.html())
+                                                                let num = $numContainer.html()
+                                                                if (num <= 0) {
+                                                                        toastr.error("导入的牌数量不足！！！")
+                                                                        return
+                                                                }
+                                                                num--
+                                                                //设置checked状态
+                                                                let $userRadio = $tempButton.parent().children("input[name=matchUser]")
+                                                                $userRadio.prop("checked", true)
+                                                                $numContainer.html(num)
+                                                                addCard($card)
+                                                        }
+                                                        console.log(text)
+                                                })
+                                        })
+                                        matchItem.append(userSpan)
+                                        matchItem.append(userInput)
+                                        matchItem.append(userRadio)
+                                        matchItem.append(clearButton)
+                                        matchItem.append(copyButton)
+                                        matchItem.append(importButton)
+                                        let numSpan = document.createElement("span")
+                                        numSpan.className = 'numSpan'
+                                        matchItem.append(numSpan)
+                                        matchItem.append(selectedCardList)
+                                        $matchList.append(matchItem)
+                                }
+                        }
+                        function encodeCardStr($cards) {
+                                let cardStr = ""
+                                $cards.each(function () {
+                                        cardStr += $(this).val() + "|"
+                                })
+                                return cardStr;
+                        }
+
+                        $(".addContainerButton").click(function () {
+                                var container = $(this).next("div").clone(true)
+                                container.children(".removeContainerButton").attr('hidden', false)
+                                var p = $(this).parent();
+                                p.append(container)
+                        })
+                        $(".removeContainerButton").click(function () {
+                                var p = $(this).parent();
+                                p.remove()
+                        })
+
+                        $("#clearMatch").click(function () {
+                                let $allSelectedCardList = $(".selectedCardList")
+                                $allSelectedCardList.children().each(function () {
+                                        $(this).trigger("click")
+                                })
+                                $("#matchCard").trigger("click")
+                        });
+                        $("#matchCard").click(function () {
+                                let reqData = {}
+                                $(".matchItem").each(function () {
+                                        $cards = $(this).find(".card")
+                                        $userInput = $(this).find(".userInput")
+                                        let userId = $userInput.val().trim()
+                                        if (userId != '') {
+                                                let cardStr = encodeCardStr($cards)
+                                                reqData[userId] = cardStr
+                                        }
+                                })
+                                length = Object.keys(reqData).length
+                                let reqStr = JSON.stringify(reqData)
+                                reqStr = self.btoa(reqStr);
+                                console.log("length:", length, "reqStr:", reqStr)
+                                if (length > 0) {
+                                        $.ajax({
+                                                url: '/testCard/submitMJCard',
+                                                data: reqStr,
+                                                contentType: "application/json;charset=UTF-8",
+                                                type: "POST",
+                                                cache: false,
+                                                dataType: 'json',
+                                                success: function (rsp) {
+                                                        console.log("rsp:", rsp)
+                                                        if (rsp.code == 0) {
+                                                                toastr.success('配牌提交成功！！！')
+                                                        }
+                                                }
+                                        });
+                                } else {
+                                        toastr.error("未提交任何配牌！！！")
+                                }
+                        })
+                        $("input[name=quickEnd]").click(function () {
+                                let reqData = {};
+                                var parent = $(this).parent()
+                                let userId = parent.children(".quickEndUser").val();
+                                if (userId.trim() == '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                reqData['userId'] = userId;
+                                reqData['flag'] = $(this).val();
+                                console.log("流局:", $(this).val())
+                                let text = $(this).attr("text")
+                                $.ajax({
+                                        url: '/testCard/submitQuickEnd',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                if (rsp.code == 0) {
+                                                        toastr.success(text + "成功!!!(*^_^*)")
+                                                }
+                                        }
+                                });
+                        })
+                        $(".addCoin").click(function () {
+                                var p = $(this).parent();
+                                console.log(p.html())
+                                var addCoinUserId = p.children(".addCoinUser").val()
+                                var coin = p.children(".addCoinInput").val();
+                                if (addCoinUserId.trim() == "" || coin.trim() == "") {
+                                        toastr.error("请收入需要加豆的userid和游戏豆数量")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addCoinUserId
+                                reqData["addCoin"] = coin
+                                reqData["gameId"] = 32001
+                                $.ajax({
+                                        url: '/testCard/submitAddCoin',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加豆' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加豆太多，加豆失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addFingerCoin").click(function () {
+                                var parent = $(this).parent()
+                                var addCoinUserId = parent.children(".addFingerCoinUser").val()
+                                var coin = parent.children(".addFingerCoinInput").val();
+                                if (addCoinUserId.trim() == "" || coin.trim() == "") {
+                                        toastr.error("请收入需要加指尖币的userid和指尖币数量")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addCoinUserId
+                                reqData["addCoin"] = coin
+                                $.ajax({
+                                        url: '/testCard/submitAddFingerCoin',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加指尖币' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加指尖币太多，加币失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addGold").click(function () {
+                                var parent = $(this).parent()
+                                var addCoinUserId = parent.children(".addGoldUser").val()
+                                var coin = parent.children(".addGoldInput").val();
+                                if (addCoinUserId.trim() == "" || coin.trim() == "") {
+                                        toastr.error("请收入需要加钻石的userid和钻石数量")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addCoinUserId
+                                reqData["addGold"] = coin
+                                reqData["gameId"] = 32001
+                                $.ajax({
+                                        url: '/testCard/submitAddGold',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加钻石' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加钻石太多，加币失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addAutoGoods").click(function () {
+                                var autoGoodsUser = $("#addAutoGoodsUser").val()
+                                var autoGoodsInput = $("#addAutoGoodsInput").val();
+                                var goodsType = $("#goodsTypeSelect").val()
+                                var gameid = $("#addAutoGoodsGameid").val()
+                                if (autoGoodsUser.trim() == "" || autoGoodsInput.trim() == "" || goodsType.trim() == "") {
+                                        toastr.error("请收入需要加自定义货币的userid和数量和类型")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = autoGoodsUser
+                                reqData["addGoods"] = autoGoodsInput
+                                reqData["goodsType"] = goodsType
+                                reqData["gameid"] = gameid
+                                $.ajax({
+                                        url: '/testCard/submitAddAutoGoods',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加自定义货币' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加自定义货币太多，加币失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addLotteryCoin").click(function () {
+                                var addStarCoinUserId = $("#addLotteryCoinUser").val()
+                                var starCoin = $("#addLotteryCoinInput").val();
+                                if (addStarCoinUserId.trim() == "" || starCoin.trim() == "") {
+                                        toastr.error("请输入需要加祈愿石的userid和祈愿石数量")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addStarCoinUserId
+                                reqData["addGoods"] = starCoin
+                                $.ajax({
+                                        url: '/testCard/submitAddLotteryCoin',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加祈愿石' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加祈愿石太多，加币失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addSection").click(function () {
+                                var addSectionUserId = $("#addSectionUser").val()
+                                var sectionID = $("#addSectionInput").val();
+                                var ptVal = $("#addPTInput").val();
+                                var multiple = $("#addMultipleInput").val();
+                                if (addSectionUserId.trim == "" || sectionID.trim() == "" || ptVal.trim() == "") {
+                                        toastr.error("请收入需要加段位的userid、段位ID和PT值")
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addSectionUserId
+                                reqData["addSectionID"] = sectionID
+                                reqData["ptVal"] = ptVal
+                                reqData["multiple"] = multiple
+                                $.ajax({
+                                        url: '/testCard/submitAddSection',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加段位' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('一次加段位太多，加段位失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+                        $(".payitem").click(function () {
+                                var parent = $(this).parent()
+                                var addCoinUserId = parent.children(".payitemUser").val()
+                                var item = parent.children(".payitemInput").val();
+                                var price = parent.children(".price").val();
+                                var paydouble = parent.children(".paydouble").val();
+                                if (addCoinUserId.trim() == "" || item.trim() == "") {
+                                        toastr.error("请收入需要模擬支付发货的userid和道具ID")
+                                        return
+                                }
+                                if (paydouble.trim() == "") {
+                                        paydouble = "0";
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addCoinUserId
+                                reqData["itemid"] = item
+                                reqData["price"] = price
+                                reqData["paydouble"] = paydouble
+                                reqData["gameId"] = 32001
+                                $.ajax({
+                                        url: '/testCard/submitPayitem',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功发货' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('发货失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+                        $(document).on("click", "#showCode", function () {
+                                let show = "显示代码"
+                                let hide = "隐藏代码"
+                                if ($(this).text() == show) {
+                                        $("#cardPool .card").each(function () {
+                                                console.log($(this).get(0))
+                                                $(this).text($(this).get(0).mulDesc)
+                                                $(this).addClass('small-font')
+                                        })
+                                        $(this).text(hide)
+                                        $(this).removeClass('bg_blue')
+                                        $(this).addClass('bg_yellow')
+                                } else {
+                                        $("#cardPool .card").each(function () {
+                                                $(this).text($(this).get(0).desc)
+                                                $(this).removeClass('small-font')
+                                        })
+                                        $(this).text(show)
+                                        $(this).removeClass('bg_yellow')
+                                        $(this).addClass('bg_blue')
+                                }
+                        })
+                        $(".addRobot").click(function () {
+                                var parent = $(this).parent()
+                                var serverId = parent.children(".serverIDInput").val()
+                                var sceneId = parent.children(".sceneIDInput").val();
+                                var gameId = parent.children(".gameIDInput").val();
+                                if (sceneId.trim() == "") {
+                                        toastr.error("请输入需要加机器人的服ID和场次ID")
+                                        return
+                                }
+                                if (gameId.trim == "") {
+                                        gameId = 32001;
+                                }
+                                let reqData = {}
+                                reqData["addType"] = "AddRobot"
+                                reqData["serverId"] = serverId
+                                reqData["sceneId"] = sceneId
+                                reqData["gameId"] = gameId
+                                $.ajax({
+                                        url: '/testCard/submitRobot',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                if (rsp.code == 0) {
+                                                        toastr.success('加机器人成功' + sceneId + '！！！')
+                                                } else {
+                                                        toastr.error('加机器人失败' + sceneId + '！！！')
+                                                }
+                                        }
+                                });
+                        })
+                        $(".downRobot").click(function () {
+                                var parent = $(this).parent()
+                                var serverId = parent.children(".serverIDInput").val()
+                                var sceneId = parent.children(".sceneIDInput").val();
+                                var gameId = parent.children(".gameIDInput").val();
+                                if (sceneId.trim() == "") {
+                                        toastr.error("请输入需要下掉机器人的服ID和场次ID")
+                                        return
+                                }
+                                if (gameId.trim == "") {
+                                        gameId = 32001;
+                                }
+                                let reqData = {}
+                                reqData["addType"] = "DownRobot"
+                                reqData["serverId"] = serverId
+                                reqData["sceneId"] = sceneId
+                                reqData["gameId"] = gameId
+                                $.ajax({
+                                        url: '/testCard/submitRobot',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                if (rsp.code == 0) {
+                                                        toastr.success('下掉机器人成功' + sceneId + '！！！')
+                                                } else {
+                                                        toastr.error('下掉机器人失败' + sceneId + '！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".addItem").click(function () {
+                                var parent = $(this).parent()
+                                var addItemUserId = parent.children(".addItemUser").val()
+                                var itemID = parent.children(".addItemIDInput").val();
+                                var itemNum = parent.children(".addItemNumInput").val();
+                                var gameid = parent.children(".addItemGame").val();
+                                if (addItemUserId.trim() == "" || itemID.trim() == "" || itemNum.trim() == "") {
+                                        toastr.error("请收入需要加道具的userid，道具ID，道具数量")
+                                        return
+                                }
+                                if (gameid.trim() == "") {
+                                        gameid = 32001;
+                                }
+                                let reqData = {}
+                                reqData["userId"] = addItemUserId
+                                reqData["itemID"] = itemID
+                                reqData["itemNum"] = itemNum
+                                reqData["gameId"] = gameid
+                                $.ajax({
+                                        url: '/testCard/submitaddItem',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                let arr = rsp.code.split(' ');
+                                                let code = arr[0];
+                                                let addCoin = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success('成功加道具' + addCoin + '！！！')
+                                                } else {
+                                                        toastr.error('加道具失败/(ㄒoㄒ)/~~！！！')
+                                                }
+                                        }
+                                });
+                        })
+
+                        $(".bankerUser").click(function () {
+                                var parent = $(this).parent()
+                                let reqData = {};
+                                let userId = parent.children(".bankerUserId").val();
+                                console.log(userId);
+                                if (userId.trim() === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                reqData['userId'] = userId;
+                                reqData['flag'] = $(this).val();
+                                console.log(reqData['flag']);
+                                $.ajax({
+                                        url: '/testCard/submitBankerUser',
+                                        data: reqData,
+                                        contentType: "application/json;charset=UTF-8",
+                                        type: "Get",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp.code)
+                                                if (rsp.code === 0) {
+                                                        if (reqData['flag'] == 1) {
+                                                                toastr.success("设置庄家 " + userId + " 成功!!!(*^_^*)")
+                                                        } else {
+                                                                toastr.success("取消庄家 " + userId + " 成功!!!(*^_^*)")
+                                                        }
+
+                                                }
+                                        }
+                                });
+                        })
+                })
+        </script>
+</head>
+
+<body>
+        <div class="container">
+                <button isShow=0 class="btn" id="showCode">显示代码</button>
+                <div class="select-wrapper">
+                        <select id="playSelect">
+                                <option value="1">四季常春</option>
+                                <option value="2">十二生肖</option>
+                                <option value="3">阴阳五行</option>
+                                <option value="4">三国麻将</option>
+                                <option value="5">日麻</option>
+                                <option value="6">血流红中</option>
+                                <option value="7" selected>西游麻将</option>
+                                <option value="8">功夫麻将</option>
+                                <option value="9">满汉全席</option>
+                                <option value="10">西游麻将(含经书)</option>
+                        </select>
+                </div>
+        </div>
+        <div class="container" id="cardPool">
+        </div>
+        <div class="matchList" id="matchList">
+        </div>
+        <div class="submit">
+                <button type="button" id="matchCard" class="submitButton">提交配牌</button>
+                <button type="button" id="clearMatch" class="submitButton">清除配牌</button>
+
+        </div>
+        <!-- <button type="button" class="submit">清除配牌</button> -->
+        <!-- <button type="button" class="submit">清除配牌</button> -->
+        <!--        <div class="container" style="margin-top:120px;">
+                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                        <span>userid</span> <input class="addCoinUser">
+                        <input placeholder="游戏豆" class="addCoinInput" type="number">
+                        <button type="button" class="addCoin">设置豆</button>
+                        <button class="removeContainerButton" hidden>-</button>
+                </div>
+        </div>
+
+        <div class="container" style="margin-top:20px;">
+                <button class="addContainerButton">+</button>
+                <div class="addFingerCoinContainer">
+                        <span>userid</span> <input class="addFingerCoinUser">
+                        <input placeholder="指尖币" class="addFingerCoinInput" type="number">
+                        <button type="button" class="addFingerCoin">设置指尖币</button>
+                        <button class="removeContainerButton" hidden>-</button>
+                </div>
+
+        </div>
+
+        <div class="container" style="margin-top:20px;">
+                                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                        <span>userid</span> <input class="addGoldUser">
+                        <input placeholder="钻石" class="addGoldInput" type="number">
+                        <button type="button" class="addGold">设置钻石</button>
+                        <button class="removeContainerButton" hidden>-</button>
+                </div>
+        </div>-->
+
+
+        <!--<div class="container" style="margin-top:20px;">
+                <span>userid</span> <input id="addLotteryCoinUser">
+                <input placeholder="祈愿石" id="addLotteryCoinInput" type="number">
+                <button type="button" class="addLotteryCoin">设置祈愿石</button>
+        </div>-->
+
+        <!--<div class="container" style="margin-top:20px;">
+                <span>userid</span> <input id="addSectionUser">
+				<input placeholder="玩法" id="addMultipleInput" type="number">
+                <input placeholder="段位" id="addSectionInput" type="number">
+				<input placeholder="PT值" id="addPTInput" type="number">
+                <button type="button" class="addSection">设置段位</button>
+        </div>-->
+
+        <!--        <div class="container" style="margin-top:20px;">
+                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                        <span>userid</span> <input class="payitemUser">
+                        <input placeholder="道具ID" class="payitemInput" type="number">
+                        <input placeholder="价格" class="price" type="number" style="width: 100px;">
+                        <input placeholder="是否首充双倍(0/1)" class="paydouble" type="number" style="width: 100px;">
+                        <button type="button" class="payitem">模拟支付发货</button>
+                        <button class="removeContainerButton" hidden>-</button>
+                </div>
+        </div>-->
+
+        <!-- vue -->
+        <div id="app" class="container" style="margin-top:120px;">
+                <!--            <div class="quickEndUser" style="margin-top:20px;">
+                <div class="addCoinContainer" v-for="(item,index) in quickEndUser" :key="index">
+                <button v-if="index==0" @click="quickEndUserAddContainerClick" style="width: 30px;margin-right:5px;" >+</button>
+                <button v-else="index==0" @click="quickEndUserAddContainerClick" style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                    <span>userid</span> <input class="quickEndUser" v-model="item.user">
+                    <span @click="changeQuickEndUser(item.user, $event)">
+                        <input type="radio" :name="item.name" value="1" style="margin-left: 20px;" text="设置流局"> 设置流局
+                        <input type="radio" :name="item.name" value="2" style="margin-left: 20px;" text="设置单局流局"> 设置单局流局
+                        <input type="radio" :name="item.name" value="0" style="margin-left: 20px;" text="清除留局"> 清除流局
+                    </span>
+                    <button style="width: 30px;" class="removeContainerButton" v-if="index>0" @click="quickEndUseRemoveContainerClick(index)">-</button>
+                </div>
+            </div>
+            <div style="margin-top:20px;">
+                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                    <span>gameId:</span>
+                    <input placeholder="GameID" class="gameIDInput" value="32001" type="number">
+                    <span>sceneId:</span>
+                    <input placeholder="场次ID" class="sceneIDInput" type="number">
+                    <button type="button" class="addRobot">添加机器人</button>
+                    <button type="button" class="downRobot">下掉机器人</button>
+                    <button class="removeContainerButton" hidden>-</button>
+                </div>
+            </div>
+            <div style="margin-top:20px;">
+                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                    <span>gameid</span> <input class="addItemGame" value="32001">
+                    <span>userid</span> <input class="addItemUser">
+                    <input placeholder="道具ID" class="addItemIDInput" type="number">
+                    <input placeholder="道具数量" class="addItemNumInput" type="number">
+                    <button type="button" class="addItem">添加道具</button>
+                    <button class="removeContainerButton" hidden>-</button>
+                </div>
+            </div>
+            <div style="margin-top:20px;">
+                <button class="addContainerButton">+</button>
+                <div class="addCoinContainer">
+                    <span>userId</span> <label for="bankerUser"></label><input class="bankerUserId">
+                    <button type="button" class="bankerUser" value="0">设置庄家</button>
+                    <button type="button" class="bankerUser" value="1">取消庄家</button>
+                    <button class="removeContainerButton" hidden>-</button>
+                </div>
+            </div>
+            <div style="margin-top:20px;" hidden>
+                <span>userId</span><input type="text" ref="fillUserId"/>
+                <button type="button" @click="fillUserId">填充userId</button>
+            </div>-->
+
+                <!--            新-->
+                <div style="margin-top:20px;">
+                        <button style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                        <span>userid</span> <input type="text" ref="fillUserId">
+                        <button type="button" @click="fillUserId">一键设置userID</button>
+                </div>
+                <div class="addCoin1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.addCoin" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('addCoin')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('addCoin')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userid</span> <input v-model="item.user">
+                                <input placeholder="游戏豆" type="number" v-model="item.num">
+                                <button type="button" @click="addCoinClick(item, $event)">设置豆</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'addCoin')">-</button>
+                        </div>
+                </div>
+
+                <div class="addFinger1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.addFinger" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('addFinger')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('addFinger')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userid</span> <input class="addFingerCoinUser" v-model="item.user">
+                                <input placeholder="指尖币" class="addFingerCoinInput" type="number" v-model="item.num">
+                                <button type="button" class="addFingerCoin1"
+                                        @click="addFingerClick(item, $event)">设置指尖币</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'addFinger')">-</button>
+                        </div>
+                </div>
+
+                <div class="addGold1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.addGold" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('addGold')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('addGold')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userid</span> <input class="addGoldUser" v-model="item.user">
+                                <input placeholder="钻石" class="addGoldInput" type="number" v-model="item.num">
+                                <button type="button" class="addGold1" @click="addGoldClick(item, $event)">设置钻石</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'addGold')">-</button>
+                        </div>
+                </div>
+
+                <div class="container1" style="margin-top:20px;">
+                        <button style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                        <span>userid</span> <input id="addAutoGoodsUser">
+                        <span>gameId:</span>
+                        <input placeholder="GameID" id="addAutoGoodsGameid" value="32001" type="number">
+                        <div class="select-wrapper-auto">
+                                <select id="goodsTypeSelect" name="autoGoods"
+                                        style="padding:3px;height:26px;border-radius:2px;border-width:1px;border-color:#828188;font-size: 13px;">
+                                        <option value="61" selected>托普币（原星币）</option>
+                                        <option value="62">珊瑚石/红钻(32001)</option>
+                                        <option value="63">行动点</option>
+                                        <option value="64">金币</option>
+										<option value="65">贝壳</option>
+										<option value="66">珍珠</option>
+										<option value="67">服装币</option>
+                                </select>
+                        </div>
+                        <input placeholder="GoodsNum" id="addAutoGoodsInput" type="number">
+                        <button type="button" class="addAutoGoods">设置自定义货币</button>
+                </div>
+
+                <div class="payItem1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.payItem" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('payItem')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('payItem')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userid</span> <input class="payitemUser" v-model="item.user">
+                                <input placeholder="gameID" class="payitemGameID" type="number" v-model="item.gameId">
+                                <input placeholder="道具ID" class="payitemInput" type="number" v-model="item.itemID">
+                                <input placeholder="价格" class="price" type="number" style="width: 100px;"
+                                        v-model="item.price">
+                                <input placeholder="是否首充双倍(0/1)" class="paydouble" type="number" style="width: 100px;"
+                                        v-model="item.double">
+                                <input placeholder="客户端上报场景" class="payScene" style="width: 120px;"
+                                        v-model="item.scene">
+                                <button type="button" class="payitem1"
+                                        @click="payItemClick(item, $event)">模拟支付发货</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'payItem')">-</button>
+                        </div>
+                </div>
+                <div class="quickEndUser1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.quickEndUser" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('quickEndUser')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('quickEndUser')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userid</span> <input class="quickEndUser" v-model="item.user">
+                                <span @click="changeQuickEndUser(item.user, $event)">
+                                        <input type="radio" :name="item.name" value="1" style="margin-left: 20px;"
+                                                text="设置流局"> 设置流局
+                                        <input type="radio" :name="item.name" value="2" style="margin-left: 20px;"
+                                                text="设置单局流局"> 设置单局流局
+                                        <input type="radio" :name="item.name" value="0" style="margin-left: 20px;"
+                                                text="清除留局"> 清除流局
+                                </span>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'quickEndUser')">-</button>
+                        </div>
+                </div>
+            <div class="quickEndScene1" style="margin-top:20px;">
+                <div v-for="(item,index) in this.baseData.quickEndScene" :key="index">
+                    <button v-if="index==0" @click="addContainerClick('quickEndScene')" style="width: 30px;margin-right:5px;" >+</button>
+                    <button v-else="index==0" @click="addContainerClick('quickEndScene')" style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                    <span>场次ID</span> <input class="quickEndScene" v-model="item.sceneID">
+                    <span @click="changequickEndScene(item.sceneID, $event)">
+                        <input type="radio" :name="item.name" value="1" style="margin-left: 20px;" text="设置流局"> 设置流局
+                        <input type="radio" :name="item.name" value="0" style="margin-left: 20px;" text="清除留局"> 清除流局
+                    </span>
+                    <button style="width: 30px;" class="removeContainerButton" v-if="index>0" @click="removeContainerClick(index,'quickEndScene')">-</button>
+                </div>
+            </div>
+
+                <div class="robot1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.robot" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('robot')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('robot')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>gameId:</span>
+                                <input placeholder="GameID" class="gameIDInput" v-model="item.gameID" type="number">
+                                <span>sceneId:</span>
+                                <input placeholder="场次ID" class="sceneIDInput" v-model="item.sceneID" type="number">
+                                <button type="button" class="addRobot1"
+                                        @click="robotClick(item,'AddRobot', $event)">添加机器人</button>
+                                <button type="button" class="downRobot1"
+                                        @click="robotClick(item,'DownRobot', $event)">下掉机器人</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'robot')">-</button>
+                        </div>
+                </div>
+
+                <div class="addItem1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.addItem" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('addItem')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('addItem')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>gameid</span> <input class="addItemGame" v-model="item.gameId">
+                                <span>userid</span> <input class="addItemUser" v-model="item.user">
+                                <input placeholder="道具ID" class="addItemIDInput" type="number" v-model="item.itemID">
+                                <input placeholder="道具数量" class="addItemNumInput" type="number" v-model="item.itemNum">
+                                <button type="button" class="addItem1" @click="addItemClick(item, $event)">添加道具</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'addItem')">-</button>
+                        </div>
+                </div>
+
+                <div class="bankerUser1" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.bankerUser" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('bankerUser')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('bankerUser')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>userId</span> <input class="bankerUserId" v-model="item.user">
+                                <span>
+                                        <button type="button" class="bankerUser1" value="0"
+                                                @click="bankerUserClick(item.user,0, $event)">设置庄家</button>
+                                        <button type="button" class="bankerUser1" value="0"
+                                                @click="bankerUserClick(item.user,2, $event)">设置上家为庄家</button>
+                                        <button type="button" class="bankerUser1" value="1"
+                                                @click="bankerUserClick(item.user,1, $event)">取消庄家</button>
+                                </span>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'bankerUser')">-</button>
+                        </div>
+                </div>
+                <div style="margin-top:20px;">
+                        <span>gameId</span> <input placeholder="GameID" id="addAutoSendServerMsgGameId" value="32001"
+                                type="number" ref="resetGame1">
+                        <button style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                        <span>userid</span> <input type="text" ref="resetGame">
+                        <button type="button" @click="resetGame">一键解散对局(对局卡死点我,ps：卡死要记得把问题通知后台哦)</button>
+                </div>
+                <div class="setGameTest" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.setGameTest" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('setGameTest')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('setGameTest')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span> key：</span>
+                                <input list="key-options" v-model="item.TestKey" style="width:300px;">
+                                <datalist id="key-options">
+                                        <option value="testRandomFate"  label="玩家机缘设置"></option>
+                                        <option value="testOnlyMatchRobot"  label="仅匹配机器人"></option>
+                                        <option value="testTalentFate"  label="设置本局天赋"></option>
+                                </datalist>
+                                <span>  val：</span><input class="setGameTestVal" v-model="item.TestVal" style="width: 300px;">
+                                <span>
+                                        <button type="button" class="setGameTest" value="0"
+                                                @click="setGameTestClick(item.TestKey,item.TestVal, $event)">设置参数</button>
+                                </span>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'setGameTest')">-</button>
+                        </div>
+                </div>
+                <div class="doAchieve" style="margin-top:20px;">
+                        <div v-for="(item,index) in this.baseData.doAchieve" :key="index">
+                                <button v-if="index==0" @click="addContainerClick('doAchieve')"
+                                        style="width: 30px;margin-right:5px;">+</button>
+                                <button v-else="index==0" @click="addContainerClick('doAchieve')"
+                                        style="width: 30px;margin-right:5px;visibility: hidden;">+</button>
+                                <span>gameid</span> <input class="doAchieveGame" v-model="item.gameId">
+                                <span>userid</span> <input class="doAchieveUser" v-model="item.user">
+                                <input placeholder="成就ID1,成就ID2" class="doAchieveIDInput" v-model="item.achieveId">
+                                <input placeholder="完成次数" class="doAchieveNumInput" type="number" v-model="item.count">
+                                <button type="button" class="doAchieve"
+                                        @click="doAchieveClick(item, $event)">触发成就</button>
+                                <button style="width: 30px;" class="removeContainerButton" v-if="index>0"
+                                        @click="removeContainerClick(index,'doAchieve')">-</button>
+                        </div>
+                </div>
+
+                <div style="margin-top:20px;">
+                        <span>808服务器时间</span> <input placeholder="YYYY-MM-DD HH:mm:ss格式" id="updateServerTime"
+                                type="string" ref="updateTime">
+                        <button type="button" @click="updateTime">修改时间</button>
+                        <button type="button" @click="resetTime">恢复时间</button>
+                        <input type="hidden" ref="userName" name="userName" value="{$username}" />
+                </div>
+                <div style="margin-top:20px;">
+                        <span>构造排行榜数据</span>
+                        <input id="redisKey" placeholder="输入redisKey" type="string" ref="redisKey">
+                        <button type="button" @click="addRandomRedisKey">生成</button>
+                </div>
+                <div style="margin-top:20px;">
+                        <span>测试调用方法</span>
+                        <textarea id="ognlExpr" placeholder="输入执行的脚本" ref="ognlExpr" maxlength="5000"></textarea>
+                        <input id="serverId" placeholder="输入服务器id" type="string" ref="serverId">
+                        <button type="button" @click="execArthas">调用</button>
+                </div>
+
+
+        </div>
+
+        <!-- <div class="container" style="margin-top:20px;">
+                <span><button class="addContainerButton">+</button></span>
+                <div class="addCoinContainer">
+                        <span>userid</span> <input class="quickEndUser">
+                        <input type="radio" name="quickEnd" value="1" text="设置流局"> 设置流局
+                        <input type="radio" name="quickEnd" value="2" style="margin-left: 20px;" text="设置单局流局"> 设置单局流局
+                        <input type="radio" name="quickEnd" value="0" style="margin-left: 20px;" text="清除留局"> 清除流局
+                        <button class="removeContainerButton" hidden>-</button>
+                </div>
+        </div> -->
+
+</body>
+
+<script>
+
+        const app = Vue.createApp({
+                data() {
+                        return {
+                                baseData: {
+                                        quickEndUser: [{ name: '1', user: null }],
+                                        quickEndScene: [{name: '1', user: null}],
+                                        bankerUser: [{ name: '1', user: null }],
+                                        addItem: [{ name: '1', user: null, gameId: 32001, itemID: null, itemNum: null }],
+                                        robot: [{ name: '1', sceneID: null, gameID: 32001 }],
+                                        payItem: [{ name: '1', user: null, itemID: null, price: null, double: null }],
+                                        addGold: [{ name: '1', user: null, num: null }],
+                                        addFinger: [{ name: '1', user: null, num: null }],
+                                        addCoin: [{ name: '1', user: null, num: null }],
+                                        numDict: [
+                                                { unit: '万秭', zero: 28 },
+                                                { unit: '秭', zero: 24 },
+                                                { unit: '万垓', zero: 24 },
+                                                { unit: '垓', zero: 20 },
+                                                { unit: '万京', zero: 20 },
+                                                { unit: '京', zero: 16 },
+                                                { unit: '万兆', zero: 16 },
+                                                { unit: '兆', zero: 12 },
+                                                { unit: '万亿', zero: 12 },
+                                                { unit: '亿', zero: 8 },
+                                                { unit: '万', zero: 4 }
+                                        ],
+                                        doAchieve: [{ gameId: 32001, user: null, achieveId: null, paramNum: null, count: null }],
+                                        setGameTest: [{ TestKey: null, TestVal: null }]
+                                }
+                        };
+                },
+                methods: {
+                        //流局
+                        changeQuickEndUser(userId, event) {
+                                let flag = event.target.value;
+                                let reqData = {};
+                                if (userId == null || userId === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                reqData['userId'] = userId;
+                                reqData['flag'] = flag;
+                                this.sendAxiosMsg('/testCard/submitQuickEnd', reqData, event.target.attributes.text.value)
+                        },
+						//流局
+						changequickEndScene(sceneID, event) {
+							let flag = event.target.value;
+							let reqData = {};
+							if (sceneID == null || sceneID === '') {
+								toastr.error('sceneID必填！！！')
+								return
+							}
+							reqData['userId'] = sceneID;
+							reqData['flag'] = flag;
+							this.sendAxiosMsg('/testCard/submitQuickEndScene',reqData,event.target.attributes.text.value)
+						},
+
+                        //设置庄家
+                        bankerUserClick(userId, flag, event) {
+                                console.log(userId)
+                                console.log(flag)
+                                let reqData = {};
+                                if (userId == null || userId === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                reqData['userId'] = userId;
+                                reqData['flag'] = flag;
+                                this.sendAxiosMsg('/testCard/submitBankerUser', reqData, event.target.textContent)
+                        },
+                        //设置game_test配置
+                        setGameTestClick(key, val, event) {
+                                console.log(key)
+                                console.log(val)
+                                let reqData = {};
+                                if (key == null ) {
+                                        toastr.error('key必填！！！')
+                                        return
+                                }
+                                if (val == null || val === '') {
+                                        val = ' '; // 清除
+                                }
+                                reqData['testKey'] = key;
+                                reqData['testVal'] = val;
+                                $.ajax({
+                                        url: '/testCard/cmdSetGameTestConfig',
+                                        data: reqData,
+                                        type: "POST",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                               console.log("rsp:", rsp)
+                                                if (rsp.code == 0) {
+                                                        if(rsp.data == 1){
+                                                           toastr.success("设置成功!!!(*^_^*)")
+                                                        } else {
+                                                           toastr.success("清除成功!!!(*^_^*)")
+                                                        }
+
+                                                } else {
+                                                        toastr.error('请求异常')
+                                                }
+                                        }
+                                });
+                        },
+
+                        // 添加道具
+                        addItemClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.itemID == null || item.itemID === '') {
+                                        toastr.error('道具ID必填！！！')
+                                        return
+                                }
+                                if (item.itemNum == null || item.num === '') {
+                                        toastr.error('道具数量必填！！！')
+                                        return
+                                }
+                                if (item.gameId == null || item.gameId === '') {
+                                        toastr.error('gameId必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = item.user
+                                reqData["itemID"] = item.itemID
+                                reqData["itemNum"] = item.itemNum
+                                reqData["gameId"] = item.gameId
+                                this.sendAxiosMsg('/testCard/submitaddItem', reqData, event.target.textContent)
+                        },
+                        //触发成就
+                        doAchieveClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.gameId == null || item.gameId === '') {
+                                        toastr.error('gameId必填！！！')
+                                        return
+                                }
+                                if (item.achieveId == null || item.achieveId === '') {
+                                        toastr.error('成就Id必填！！！')
+                                        return
+                                }
+                                if (item.count == null || item.count === '') {
+                                        toastr.error('触发次数必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                let data = {}
+                                reqData["testCode"] = 4
+                                reqData["userId"] = item.user
+                                reqData["achieveId"] = item.achieveId
+                                reqData["count"] = item.count
+                                reqData["gameId"] = item.gameId
+                                data['data'] = reqData
+                                debugger
+                                this.doacheieve(data, event.target.textContent)
+                        },
+
+                        // 机器人
+                        robotClick(item, type, event) {
+                                console.log(item)
+                                if (item.sceneID == null || item.sceneID === '') {
+                                        toastr.error('sceneID必填！！！')
+                                        return
+                                }
+                                if (item.gameID == null || item.gameID === '') {
+                                        toastr.error('gameId必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["addType"] = type
+                                reqData["serverId"] = null
+                                reqData["sceneId"] = item.sceneID
+                                reqData["gameId"] = item.gameID
+                                this.sendAxiosMsg('/testCard/submitRobot', reqData, event.target.textContent)
+                        },
+
+                        //模拟发货
+                        payItemClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.itemID == null || item.itemID === '') {
+                                        toastr.error('道具ID必填！！！')
+                                        return
+                                }
+                                if (item.price == null || item.price === '') {
+                                        toastr.error('道具价格必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = item.user
+                                reqData["itemid"] = item.itemID
+                                reqData["price"] = item.price
+                                reqData["paydouble"] = item.double
+                                reqData["gameId"] = item.gameId
+                                reqData["scene"] = item.scene
+                                this.sendAxiosMsg('/testCard/submitPayitem', reqData, event.target.textContent)
+                        },
+                        //砖石
+                        addGoldClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.num == null || item.num === '') {
+                                        toastr.error('数量必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = item.user
+                                reqData["addGold"] = item.num
+                                reqData["gameId"] = 32001
+                                this.sendAxiosMsg('/testCard/submitAddGold', reqData, event.target.textContent)
+                        },
+
+                        //指尖币
+                        addFingerClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.num == null || item.num === '') {
+                                        toastr.error('数量必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = item.user
+                                reqData["addCoin"] = item.num
+                                this.sendAxiosMsg('/testCard/submitAddFingerCoin', reqData, event.target.textContent)
+                        },
+
+                        //游戏豆
+                        addCoinClick(item, event) {
+                                console.log(item)
+                                if (item.user == null || item.user === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                if (item.num == null || item.num === '') {
+                                        toastr.error('数量必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["userId"] = item.user
+                                reqData["addCoin"] = item.num
+                                reqData["gameId"] = 32001
+                                this.sendAxiosMsg('/testCard/submitAddCoin', reqData, event.target.textContent)
+                        },
+                        resetGame() {
+                                let userId = this.$refs.resetGame.value;
+                                if (userId.trim() === '') {
+                                        toastr.error('userID必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                let gameId = this.$refs.resetGame1.value;
+                                reqData["userId"] = userId
+                                reqData["sceneId"] = 627
+                                reqData["gameId"] = gameId
+                                console.log(gameId)
+                                this.sendAxiosMsg('/testCard/resetGame', reqData, "结束对局")
+                        },
+                        updateTime() {
+                                let time = this.$refs.updateTime.value;
+                                let username = this.$refs.userName.value;
+                                if (time.trim() === '') {
+                                        toastr.error('时间戳必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["time"] = time
+                                reqData["username"] = username
+
+                                const timeFormatRegex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/;
+                                if (!timeFormatRegex.test(time)) {
+                                        toastr.error('时间戳格式不对，请按照YYYY-MM-DD HH:mm:ss格式！！！')
+                                        return
+                                }
+                                this.sendAxiosPostMsg('https://10.10.1.70:3000/updateTime', reqData, "修改时间")
+                        },
+                        addRandomRedisKey() {
+                                let redisKey = this.$refs.redisKey.value;
+                                if (redisKey.trim() === '') {
+                                        toastr.error('redisKey必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["redisKey"] = redisKey
+
+                                this.sendAxiosPostMsg('https://10.10.1.70:3000/addRandomRedisData', reqData, "构建数据")
+                        },
+                        execArthas() {
+                                let ognl = this.$refs.ognlExpr.value;
+                                let serverId = this.$refs.serverId.value;
+                                if (ognl.trim() === '') {
+                                        toastr.error('执行脚本必填！！！')
+                                        return
+                                }
+                                if (serverId.trim() === '') {
+                                        toastr.error('服务器id必填！！！')
+                                        return
+                                }
+                                let reqData = {}
+                                reqData["ognl"] = ognl
+                                reqData["serverId"] = serverId
+                                this.sendAxiosPostMsg('https://10.10.1.70:3000/arthas', reqData, "执行arthas")
+                        },
+                        resetTime() {
+                                let username = this.$refs.userName.value;
+                                let reqData = {};
+                                reqData["username"] = username;
+                                this.sendAxiosPostMsg('https://10.10.1.70:3000/updateTime', reqData, "恢复时间")
+                        },
+
+                        //填充UserID
+                        fillUserId() {
+                                let userId = this.$refs.fillUserId.value;
+                                Object.keys(this.$data.baseData).forEach(key => {
+                                        let subArr = this.$data.baseData[key]
+                                        if (subArr.length === 1 && subArr[0].user == null) {
+                                                subArr[0].user = userId
+                                                subArr = [subArr[0]]
+                                        } else {
+                                                let newData = {}
+                                                //初始状态的数据
+                                                let initialData = this.$options.data().baseData[key][0]
+                                                if (initialData.hasOwnProperty("user")) {
+                                                        //只有一级属性为深拷贝
+                                                        Object.assign(newData, initialData)
+                                                        newData.name = subArr.length + 1
+                                                        newData.user = userId
+                                                        subArr.push(newData)
+                                                }
+                                        }
+                                });
+                        },
+
+                        //通用方法
+                        addContainerClick(fieldName) {
+                                let data = this.$data.baseData[fieldName]
+                                let newData = {}
+                                //初始状态的数据
+                                let initialData = this.$options.data().baseData[fieldName][0]
+                                //只有一级属性为深拷贝
+                                Object.assign(newData, initialData)
+                                newData.name = data.length + 1
+                                data.push(newData)
+                        },
+                        removeContainerClick(index, fieldName) {
+                                this.$data.baseData[fieldName].splice(index, 1)
+                        },
+                        sendAxiosPostMsg(url, reqData, tip) {
+                                axios.post(url, reqData).then(response => {
+                                        // 处理响应数据
+                                        console.log("rsp:", response.data);
+                                        if (response.data.code == 0) {
+                                                toastr.success(tip + " 成功!!!(*^_^*)")
+                                        } else if (response.data.code == -1) {
+                                                let oldUser = response.data.msg;
+                                                toastr.error(tip + "失败 " + oldUser + " 正在修改时间/(ㄒoㄒ)/~~！！！")
+                                        } else {
+                                                let arr = response.data.code.split(' ');
+                                                let code = arr[0];
+                                                let addNum = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success(tip + "添加数量为:" + addNum + " 成功!!!(*^_^*)")
+                                                } else {
+                                                        toastr.error(tip + " 失败/(ㄒoㄒ)/~~！！！")
+                                                }
+                                        }
+                                }).catch(error => {
+                                        // 处理错误
+                                        toastr.error(tip + " 失败/(ㄒoㄒ)/~~！！！")
+                                        console.error(error);
+                                });
+                        },
+                        sendAxiosMsg(url, reqData, tip) {
+                                axios.get(url, {
+                                        params: reqData,
+                                        headers: {
+                                                'Content-Type': 'application/json;charset=UTF-8',
+                                        },
+                                }).then(response => {
+                                        // 处理响应数据
+                                        console.log("rsp:", response.data);
+                                        if (response.data.code == 0) {
+                                                toastr.success(tip + " 成功!!!(*^_^*)")
+                                        } else if (response.data.code < 0) {
+                                                toastr.error(tip + " 失败/(ㄒoㄒ)/~~！！！")
+                                        } else {
+                                                let arr = response.data.code.split(' ');
+                                                let code = arr[0];
+                                                let addNum = arr[1];
+                                                if (code == 0) {
+                                                        toastr.success(tip + "添加数量为:" + addNum + " 成功!!!(*^_^*)")
+                                                } else {
+                                                        toastr.error(tip + " 失败/(ㄒoㄒ)/~~！！！")
+                                                }
+                                        }
+                                }).catch(error => {
+                                        // 处理错误
+                                        toastr.error(tip + " 失败/(ㄒoㄒ)/~~！！！")
+                                        console.error(error);
+                                });
+                        },
+                        doacheieve(data, tip) {
+                                $.ajax({
+                                        url: '/testCard/csTestApi',
+                                        data: data,
+                                        type: "POST",
+                                        cache: false,
+                                        dataType: 'json',
+                                        success: function (rsp) {
+                                                console.log("rsp:", rsp)
+                                                if (rsp.code == 0) {
+                                                        toastr.success(tip + "触发成功!!!(*^_^*)")
+                                                } else {
+                                                        toastr.error('请求异常')
+                                                }
+                                        }
+                                });
+                        }
+                },
+        });
+
+        app.mount('#app');
+</script>
+
+</html>

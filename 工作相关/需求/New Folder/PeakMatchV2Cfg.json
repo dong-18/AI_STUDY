@@ -1,0 +1,8 @@
+{
+"PeakMatchV2Cfg":
+[
+{"matchId":"1","dailyOpenTimeStrList":["00:00:00-23:59:00"],"openDayInWeekList":[0,1,2,3,4,5,6],"sceneIdList":[626],"toScoreRatio":"1","startDate":"2023-12-06 00:00:00","endDate":"2024-1-10 00:00:00"}
+]
+}
+
+

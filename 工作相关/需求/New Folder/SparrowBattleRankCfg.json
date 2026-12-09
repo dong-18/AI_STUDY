@@ -1,0 +1,15 @@
+{
+"SparrowBattleRankCfg":
+[
+{"type":"7","beforeDayPayLimitList":[0,0],"allPayLimitList":[0,0],"fingerCoinLimitList":[92233720368547750,92233720368547758],"rankLimit":"0","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"6","beforeDayPayLimitList":[0,0],"allPayLimitList":[0,0],"fingerCoinLimitList":[92233720368547750,92233720368547758],"rankLimit":"50","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"5","beforeDayPayLimitList":[0,0],"allPayLimitList":[0,0],"fingerCoinLimitList":[92233720368547750,92233720368547758],"rankLimit":"0","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"4","beforeDayPayLimitList":[161,10000000],"allPayLimitList":[100000,10000000000000],"fingerCoinLimitList":[0,0],"rankLimit":"40","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"3","beforeDayPayLimitList":[161,10000000],"allPayLimitList":[100000,10000000000000],"fingerCoinLimitList":[0,0],"rankLimit":"0","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"2","beforeDayPayLimitList":[30,160],"allPayLimitList":[100000,10000000000000],"fingerCoinLimitList":[92233720368547750,92233720368547758],"rankLimit":"50","dailyMaxBoards":"1","maxCompetitors":"0","maxWinners":"0","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"1","beforeDayPayLimitList":[30,160],"allPayLimitList":[100000,10000000000000],"fingerCoinLimitList":[0,0],"rankLimit":"0","dailyMaxBoards":"1","maxCompetitors":"1","maxWinners":"1","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}},
+{"type":"0","beforeDayPayLimitList":[0,0],"allPayLimitList":[0,0],"fingerCoinLimitList":[0,0],"rankLimit":"0","dailyMaxBoards":"1","maxCompetitors":"1","maxWinners":"1","rankAwardMap":{"1":400000162,"2":400000163,"3":400000164,"10":400000165,"30":400000166,"50":400000167}}
+]
+}
+
+

@@ -1,0 +1,11 @@
+{
+"WinPackAwardCfg":
+[
+{"index":"1","itemId":"1943","packageId":"1001943","price":"12","discount":"4","limit":"1","expireTime":"2"},
+{"index":"2","itemId":"1944","packageId":"1001944","price":"6","discount":"3","limit":"1","expireTime":"2"},
+{"index":"3","itemId":"1945","packageId":"1001945","price":"30","discount":"2","limit":"1","expireTime":"2"},
+{"index":"4","itemId":"1946","packageId":"1001946","price":"15","discount":"1","limit":"1","expireTime":"2"}
+]
+}
+
+

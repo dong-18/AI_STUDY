@@ -1,0 +1,13 @@
+{
+"GoldGetCardCfg":
+[
+{"consumeGold":"30","getRate":"0.5","cardGetRangeList":[1,5]},
+{"consumeGold":"60","getRate":"0.5","cardGetRangeList":[5,10]},
+{"consumeGold":"120","getRate":"0.5","cardGetRangeList":[10,20]},
+{"consumeGold":"300","getRate":"0.5","cardGetRangeList":[20,40]},
+{"consumeGold":"600","getRate":"0.5","cardGetRangeList":[40,80]},
+{"consumeGold":"1500","getRate":"0.5","cardGetRangeList":[80,160]}
+]
+}
+
+

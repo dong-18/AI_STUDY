@@ -1,0 +1,12 @@
+{
+"CardTableLotteryV2EWAwardCfg":
+[
+{"round":"1","lv":"1","targetNum":"2","packageId":"400000337"},
+{"round":"1","lv":"2","targetNum":"4","packageId":"400000338"},
+{"round":"1","lv":"3","targetNum":"8","packageId":"400000339"},
+{"round":"1","lv":"4","targetNum":"10","packageId":"400000340"},
+{"round":"1","lv":"5","targetNum":"12","packageId":"400000341"}
+]
+}
+
+

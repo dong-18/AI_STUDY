@@ -1,0 +1,13 @@
+{
+"KFYunChouFateCfg":
+[
+{"id":"1","yunZhouGroupID":"1","fateType1":"65","name1":"缘来加一","fateType2":"66","name2":"缘来加二","weight":"7","detailDesc1":"获得1张额外机缘牌","detailDesc2":"获得2张额外机缘牌（多于1名玩家选择时无效）"},
+{"id":"2","yunZhouGroupID":"1","fateType1":"63","name1":"序数突破","fateType2":"64","name2":"全部突破","weight":"10","detailDesc1":"倍数x2，序数牌封顶x2","detailDesc2":"倍数x10，所有牌封顶x2（多于1名玩家选择时无效）"},
+{"id":"3","yunZhouGroupID":"1","fateType1":"67","name1":"一脉","fateType2":"68","name2":"一魂一脉","weight":"3","detailDesc1":"点亮1个功夫图","detailDesc2":"点亮1个功夫图，并获得1张紫武魂（多于1名玩家选择时无效）"},
+{"id":"1","yunZhouGroupID":"2","fateType1":"65","name1":"缘来加一","fateType2":"66","name2":"缘来加二","weight":"7","detailDesc1":"获得1张额外机缘牌","detailDesc2":"获得2张额外机缘牌（多于1名玩家选择时无效）"},
+{"id":"2","yunZhouGroupID":"2","fateType1":"63","name1":"序数突破","fateType2":"64","name2":"全部突破","weight":"10","detailDesc1":"倍数x2，序数牌封顶x2","detailDesc2":"倍数x10，所有牌封顶x2（多于1名玩家选择时无效）"},
+{"id":"3","yunZhouGroupID":"2","fateType1":"67","name1":"一脉","fateType2":"68","name2":"一魂一脉","weight":"3","detailDesc1":"点亮1个功夫图","detailDesc2":"点亮1个功夫图，并获得1张紫武魂（多于1名玩家选择时无效）"}
+]
+}
+
+

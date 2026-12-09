@@ -1,0 +1,8 @@
+{
+  "CardTableCfg":
+  [
+    {"id":"0","packageID":"320012921","goldNum":"2699","discount":"20","originPrice": "3376"},
+    {"id":"1","packageID":"320012922","goldNum":"1349","discount":"20","goodsID": "100301","originPrice": "1688"},
+    {"id":"2","packageID":"320012923","goldNum":"1349","discount":"20","goodsID": "100302","originPrice": "1688"}
+  ]
+}

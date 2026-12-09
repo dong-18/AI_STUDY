@@ -1,0 +1,13 @@
+{
+"XiYouBuffCfg":
+[
+{"sceneIdList":[616],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[31],"2":[32],"3":[33],"4":[34],"7":[35],"9":[37],"10":[16],"11":[36],"13":[30],"15":[23],"17":[21],"18":[16],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"},
+{"sceneIdList":[615],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[31],"2":[32],"3":[33],"4":[34],"7":[35],"9":[37],"10":[36],"11":[15],"13":[30],"15":[23],"17":[21],"18":[16],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"},
+{"sceneIdList":[613],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[31],"2":[32],"3":[33],"4":[34],"7":[35],"9":[37],"10":[16],"11":[36],"13":[30],"15":[23],"17":[21],"18":[16],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"},
+{"sceneIdList":[794],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[40],"2":[42],"3":[33],"4":[34],"7":[35],"9":[37],"10":[16],"11":[36],"13":[30],"15":[23],"17":[21],"18":[16],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"},
+{"sceneIdList":[795],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[31],"2":[32],"3":[33],"4":[34],"7":[35],"9":[37],"10":[16],"11":[36],"13":[30],"15":[23],"17":[21],"18":[16],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"},
+{"sceneIdList":[823],"discId":"5","initWeight":"1","color":"10","zhuChangFanAdd":"2","tangSengPos":"1","randomEventBeforeHuPosWeightMap":{},"randomEventAfterHuPosWeightMap":{},"fixedEventPosMap":{},"seriesEventPosMap":{"1":[31],"2":[32],"3":[33],"4":[34],"7":[35],"9":[37],"10":[62],"11":[63],"13":[65],"15":[66],"17":[67],"18":[68],"19":[24],"20":[16]},"residentEventPosMap":{"6":26,"8":26,"12":26,"14":26,"16":26},"备注":"测试"}
+]
+}
+
+

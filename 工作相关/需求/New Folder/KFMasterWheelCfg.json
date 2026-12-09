@@ -1,0 +1,15 @@
+{
+"KFMasterWheelCfg":
+[
+{"index":"1","packageId":"1006244","weight":"10"},
+{"index":"2","packageId":"1006245","weight":"300","score":"30"},
+{"index":"3","packageId":"1006246","weight":"20"},
+{"index":"4","packageId":"1006247","weight":"200","score":"50"},
+{"index":"5","packageId":"1006248","weight":"30"},
+{"index":"6","packageId":"1006249","weight":"300","score":"30"},
+{"index":"7","packageId":"1006250","weight":"150"},
+{"index":"8","packageId":"1006251","weight":"200","score":"50"}
+]
+}
+
+

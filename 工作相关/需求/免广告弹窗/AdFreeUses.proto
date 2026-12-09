@@ -1,0 +1,25 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "AdFreeUsesProto";
+import "proto/PlatEvent.proto";
+
+//15153 获得免广信息
+message Req_GetAdFreeUsesInfo{
+}
+
+message Rsp_GetAdFreeUsesInfo{
+	optional int64 createTime= 1;//创建时间
+	optional int64 refreshTime= 2;//刷新时间
+	optional int32 num= 3;//免广次数
+	optional EAwardRet ret = 4;
+}
+//15154 使用免广
+message Req_GetAdFreeUsesReward{
+}
+message Rsp_GetAdFreeUsesReward{
+	optional int32 num= 1;//免广次数
+	optional int64 refreshTime= 2;//刷新时间
+	optional EAwardRet ret = 3;
+}

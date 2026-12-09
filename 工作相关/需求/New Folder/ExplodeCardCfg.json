@@ -1,0 +1,11 @@
+{
+"ExplodeCardCfg":
+[
+{"sceneId":"496","explodeStart":"2000000","explodeEnd":"10000000","explodeRate":"1"},
+{"sceneId":"497","explodeStart":"30000000","explodeEnd":"100000000","explodeRate":"0"},
+{"sceneId":"498","explodeStart":"100000000000","explodeEnd":"300000000000","explodeRate":"0.2"},
+{"sceneId":"499","explodeStart":"100000000000","explodeEnd":"10000000000000","explodeRate":"1"}
+]
+}
+
+

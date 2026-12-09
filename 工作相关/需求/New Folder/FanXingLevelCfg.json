@@ -1,0 +1,15 @@
+{
+  "FanXingLevelCfg":
+  [
+    {"id":"0","fanRange":[1,1],"pointRange":[1000,5300],"fanList":[],"fanID":"0"},
+    {"id":"1","fanRange":[2,2],"pointRange":[700,10600],"fanList":[],"fanID":"1"},
+    {"id":"2","fanRange":[3,3],"pointRange":[4800,11600],"fanList":[],"fanID":"2"},
+    {"id":"3","fanRange":[4,4],"pointRange":[9600,11600],"fanList":[],"fanID":"3"},
+    {"id":"4","fanRange":[3,5],"pointRange":[12000,12000],"fanList":[],"fanID":"4"},
+    {"id":"5","fanRange":[6,7],"pointRange":[18000,18000],"fanList":[],"fanID":"5"},
+    {"id":"6","fanRange":[8,10],"pointRange":[24000,24000],"fanList":[],"fanID":"6"},
+    {"id":"7","fanRange":[11,12],"pointRange":[36000,36000],"fanList":[],"fanID":"7"},
+    {"id":"8","fanRange":[13,13],"pointRange":[48000,48000],"fanList":[2136,2789],"fanID":"8"},
+    {"id":"9","fanRange":[14,14],"pointRange":[48000,48000],"fanList":[3078,2390],"fanID":"9"}
+  ]
+}

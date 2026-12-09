@@ -1,0 +1,11 @@
+{
+"GameBuff":
+[
+{"buffID":"1","triggerType":"4","awardType":"[[1,1,1]]","rate":"100","num":"68","days":"1","desc":"68元Buff"},
+{"buffID":"2","triggerType":"4","awardType":"[[1,2,2]]","rate":"100","num":"128","days":"1","desc":"128元Buff"},
+{"buffID":"3","triggerType":"4","awardType":"[[1,5,5]]","rate":"100","num":"328","days":"1","desc":"328元Buff"},
+{"buffID":"4","triggerType":"4","awardType":"[[1,10,10]]","rate":"100","num":"648","days":"1","desc":"648元Buff"}
+]
+}
+
+

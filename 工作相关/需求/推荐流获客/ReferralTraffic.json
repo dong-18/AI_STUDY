@@ -1,0 +1,22 @@
+{
+  "ReferralTraffic": [
+    {
+      "type": 1,
+      "packageId": 620023591,
+      "open": 1,
+      "desc": "获客"
+    },
+    {
+      "type": 2,
+      "packageId": 620023572,
+      "open": 1,
+      "desc": "订阅"
+    },
+    {
+      "type": 3,
+      "packageId": 620023629,
+      "open": 1,
+      "desc": "桌面引导"
+    }
+  ]
+}

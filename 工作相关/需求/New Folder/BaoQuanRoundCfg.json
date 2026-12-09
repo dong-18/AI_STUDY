@@ -1,0 +1,8 @@
+{
+"BaoQuanRoundCfg":
+[
+{"channelId":"1000","index":"1","sceneIdList":[587,596,636,666],"startCoinRangeList":[1200000000,1000000000000],"winRangeList":[200000000000000,100000000000000000],"addRound":"8","clearRoundSceneIdMap":{"1":[587,596,636],"0.5":[666]},"clearRoundStartCoinRangeList":[200000000000000,100000000000000000],"addRoundPoolIdList":[41,42,43]}
+]
+}
+
+

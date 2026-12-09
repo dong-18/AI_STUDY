@@ -1,0 +1,11 @@
+{
+	"HappyFlipCfg":[
+		{
+  		"totalFlipTimes": 5,
+  		"discountLower": 8,
+  		"discountUpper": 9.5,
+   		"single": 10,
+  		"limitSeconds": 120
+    }
+	]
+}

@@ -1,0 +1,13 @@
+{
+"PaintingDreamRightCfg":
+[
+{"id":"1","pid":"1","awardName":"兔子徽章","quality":"1","weight":"5","initProb":"5.00%","packageId":"620021494","luckyLv":"2","canReDraw":"1"},
+{"id":"2","pid":"1","awardName":"幸运值20","quality":"3","weight":"19","initProb":"19.00%","packageId":"620021495","luckyLv":"1","canReDraw":"1"},
+{"id":"3","pid":"1","awardName":"幸运值30","quality":"3","weight":"19","initProb":"19.00%","packageId":"620021496","luckyLv":"1","canReDraw":"1"},
+{"id":"4","pid":"1","awardName":"1万亿指尖币","quality":"2","weight":"19","initProb":"19.00%","packageId":"620021497","luckyLv":"0","canReDraw":"1"},
+{"id":"5","pid":"1","awardName":"2000亿指尖币","quality":"3","weight":"19","initProb":"19.00%","packageId":"620021498","luckyLv":"0","canReDraw":"1"},
+{"id":"6","pid":"1","awardName":"幸运值50","quality":"2","weight":"19","initProb":"19.00%","packageId":"620021499","luckyLv":"1","canReDraw":"1"}
+]
+}
+
+

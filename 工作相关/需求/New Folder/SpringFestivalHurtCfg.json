@@ -1,0 +1,17 @@
+{
+"SpringFestivalHurtCfg":
+[
+{"lv":"1","lowLimit":"0","upperLimit":"100"},
+{"lv":"2","lowLimit":"100","upperLimit":"110"},
+{"lv":"3","lowLimit":"110","upperLimit":"120"},
+{"lv":"4","lowLimit":"120","upperLimit":"130"},
+{"lv":"5","lowLimit":"130","upperLimit":"140"},
+{"lv":"6","lowLimit":"140","upperLimit":"150"},
+{"lv":"7","lowLimit":"150","upperLimit":"160"},
+{"lv":"8","lowLimit":"160","upperLimit":"170"},
+{"lv":"9","lowLimit":"170","upperLimit":"180"},
+{"lv":"10","lowLimit":"180","upperLimit":"190"}
+]
+}
+
+

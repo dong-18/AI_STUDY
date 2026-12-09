@@ -1,0 +1,10 @@
+{
+"CatTaskLevelCfg":
+[
+{"round":"11","lv":"0","exp":"0","packageId":"0"},
+{"round":"11","lv":"1","exp":"30","packageId":"320017765"},
+{"round":"11","lv":"2","exp":"50","packageId":"320017766"},
+{"round":"11","lv":"3","exp":"80","packageId":"320017767"},
+{"round":"11","lv":"4","exp":"100","packageId":"320017768"}
+]
+}

@@ -1,0 +1,11 @@
+{
+"MoneyBoxTapCfg":
+[
+{"times":"1","type":"25","packageId":"10001723","progress":"[35,45]"},
+{"times":"0","type":"25","packageId":"10001723","progress":"[35,45]"},
+{"times":"1","type":"2","packageId":"10001722","progress":"[35,45]"},
+{"times":"0","type":"2","packageId":"10001722","progress":"[35,45]"}
+]
+}
+
+

@@ -1,0 +1,17 @@
+{
+"KFTeamCfg":
+[
+{"teamId":"1","teamPlayerNum":"100","teamName":"丐帮","teamPic":"3376","joinRewardId":"620024036","anchorJoinRewardId":"620024036"},
+{"teamId":"2","teamPlayerNum":"100","teamName":"少林","teamPic":"3371","joinRewardId":"620024037","anchorJoinRewardId":"620024037"},
+{"teamId":"3","teamPlayerNum":"100","teamName":"武当","teamPic":"3370","joinRewardId":"620024038","anchorJoinRewardId":"620024038"},
+{"teamId":"4","teamPlayerNum":"100","teamName":"峨眉","teamPic":"3368","joinRewardId":"620024039","anchorJoinRewardId":"620024039"},
+{"teamId":"5","teamPlayerNum":"100","teamName":"昆仑","teamPic":"3372","joinRewardId":"620024040","anchorJoinRewardId":"620024040"},
+{"teamId":"6","teamPlayerNum":"100","teamName":"华山","teamPic":"3374","joinRewardId":"620024041","anchorJoinRewardId":"620024041"},
+{"teamId":"7","teamPlayerNum":"100","teamName":"崆峒","teamPic":"3375","joinRewardId":"620024042","anchorJoinRewardId":"620024042"},
+{"teamId":"8","teamPlayerNum":"100","teamName":"逍遥","teamPic":"3377","joinRewardId":"620024043","anchorJoinRewardId":"620024043"},
+{"teamId":"9","teamPlayerNum":"100","teamName":"唐门","teamPic":"3369","joinRewardId":"620024044","anchorJoinRewardId":"620024044"},
+{"teamId":"10","teamPlayerNum":"100","teamName":"青城","teamPic":"3373","joinRewardId":"620024045","anchorJoinRewardId":"620024045"}
+]
+}
+
+

@@ -1,0 +1,11 @@
+{
+"XiuXianPutCfg":
+[
+{"placeId":"1","skillNumWeightMap":{"6":20,"7":20,"8":20,"9":10},"cardValList":[193,194,195,196,197,198,199,200]},
+{"placeId":"2","skillNumWeightMap":{"5":20,"6":20,"7":20,"8":10},"cardValList":[209,210,211,212,213,214,215,216,217,218]},
+{"placeId":"3","skillNumWeightMap":{"5":20,"6":20,"7":20,"8":10},"cardValList":[225,226,227,228,229,230,231,232]},
+{"placeId":"4","skillNumWeightMap":{"15":40,"20":20,"25":20,"30":10},"starPower":"1","property":"100"}
+]
+}
+
+

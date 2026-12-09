@@ -1,0 +1,11 @@
+{
+"FlyBagRewardCfg":
+[
+{"rewardId":"1","baseFingerCoin":"10000","weight":"65","critWeightMap":{"51-100":5,"2-10":70,"11-50":25}},
+{"rewardId":"2","baseFingerCoin":"2000000","weight":"20","critWeightMap":{"51-100":5,"2-10":70,"11-50":25}},
+{"rewardId":"3","baseFingerCoin":"50000000","weight":"10","critWeightMap":{"51-100":1,"2-10":70,"11-50":20}},
+{"rewardId":"4","baseFingerCoin":"200000000","weight":"5","critWeightMap":{"51-100":1,"2-10":70,"11-50":20}}
+]
+}
+
+

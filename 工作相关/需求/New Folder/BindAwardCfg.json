@@ -1,0 +1,11 @@
+{
+"BindAwardCfg":
+[
+{"minFingerLevel":"0","maxFingerLevel":"4","fingerCoin":"2000000"},
+{"minFingerLevel":"5","maxFingerLevel":"7","fingerCoin":"50000000"},
+{"minFingerLevel":"8","maxFingerLevel":"11","fingerCoin":"200000000"},
+{"minFingerLevel":"12","maxFingerLevel":"15","fingerCoin":"600000000"}
+]
+}
+
+

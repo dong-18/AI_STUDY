@@ -1,0 +1,9 @@
+{
+"TCCfg":
+[
+{"channId":"1","tcID":"1","groupList":[1,2,3],"eventDuration":"48","delay":"12","blockedLevel":"10","registerTime":"0","robotNums":"19","profileFrameMap":{"40":10,"20":50,"10":40},"pointsMap":{"1":1,"2":2,"3":3,"4":4,"5":4,"6":4},"startTime":"2026-04-10 00:00:00","endTime":"2026-04-14 00:00:00","themeId":"2","rewardPassTime":"720"},
+{"channId":"1","tcID":"2","groupList":[1,2,3],"eventDuration":"48","delay":"12","blockedLevel":"10","registerTime":"0","robotNums":"19","profileFrameMap":{"40":10,"20":50,"10":40},"pointsMap":{"1":1,"2":2,"3":3,"4":4,"5":4,"6":4},"startTime":"2026-04-14 00:00:00","endTime":"2026-04-17 00:00:00","themeId":"1","rewardPassTime":"720"}
+]
+}
+
+

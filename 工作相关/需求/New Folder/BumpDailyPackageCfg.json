@@ -1,0 +1,68 @@
+{
+    "BumpDailyPackageCfg": [
+        {
+            "id": "1",
+            "originPrice": "6",
+            "everyDayTimes": "1",
+            "price": "3",
+            "enableShow": "1",
+            "payItemId": "1540"
+        },
+        {
+            "id": "2",
+            "originPrice": "12",
+            "everyDayTimes": "1",
+            "price": "6",
+            "enableShow": "1",
+            "payItemId": "1541"
+        },
+        {
+            "id": "3",
+            "originPrice": "16",
+            "everyDayTimes": "1",
+            "price": "12",
+            "enableShow": "1",
+            "payItemId": "1542"
+        },
+        {
+            "id": "4",
+            "originPrice": "22",
+            "everyDayTimes": "1",
+            "price": "18",
+            "enableShow": "1",
+            "payItemId": "1543"
+        },
+        {
+            "id": "5",
+            "originPrice": "35",
+            "everyDayTimes": "1",
+            "price": "30",
+            "enableShow": "1",
+            "payItemId": "1544"
+        },
+        {
+            "id": "6",
+            "originPrice": "80",
+            "everyDayTimes": "1",
+            "price": "68",
+            "enableShow": "1",
+            "payItemId": "1545"
+        },
+        {
+            "id": "7",
+            "originPrice": "150",
+            "everyDayTimes": "1",
+            "price": "128",
+            "enableShow": "1",
+            "payItemId": "1546"
+        },
+        {
+            "id": "8",
+            "originPrice": "385",
+            "everyDayTimes": "1",
+            "price": "328",
+            "enableShow": "1",
+            "payItemId": "1547"
+        }
+    ]
+}

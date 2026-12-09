@@ -1,0 +1,13 @@
+{
+"SpringFestivalExchangeCfg":
+[
+{"lv":"1","integral":"2380","name":"自然守护者牌桌","numLimit":"1","packageId":"320014225"},
+{"lv":"2","integral":"1080","name":"自然守护者牌背","numLimit":"1","packageId":"320014224"},
+{"lv":"3","integral":"980","name":"劳动最光荣称号","numLimit":"1","packageId":"320014223"},
+{"lv":"4","integral":"100","name":"10钻石","numLimit":"6","packageId":"320014222"},
+{"lv":"5","integral":"60","name":"10000游戏豆","numLimit":"66","packageId":"320014221"},
+{"lv":"6","integral":"10","name":"1000游戏豆","numLimit":"500","packageId":"320014220"}
+]
+}
+
+

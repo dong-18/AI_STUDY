@@ -1,0 +1,136 @@
+{
+  "AdmissionTicketCfg": [
+    {
+      "gameIndex": 1,
+      "itemId": 2481,
+      "type": 1,
+      "packageId": 620024215,
+      "itemCard": 100050,
+      "price": 60,
+      "originalPrice": 1000,
+      "moneySupply": 100000000,
+      "level": 4
+    },
+    {
+      "gameIndex": 1,
+      "itemId": 2482,
+      "type": 0,
+      "packageId": 620024221,
+      "itemCard": 100050,
+      "price": 20,
+      "originalPrice": 7000,
+      "moneySupply": 100000000,
+      "level": 4
+    },
+    {
+      "gameIndex": 2,
+      "itemId": 2483,
+      "type": 1,
+      "packageId": 620024216,
+      "itemCard": 100051,
+      "price": 180,
+      "originalPrice": 15000,
+      "moneySupply": 1500000000,
+      "level": 6
+    },
+    {
+      "gameIndex": 2,
+      "itemId": 2484,
+      "type": 0,
+      "packageId": 620024222,
+      "itemCard": 100051,
+      "price": 60,
+      "originalPrice": 90000,
+      "moneySupply": 1500000000,
+      "level": 6
+    },
+    {
+      "gameIndex": 3,
+      "itemId": 2485,
+      "type": 1,
+      "packageId": 620024217,
+      "itemCard": 100052,
+      "price": 300,
+      "originalPrice": 40000,
+      "moneySupply": 4000000000,
+      "level": 7
+    },
+    {
+      "gameIndex": 3,
+      "itemId": 2486,
+      "type": 0,
+      "packageId": 620024223,
+      "itemCard": 100052,
+      "price": 120,
+      "originalPrice": 200000,
+      "moneySupply": 4000000000,
+      "level": 7
+    },
+    {
+      "gameIndex": 4,
+      "itemId": 2487,
+      "type": 1,
+      "packageId": 620024218,
+      "itemCard": 100053,
+      "price": 680,
+      "originalPrice": 10000,
+      "moneySupply": 10000000000,
+      "level": 8
+    },
+    {
+      "gameIndex": 4,
+      "itemId": 2488,
+      "type": 0,
+      "packageId": 620024224,
+      "itemCard": 100053,
+      "price": 200,
+      "originalPrice": 40000,
+      "moneySupply": 10000000000,
+      "level": 8
+    },
+    {
+      "gameIndex": 5,
+      "itemId": 2489,
+      "type": 1,
+      "packageId": 620024219,
+      "itemCard": 100054,
+      "price": 1280,
+      "originalPrice": 30000,
+      "moneySupply": 30000000000,
+      "level": 9
+    },
+    {
+      "gameIndex": 5,
+      "itemId": 2490,
+      "type": 0,
+      "packageId": 620024225,
+      "itemCard": 100054,
+      "price": 480,
+      "originalPrice": 90000,
+      "moneySupply": 30000000000,
+      "level": 9
+    },
+    {
+      "gameIndex": 6,
+      "itemId": 2491,
+      "type": 1,
+      "packageId": 620024220,
+      "itemCard": 100055,
+      "price": 1680,
+      "originalPrice": 60000,
+      "moneySupply": 30000000000,
+      "level": 10
+    },
+    {
+      "gameIndex": 6,
+      "itemId": 2492,
+      "type": 0,
+      "packageId": 620024226,
+      "itemCard": 100055,
+      "price": 880,
+      "originalPrice": 120000,
+      "moneySupply": 30000000000,
+      "level": 10
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+"AnchorAllPlaySceneCfg":
+[
+{"id":"0","startTime":"9:00","endTime":"12:30","rewardNum":"3|2|1|1|5_1"},
+{"id":"1","startTime":"13:30","endTime":"18:30","rewardNum":"3|2|1|1|5_1"},
+{"id":"2","startTime":"19:00","endTime":"21:00","rewardNum":"3|2|1|1|5_1"}
+]
+}
+
+

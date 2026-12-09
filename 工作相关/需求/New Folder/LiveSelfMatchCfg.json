@@ -1,0 +1,8 @@
+{
+"LiveSelfMatchCfg":
+[
+{"limits":"100|-1","delayMinutes":"5|120","sceneIds":"[611,612,613,614,615,616]","playIds":"910","modes":"1|2","minAward":"500000000","maxAward":"10000000000","unitAward":"500000000","continueMinute":"60","limitAwardsMap":{"10":4,"1":25,"100":0.4},"limitNAwardsMap":{"300":0.1,"10":2,"1":25,"100":0.2}}
+]
+}
+
+

@@ -1,0 +1,10 @@
+{
+"ChallengeOrderCfg":
+[
+{"channelId":"1000","startTimeStr":"2024-12-31 00:00:00","endTimeStr":"2025-12-31 00:00:00","dailyLimit":"3","firstChallengeGames":"3","dropGamesAfterLastChallenge":"3","dropProbability":"100","taskIdList":[1,2,3,4,5],"sceneIdList":[666,636,587],"taskRewardMapStr":"{\"[120000001,9000000000000000]\": {\"400000319\": 10, \"400000320\": 20},\"[1,120000000]\": {\"400000320\": 10, \"400000319\": 20},\"[-9000000000000000,0]\": {\"400000320\": 10, \"400000319\": 20}}","dropGameRound":"20","taskEndTimeStr":"23:30:00","gameRoundWarn":"1"},
+{"channelId":"2000","startTimeStr":"2024-12-31 00:00:00","endTimeStr":"2025-12-31 00:00:00","dailyLimit":"3","firstChallengeGames":"3","dropGamesAfterLastChallenge":"3","dropProbability":"100","taskIdList":[1,2,3,4,5],"sceneIdList":[666
+,636,587],"taskRewardMapStr":"{\"[120000001,9000000000000000]\": {\"400000319\": 10, \"400000320\": 20},\"[1,120000000]\": {\"400000320\": 10, \"400000319\": 20}}","dropGameRound":"20","taskEndTimeStr":"23:30:00","gameRoundWarn":"3"}
+]
+}
+
+

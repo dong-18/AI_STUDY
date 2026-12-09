@@ -1,0 +1,3 @@
+INSERT INTO ItemCfg (GameID, ItemID, `Type`, Config, Name, Price, VIPPrice, `Describe`, SalePrice, PriceType, BuyLimitType, BuyLimitParam, ExtraBit, ShowTypeID) VALUES(32001, 1004009, 1, '{effectID:600,subEffectID:4009,immediateUse:1,time:86400}', '全场折扣券', 1, 1, '1天', 0, 0, -1, 0, 0, 0);
+insert into PackageCfg (GameID,PackageID,`Name`,`Describe`,IsRandom) values (32001,620026399,'入场卡全场6折券','null',0);
+insert into PackageGoodsCfg (GameID,PackageID,GoodsName,GoodsType,GoodsID,MinNum,MaxNum) values (32001,620026399,'入场卡全场6折券',1,1004009,1,1);

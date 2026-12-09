@@ -1,0 +1,6 @@
+{
+"LiveDefendMatchCfg":
+[
+{"sceneIds":"[508]","baseAward":"2000","addGears":"[20,100,200,500,1000]","reliveCost":"400","reliveRate":"50","maxReliveRound":"3","maxRound":"10","defendNum":"10"}
+]
+}

@@ -1,0 +1,9 @@
+{
+"MahjongMasterChallengeCfg":
+[
+{"round":"6","rankGroupNum":"3","rankShowCount":"100","totalTopAwardMap":{"1-3":320021336,"4-10":320021337,"11-20":320021338,"21-40":320021339,"41-80":320021340,"81-100":320021341},"rankRefreshTime":"5","progressRewardMap":{"1":"20-320021317","2":"110-320021318","3":"200-320021319","4":"320-320021320","5":"440-320021321","6":"600-320021322","7":"800-320021323","8":"1000-320021324"},"normalAchieveList":[31838,31839,31840,31846],"randomAchieveList":[31842,31843,31844,31845,31841,31847,31848,31849,31850],"randomAchieveWeightList":[10,10,10,10,10,10,10,10,10],"randomAchieveNum":"3","achieveRefreshTime":"60","difficultyAchieveList":[31900,31901,31902],"difficultyAchieveAddRateList":[0.02,0.04,0.06,0.08,0.10,0.12,0.16,0.20],"rateListWeightList":[20,45,15,10,5,1,1,1],"scoreItemId":"1003236","difAchieveDayLimit":"1"},
+{"round":"7","rankGroupNum":"10","rankShowCount":"100","totalTopAwardMap":{"1-3":320021336,"4-10":320021337,"11-20":320021338,"21-40":320021339,"41-80":320021340,"81-100":320021341},"rankRefreshTime":"5","progressRewardMap":{"1":"20-320021317","2":"110-320021318","3":"200-320021319","4":"320-320021320","5":"440-320021321","6":"600-320021322","7":"800-320021323","8":"1000-320021324"},"normalAchieveList":[31838,31839,31840,31846],"randomAchieveList":[31842,31843,31844,31845,31841,31847,31848,31849,31850],"randomAchieveWeightList":[10,10,10,10,10,10,10,10,10],"randomAchieveNum":"3","achieveRefreshTime":"60","difficultyAchieveList":[31900,31901,31902],"difficultyAchieveAddRateList":[0.02,0.04,0.06,0.08,0.10,0.12,0.16,0.20],"rateListWeightList":[20,45,15,10,5,1,1,1],"scoreItemId":"1003236","difAchieveDayLimit":"1"}
+]
+}
+
+

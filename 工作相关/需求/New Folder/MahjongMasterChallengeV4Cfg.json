@@ -1,0 +1,8 @@
+{
+"MahjongMasterChallengeV4Cfg":
+[
+{"round":"1","rankGroupNum":"1","rankShowCount":"100","totalTopAwardMap":{"1":620022567,"2":620022567,"3":620022567,"4-10":620022568,"11-20":620022569,"21-40":620022570,"41-80":620022571,"81-100":620022572},"rankRefreshTime":"5","progressRewardMap":{"1":"20-620022543","2":"110-620022544","3":"200-620022545","4":"320-620022546","5":"440-620022547","6":"600-620022548","7":"800-620022549","8":"1000-620022550"},"normalAchieveList":[32401,32402,32403,32404],"randomAchieveList":[32405,32406,32407,32408,32409,32410,32411,32412,32413],"randomAchieveWeightList":[10,10,10,10,10,10,10,10,10],"xiYouNormalAchieveList":[3000,3001,3002,3003],"xiYouRandomAchieveList":[3004,3005,3006,3007,3008,3009,3010,3011,3012],"xiYouRandomAchieveWeightList":[10,10,10,10,10,10,10,10,10],"randomAchieveNum":"3","achieveRefreshTime":"60","difficultyAchieveList":[32414,32415,32416],"difficultyAchieveGBList":["恭喜麻友%在功夫麻将中使用断魂斩赢得了%万京，达成极限挑战1，额外获得大量指尖币奖励！","恭喜麻友%在功夫麻将中使用练武奇才赢得了%万京，达成极限挑战2，额外获得大量指尖币奖励！","恭喜麻友%在功夫麻将中使用1500万亿以下赢得了%万京，达成极限挑战3，额外获得大量指尖币奖励！"],"xiYoudifficultyAchieveList":[3013,3014,3015],"xiYouDifficultyAchieveGBList":["恭喜麻友%在西游麻将中使用凡骨通天斩赢得了%万京，达成极限挑战1，额外获得大量指尖币奖励！","恭喜麻友%在西游麻将中使用大道有成赢得了%万京，达成极限挑战2，额外获得大量指尖币奖励！","恭喜麻友%在西游麻将中使用1500万亿以下赢得了%万京，达成极限挑战3，额外获得大量指尖币奖励！"],"difficultyAchieveAddRateList":[0.02,0.04,0.06,0.08,0.10,0.12,0.16,0.20],"scoreItemId":"1003266","rateListWeightList":[20,45,15,10,5,1,1,1],"tanChaungType":"2","noTanChuangRoomList":[611,612,613,614,615,616],"difAchieveDayLimit":"1","openList":[1,2],"gameStrList":["922","910"]}
+]
+}
+
+

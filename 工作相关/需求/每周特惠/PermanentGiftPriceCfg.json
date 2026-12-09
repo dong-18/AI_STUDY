@@ -1,0 +1,40 @@
+{
+  "PermanentGiftPriceCfg": [
+    {
+      "itemId": 2493,
+      "originalPrice": 500,
+      "price": 9,
+      "level": 1
+    },
+    {
+      "itemId": 2494,
+      "originalPrice": 1000,
+      "price": 29,
+      "level": 2
+    },
+    {
+      "itemId": 2495,
+      "originalPrice": 2000,
+      "price": 99,
+      "level": 3
+    },
+    {
+      "itemId": 2496,
+      "originalPrice": 500,
+      "price": 9,
+      "level": 1
+    },
+    {
+      "itemId": 2497,
+      "originalPrice": 1000,
+      "price": 29,
+      "level": 2
+    },
+    {
+      "itemId": 2498,
+      "originalPrice": 2000,
+      "price": 99,
+      "level": 3
+    }
+  ]
+}

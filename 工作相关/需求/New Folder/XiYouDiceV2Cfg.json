@@ -1,0 +1,14 @@
+{
+"XiYouDiceV2Cfg":
+[
+{"playId":"910","diceId":"1","diceList":[1,3,5,7],"diceFace":"4","defaultDice":"0"},
+{"playId":"910","diceId":"2","diceList":[2,4,6,8],"diceFace":"4","defaultDice":"0"},
+{"playId":"910","diceId":"3","diceList":[1,2,5,6,9,10],"diceFace":"6","defaultDice":"0"},
+{"playId":"928","diceId":"4","diceList":[1,2,3,4],"diceFace":"4","defaultDice":"0"},
+{"playId":"928","diceId":"5","diceList":[5,6,7,8],"diceFace":"4","defaultDice":"0"},
+{"playId":"931","diceId":"4","diceList":[1,2,3,4],"diceFace":"4","defaultDice":"0"},
+{"playId":"931","diceId":"5","diceList":[5,6,7,8],"diceFace":"4","defaultDice":"0"}
+]
+}
+
+

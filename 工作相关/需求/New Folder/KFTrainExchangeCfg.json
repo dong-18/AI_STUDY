@@ -1,0 +1,15 @@
+{
+"KFTrainExchangeCfg":
+[
+{"id":"1","pid":"1","awardName":"失落遗迹头像框7天","gainNum":"1","packageId":"400000105","kftcoinNum":"100","limitNumber":"1"},
+{"id":"2","pid":"1","awardName":"失落遗迹牌背7天","gainNum":"1","packageId":"400000107","kftcoinNum":"100","limitNumber":"1"},
+{"id":"3","pid":"1","awardName":"失落遗迹牌桌7天","gainNum":"1","packageId":"400000106","kftcoinNum":"100","limitNumber":"1"},
+{"id":"4","pid":"1","awardName":"趣野营地头像框","gainNum":"1","packageId":"400000108","kftcoinNum":"200","limitNumber":"1"},
+{"id":"5","pid":"1","awardName":"趣野营地牌背","gainNum":"1","packageId":"400000110","kftcoinNum":"400","limitNumber":"1"},
+{"id":"6","pid":"1","awardName":"趣野营地牌桌","gainNum":"1","packageId":"400000109","kftcoinNum":"400","limitNumber":"1"},
+{"id":"7","pid":"1","awardName":"120万亿指尖币","gainNum":"1","packageId":"400000111","kftcoinNum":"100","limitNumber":"3"},
+{"id":"8","pid":"1","awardName":"“后起之秀”动态称号","gainNum":"1","packageId":"400000112","kftcoinNum":"600","limitNumber":"1"}
+]
+}
+
+

@@ -1,0 +1,11 @@
+{
+"WarOrderTaskCfg":
+[
+{"round":"2","type":"1","desc":"支付","dayLimitExp":"-1"},
+{"round":"2","type":"2","desc":"完成对局","exp":"0","dayLimitExp":"0"},
+{"round":"2","type":"3","desc":"胡牌/自摸麻将子","exp":"0","dayLimitExp":"-1"},
+{"round":"2","type":"4","desc":"兑换","dayLimitExp":"-1"}
+]
+}
+
+

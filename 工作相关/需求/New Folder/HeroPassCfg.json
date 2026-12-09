@@ -1,0 +1,11 @@
+{
+"HeroPassCfg":
+[
+{"passId":"1","timeList":["2024.02.22-2024.03.14"],"awardPid":"1","superMoney":"98"},
+{"passId":"2","timeList":["2024.03.15-2024.05.07"],"awardPid":"1","superMoney":"98"},
+{"passId":"3","timeList":["2024.02.22-2024.03.14"],"awardPid":"2","superMoney":"98"},
+{"passId":"4","timeList":["2024.03.15-2024.05.07"],"awardPid":"2","superMoney":"98"}
+]
+}
+
+

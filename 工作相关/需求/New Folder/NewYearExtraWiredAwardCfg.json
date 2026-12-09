@@ -1,0 +1,13 @@
+{
+"NewYearExtraWiredAwardCfg":
+[
+{"round":"1","lv":"1","targetNum":"4","packageId":"320013837"},
+{"round":"1","lv":"2","targetNum":"8","packageId":"320013838"},
+{"round":"1","lv":"3","targetNum":"12","packageId":"320013839"},
+{"round":"2","lv":"1","targetNum":"4","packageId":"320013837"},
+{"round":"2","lv":"2","targetNum":"8","packageId":"320013838"},
+{"round":"2","lv":"3","targetNum":"12","packageId":"320013839"}
+]
+}
+
+

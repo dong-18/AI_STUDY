@@ -1,0 +1,10 @@
+{
+"HunterLuckyDrawCfg":
+[
+{"id":"1","startTime":"2024.12.11","endTime":"2024.12.30","supremeAwardId":"1","scrollTrans":"5000","expendItemId":"1003222","dayFreePac":"320019951"},
+{"id":"2","startTime":"2024.12.11","endTime":"2024.01.30","supremeAwardId":"1","scrollTrans":"5000","expendItemId":"1003222","dayFreePac":"320019951"},
+{"id":"3","startTime":"2025.01.10","endTime":"2025.01.24","supremeAwardId":"1","scrollTrans":"5000","expendItemId":"1003222","dayFreePac":"320019951"}
+]
+}
+
+

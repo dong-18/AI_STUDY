@@ -1,0 +1,12 @@
+{
+"DragonVipAwardCfg":
+[
+{"channelId":"1000","packageId":"1002801","grade":"1","limit":"1","originPrice":"12","curPrice":"0","taskId":"24300","isFreeGift":"1"},
+{"channelId":"1000","packageId":"1847","grade":"2","limit":"1","originPrice":"146","curPrice":"68","taskId":"24301","itemId":"1747","isFreeGift":"0"},
+{"channelId":"1000","packageId":"1848","grade":"3","limit":"1","originPrice":"272","curPrice":"128","taskId":"24302","itemId":"1748","isFreeGift":"0"},
+{"channelId":"1000","packageId":"1849","grade":"4","limit":"1","originPrice":"688","curPrice":"328","taskId":"24303","itemId":"1749","isFreeGift":"0"},
+{"channelId":"1000","packageId":"1850","grade":"5","limit":"1","originPrice":"1388","curPrice":"648","taskId":"24304","itemId":"1750","isFreeGift":"0"}
+]
+}
+
+

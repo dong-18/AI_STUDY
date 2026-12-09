@@ -1,0 +1,9 @@
+{
+"SXMatchStepCfg":
+[
+{"matchStep":"1","matchTypeList":[1],"totalRank":"1200","rankRewardIdMap":{"-1":10005001},"startDate":"2023-08-17 12:00:00","endDate":"2023-08-21 12:00:00"},
+{"matchStep":"10","matchTypeList":[2,3],"totalRank":"12","rankRewardIdMap":{"1":10005014},"startDate":"2023-08-24 12:00:00","endDate":"2023-09-04 12:00:00"}
+]
+}
+
+

@@ -1,0 +1,17 @@
+{
+"HalloweenTreasureRoundRewardCfg":
+[
+{"round":"1","triggerRound":"1","packageId":"320017622"},
+{"round":"1","triggerRound":"3","packageId":"320017621"},
+{"round":"1","triggerRound":"5","packageId":"320017624"},
+{"round":"1","triggerRound":"7","packageId":"320017623"},
+{"round":"1","triggerRound":"10","packageId":"320017625"},
+{"round":"2","triggerRound":"1","packageId":"320017622"},
+{"round":"2","triggerRound":"3","packageId":"320017621"},
+{"round":"2","triggerRound":"5","packageId":"320017624"},
+{"round":"2","triggerRound":"7","packageId":"320017623"},
+{"round":"2","triggerRound":"10","packageId":"320021012"}
+]
+}
+
+

@@ -1,0 +1,14 @@
+{
+"NewUserSingShiftCfg":
+[
+{"id":"1","pid":"1","dayNum":"1","shiftPkId":"320014801"},
+{"id":"2","pid":"1","dayNum":"2","shiftPkId":"320014802"},
+{"id":"3","pid":"1","dayNum":"3","shiftPkId":"320014803"},
+{"id":"4","pid":"1","dayNum":"4","shiftPkId":"320014804"},
+{"id":"5","pid":"1","dayNum":"5","shiftPkId":"320014805"},
+{"id":"6","pid":"1","dayNum":"6","shiftPkId":"320014806"},
+{"id":"7","pid":"1","dayNum":"7","shiftPkId":"320014807"}
+]
+}
+
+

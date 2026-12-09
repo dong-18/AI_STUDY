@@ -1,0 +1,8 @@
+{
+"KungFuWarOrderCfg":
+[
+{"channelId":"1000","startTimeStr":"2024-08-22 00:00:00","endTimeStr":"2024-09-15 00:00:00","actDay":"15","maxLevel":"15","totalRecharge":"60","playId":"912","dailyPackageId":"1004356","taskPackageId":"1004357","maxExp":"15000","discountList":[1005011,1005015,1005020,1005024,1005031,1005033,1005035,1005038,1005040,1005042,1005044]}
+]
+}
+
+

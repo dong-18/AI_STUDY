@@ -1,0 +1,12 @@
+{
+"TrialFlipCfg":
+[
+{"channelId":"1000","level":"1","clearGridsList":[1,2],"flipCost":"10","maxDew":"0","clearReward":"1004295","dewProgressMap":{"5":1004299},"coinRangeList":[100000,200000],"dewAwardList":[1,2]},
+{"channelId":"1000","level":"2","clearGridsList":[4,5],"flipCost":"20","maxDew":"3","clearReward":"1004296","dewProgressMap":{"10":1004300},"coinRangeList":[200000,300000],"dewAwardList":[1,2]},
+{"channelId":"1000","level":"3","clearGridsList":[2,3],"flipCost":"30","maxDew":"0","clearReward":"1004297","dewProgressMap":{"16":1004301},"coinRangeList":[300000,400000],"dewAwardList":[1,2]},
+{"channelId":"1000","level":"4","clearGridsList":[6,7],"flipCost":"40","maxDew":"1","clearReward":"1004298","dewProgressMap":{"20":1004302},"coinRangeList":[400000,500000],"dewAwardList":[1,2]},
+{"channelId":"1000","level":"5","clearGridsList":[5,8],"flipCost":"50","dewProgressMap":{"30":1004303},"coinRangeList":[500000,600000],"dewAwardList":[1,2]}
+]
+}
+
+

@@ -1,0 +1,13 @@
+{
+"MahjongGoodV3LotteryCfg":
+[
+{"round":"1","id":"1","achieveOverCount":"5","fanType":"3271","achieveTriggerMul":"3000000000000","rewardList":[620021328,620021329,620021330,620021331,620021332,620021333,620021334,620021335],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,1,3,5,7,9],"progressList":[1,3,5,7,9],"CompensationRewardList":[0,0,0,0,0,620021355,620021355,620021355,620021355,620021355],"roomTypeList":[6]},
+{"round":"1","id":"2","achieveOverCount":"5","fanType":"3271","achieveTriggerMul":"4500000000000","rewardList":[620021336,620021337,620021338,620021339,620021340,620021341,620021342,620021343],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,1,3,5,7,9],"progressList":[1,3,5,7,9],"CompensationRewardList":[0,0,0,0,0,620021359,620021359,620021359,620021359,620021359],"roomTypeList":[6]},
+{"round":"1","id":"3","achieveOverCount":"1","fanType":"3271","achieveTriggerMul":"9500000000000","rewardList":[620021344,620021345,620021346,620021347,620021348,620021349,620021350,620021351],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,0,0,1,2,3],"progressList":[1,2,3],"CompensationRewardList":[620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362],"roomTypeList":[6]},
+{"round":"2","id":"1","achieveOverCount":"5","fanType":"3271","achieveTriggerMul":"100000000000","rewardList":[620021328,620021329,620021330,620021331,620021332,620021333,620021334,620021335],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,1,3,5,7,9],"progressList":[1,3,5,7,9],"CompensationRewardList":[0,0,0,0,0,620021355,620021355,620021355,620021355,620021355],"roomTypeList":[6]},
+{"round":"2","id":"2","achieveOverCount":"5","fanType":"3271","achieveTriggerMul":"1500000000000","rewardList":[620021336,620021337,620021338,620021339,620021340,620021341,620021342,620021343],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,1,3,5,7,9],"progressList":[1,3,5,7,9],"CompensationRewardList":[0,0,0,0,0,620021359,620021359,620021359,620021359,620021359],"roomTypeList":[6]},
+{"round":"2","id":"3","achieveOverCount":"1","fanType":"3271","achieveTriggerMul":"3000000000000","rewardList":[620021344,620021345,620021346,620021347,620021348,620021349,620021350,620021351],"rewardWeightList":[80,60,15,8,8,4,1,4],"rewardOpenLimitList":[0,0,0,0,0,1,2,3],"progressList":[1,2,3],"CompensationRewardList":[620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362,620021362],"roomTypeList":[6]}
+]
+}
+
+

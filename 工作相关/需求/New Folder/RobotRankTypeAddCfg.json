@@ -1,0 +1,9 @@
+{
+"RobotRankTypeAddCfg":
+[
+{"cfgId":"1","rankType":"58","normalAddScoreList":[0,30,50,80,100],"normalAddScoreWeightList":[20,20,20,20,20],"specialAddScoreList":[100,200,250],"specialAddScoreWeightList":[20,20,20]},
+{"cfgId":"1","rankType":"48","normalAddScoreList":[0,30,50,80,100],"normalAddScoreWeightList":[20,20,20,20,20],"specialAddScoreList":[100,200,250],"specialAddScoreWeightList":[20,20,20]}
+]
+}
+
+

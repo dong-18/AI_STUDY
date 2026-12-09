@@ -1,0 +1,164 @@
+{
+  "PayPackageV2Cfg": [
+    {
+      "channelId": 1000,
+      "itemId": 2103,
+      "itemName": "12场礼包1",
+      "price": 3,
+      "orgPrice": 30,
+      "packageId": 1007005,
+      "sceneIdList": [
+        581,
+        582
+      ],
+      "fingerLevelList": [
+        0,
+        6
+      ],
+      "priority": 0,
+      "weight": 25,
+      "limit": 3,
+      "subItemId": 0,
+      "subPackageId": 0,
+      "subPrice": 0,
+      "subOrgPrice": 0
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2104,
+      "itemName": "12场礼包2",
+      "price": 6,
+      "orgPrice": 40,
+      "packageId": 1007006,
+      "sceneIdList": [
+        581,
+        582
+      ],
+      "fingerLevelList": [
+        0,
+        6
+      ],
+      "priority": 1,
+      "weight": 100,
+      "limit": -1,
+      "subItemId": 0,
+      "subPackageId": 0,
+      "subPrice": 0,
+      "subOrgPrice": 0
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2105,
+      "itemName": "3场礼包1",
+      "price": 6,
+      "packageId": 1007007,
+      "sceneIdList": [
+        583,
+        633
+      ],
+      "fingerLevelList": [
+        0,
+        6
+      ],
+      "priority": 0,
+      "weight": 10,
+      "limit": 3,
+      "subItemId": 2106,
+      "subPackageId": 1007008,
+      "subPrice": 12,
+      "subOrgPrice": 68
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2107,
+      "itemName": "3场礼包2",
+      "price": 12,
+      "packageId": 1007007,
+      "sceneIdList": [
+        583,
+        633
+      ],
+      "fingerLevelList": [
+        0,
+        6
+      ],
+      "priority": 1,
+      "weight": 100,
+      "limit": -1,
+      "subItemId": 2108,
+      "subPackageId": 1007008,
+      "subPrice": 30,
+      "subOrgPrice": 128
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2109,
+      "itemName": "3场礼包3",
+      "price": 6,
+      "packageId": 1007007,
+      "sceneIdList": [
+        583,
+        633
+      ],
+      "fingerLevelList": [
+        7,
+        8
+      ],
+      "priority": 2,
+      "weight": 100,
+      "limit": -1,
+      "subItemId": 2110,
+      "subPackageId": 1007008,
+      "subPrice": 68,
+      "subOrgPrice": 198
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2111,
+      "itemName": "456场礼包1",
+      "price": 68,
+      "packageId": 1007009,
+      "sceneIdList": [
+        634,
+        635,
+        636,
+				666
+      ],
+      "fingerLevelList": [
+        0,
+        8
+      ],
+      "priority": 0,
+      "weight": 10,
+      "limit": 1,
+      "subItemId": 2112,
+      "subPackageId": 1007010,
+      "subPrice": 128,
+      "subOrgPrice": 328
+    },
+    {
+      "channelId": 1000,
+      "itemId": 2113,
+      "itemName": "456场礼包2",
+      "price": 98,
+      "packageId": 1007011,
+      "sceneIdList": [
+        634,
+        635,
+        636,
+        666
+      ],
+      "fingerLevelList": [
+        0,
+        8
+      ],
+      "priority": 0,
+      "weight": 100,
+      "limit": -1,
+      "subItemId": 2114,
+      "subPackageId": 1007012,
+      "subPrice": 328,
+      "subOrgPrice": 648
+    }
+  ]
+}

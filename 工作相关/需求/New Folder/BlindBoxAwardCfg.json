@@ -1,0 +1,15 @@
+{
+"BlindBoxAwardCfg":
+[
+{"packageId":"10000159","mustGetTimes":"3","weight":"50"},
+{"packageId":"10000151","weight":"100"},
+{"packageId":"10000157","mustGetTimes":"7","weight":"0"},
+{"packageId":"10000158","mustGetTimes":"8","weight":"0"},
+{"packageId":"10000152","weight":"100"},
+{"packageId":"10000156","weight":"50"},
+{"packageId":"10000153","weight":"100"},
+{"packageId":"10000154","weight":"100"}
+]
+}
+
+

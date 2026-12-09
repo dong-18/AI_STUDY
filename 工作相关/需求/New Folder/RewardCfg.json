@@ -1,0 +1,1492 @@
+{
+  "RewardCfg": [
+    {
+      "goldEgg": 0,
+      "id": 1,
+      "info": "福券x200",
+      "packageId": 32001902,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 1
+    },
+    {
+      "goldEgg": 1000,
+      "id": 2,
+      "info": "金蛋x1000",
+      "packageId": 32001903,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 2
+    },
+    {
+      "goldEgg": 500,
+      "id": 3,
+      "info": "金蛋x500",
+      "packageId": 32001904,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 3
+    },
+    {
+      "goldEgg": 200,
+      "id": 4,
+      "info": "金蛋x200",
+      "packageId": 32001905,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 4
+    },
+    {
+      "goldEgg": 100,
+      "id": 5,
+      "info": "金蛋x100",
+      "packageId": 32001906,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 5
+    },
+    {
+      "goldEgg": 50,
+      "id": 6,
+      "info": "金蛋x50",
+      "packageId": 32001907,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 6
+    },
+    {
+      "goldEgg": 20,
+      "id": 7,
+      "info": "金蛋x20",
+      "packageId": 32001908,
+      "rankRange": [
+        41,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 7
+    },
+    {
+      "goldEgg": 10,
+      "id": 8,
+      "info": "金蛋x10",
+      "packageId": 32001909,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 8
+    },
+    {
+      "goldEgg": 0,
+      "id": 9,
+      "info": "福券x500",
+      "packageId": 32001910,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 9
+    },
+    {
+      "goldEgg": 3000,
+      "id": 10,
+      "info": "金蛋x3000",
+      "packageId": 32001911,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 10
+    },
+    {
+      "goldEgg": 1000,
+      "id": 11,
+      "info": "金蛋x1000",
+      "packageId": 32001912,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 11
+    },
+    {
+      "goldEgg": 800,
+      "id": 12,
+      "info": "金蛋x800",
+      "packageId": 32001913,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 12
+    },
+    {
+      "goldEgg": 600,
+      "id": 13,
+      "info": "金蛋x600",
+      "packageId": 32001914,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 13
+    },
+    {
+      "goldEgg": 500,
+      "id": 14,
+      "info": "金蛋x500",
+      "packageId": 32001915,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 14
+    },
+    {
+      "goldEgg": 400,
+      "id": 15,
+      "info": "金蛋x400",
+      "packageId": 32001916,
+      "rankRange": [
+        21,
+        30
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 15
+    },
+    {
+      "goldEgg": 300,
+      "id": 16,
+      "info": "金蛋x300",
+      "packageId": 32001917,
+      "rankRange": [
+        31,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 16
+    },
+    {
+      "goldEgg": 240,
+      "id": 17,
+      "info": "金蛋x240",
+      "packageId": 32001918,
+      "rankRange": [
+        41,
+        60
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 17
+    },
+    {
+      "goldEgg": 200,
+      "id": 18,
+      "info": "金蛋x200",
+      "packageId": 32001919,
+      "rankRange": [
+        61,
+        90
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 18
+    },
+    {
+      "goldEgg": 150,
+      "id": 19,
+      "info": "金蛋x150",
+      "packageId": 32001920,
+      "rankRange": [
+        91,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 19
+    },
+    {
+      "goldEgg": 0,
+      "id": 20,
+      "info": "福券x1000",
+      "packageId": 32001921,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 20
+    },
+    {
+      "goldEgg": 9000,
+      "id": 21,
+      "info": "金蛋x9000",
+      "packageId": 32001922,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 21
+    },
+    {
+      "goldEgg": 5000,
+      "id": 22,
+      "info": "金蛋x5000",
+      "packageId": 32001923,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 22
+    },
+    {
+      "goldEgg": 4000,
+      "id": 23,
+      "info": "金蛋x4000",
+      "packageId": 32001924,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 23
+    },
+    {
+      "goldEgg": 3000,
+      "id": 24,
+      "info": "金蛋x3000",
+      "packageId": 32001925,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 24
+    },
+    {
+      "goldEgg": 2000,
+      "id": 25,
+      "info": "金蛋x2000",
+      "packageId": 32001926,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 25
+    },
+    {
+      "goldEgg": 1500,
+      "id": 26,
+      "info": "金蛋x1500",
+      "packageId": 32001927,
+      "rankRange": [
+        21,
+        30
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 26
+    },
+    {
+      "goldEgg": 1200,
+      "id": 27,
+      "info": "金蛋x1200",
+      "packageId": 32001928,
+      "rankRange": [
+        31,
+        50
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 27
+    },
+    {
+      "goldEgg": 1000,
+      "id": 28,
+      "info": "金蛋x1000",
+      "packageId": 32001929,
+      "rankRange": [
+        51,
+        70
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 28
+    },
+    {
+      "goldEgg": 800,
+      "id": 29,
+      "info": "金蛋x800",
+      "packageId": 32001930,
+      "rankRange": [
+        71,
+        100
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 29
+    },
+    {
+      "goldEgg": 0,
+      "id": 30,
+      "info": "福券x5000",
+      "packageId": 32001931,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 30
+    },
+    {
+      "goldEgg": 0,
+      "id": 31,
+      "info": "福券x3000",
+      "packageId": 32001932,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 31
+    },
+    {
+      "goldEgg": 30000,
+      "id": 32,
+      "info": "金蛋x30000",
+      "packageId": 32001933,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 32
+    },
+    {
+      "goldEgg": 20000,
+      "id": 33,
+      "info": "金蛋x20000",
+      "packageId": 32001934,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 33
+    },
+    {
+      "goldEgg": 15000,
+      "id": 34,
+      "info": "金蛋x15000",
+      "packageId": 32001935,
+      "rankRange": [
+        6,
+        8
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 34
+    },
+    {
+      "goldEgg": 10000,
+      "id": 35,
+      "info": "金蛋x10000",
+      "packageId": 32001936,
+      "rankRange": [
+        9,
+        14
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 35
+    },
+    {
+      "goldEgg": 8000,
+      "id": 36,
+      "info": "金蛋x8000",
+      "packageId": 32001937,
+      "rankRange": [
+        15,
+        22
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 36
+    },
+    {
+      "goldEgg": 6000,
+      "id": 37,
+      "info": "金蛋x6000",
+      "packageId": 32001938,
+      "rankRange": [
+        23,
+        32
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 37
+    },
+    {
+      "goldEgg": 5000,
+      "id": 38,
+      "info": "金蛋x5000",
+      "packageId": 32001939,
+      "rankRange": [
+        33,
+        48
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 38
+    },
+    {
+      "goldEgg": 4000,
+      "id": 39,
+      "info": "金蛋x4000",
+      "packageId": 32001940,
+      "rankRange": [
+        49,
+        68
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 39
+    },
+    {
+      "goldEgg": 0,
+      "id": 40,
+      "info": "福券x200",
+      "packageId": 320011501,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 40
+    },
+    {
+      "goldEgg": 800,
+      "id": 41,
+      "info": "金蛋x800",
+      "packageId": 320011502,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 41
+    },
+    {
+      "goldEgg": 400,
+      "id": 42,
+      "info": "金蛋x400",
+      "packageId": 320011503,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 42
+    },
+    {
+      "goldEgg": 150,
+      "id": 43,
+      "info": "金蛋x150",
+      "packageId": 320011504,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 43
+    },
+    {
+      "goldEgg": 80,
+      "id": 44,
+      "info": "金蛋x80",
+      "packageId": 320011505,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 44
+    },
+    {
+      "goldEgg": 40,
+      "id": 45,
+      "info": "金蛋x40",
+      "packageId": 320011506,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 45
+    },
+    {
+      "goldEgg": 20,
+      "id": 46,
+      "info": "金蛋x20",
+      "packageId": 320011507,
+      "rankRange": [
+        41,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 46
+    },
+    {
+      "goldEgg": 10,
+      "id": 47,
+      "info": "金蛋x10",
+      "packageId": 320011508,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 47
+    },
+    {
+      "goldEgg": 0,
+      "id": 50,
+      "info": "福券x500",
+      "packageId": 320011601,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 50
+    },
+    {
+      "goldEgg": 3000,
+      "id": 51,
+      "info": "金蛋x3000",
+      "packageId": 320011602,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 51
+    },
+    {
+      "goldEgg": 1000,
+      "id": 52,
+      "info": "金蛋x1000",
+      "packageId": 320011603,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 52
+    },
+    {
+      "goldEgg": 800,
+      "id": 53,
+      "info": "金蛋x800",
+      "packageId": 320011604,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 53
+    },
+    {
+      "goldEgg": 600,
+      "id": 54,
+      "info": "金蛋x600",
+      "packageId": 320011605,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 54
+    },
+    {
+      "goldEgg": 500,
+      "id": 55,
+      "info": "金蛋x500",
+      "packageId": 320011606,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 55
+    },
+    {
+      "goldEgg": 400,
+      "id": 56,
+      "info": "金蛋x400",
+      "packageId": 320011607,
+      "rankRange": [
+        21,
+        30
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 56
+    },
+    {
+      "goldEgg": 300,
+      "id": 57,
+      "info": "金蛋x300",
+      "packageId": 320011608,
+      "rankRange": [
+        31,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 57
+    },
+    {
+      "goldEgg": 240,
+      "id": 58,
+      "info": "金蛋x240",
+      "packageId": 320011609,
+      "rankRange": [
+        41,
+        60
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 58
+    },
+    {
+      "goldEgg": 200,
+      "id": 59,
+      "info": "金蛋x200",
+      "packageId": 320011610,
+      "rankRange": [
+        61,
+        90
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 59
+    },
+    {
+      "goldEgg": 150,
+      "id": 60,
+      "info": "金蛋x150",
+      "packageId": 320011611,
+      "rankRange": [
+        91,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 60
+    },
+    {
+      "goldEgg": 0,
+      "id": 61,
+      "info": "福券x1000",
+      "packageId": 320011701,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 61
+    },
+    {
+      "goldEgg": 9000,
+      "id": 62,
+      "info": "金蛋x9000",
+      "packageId": 320011702,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 62
+    },
+    {
+      "goldEgg": 5000,
+      "id": 63,
+      "info": "金蛋x5000",
+      "packageId": 320011703,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 63
+    },
+    {
+      "goldEgg": 4000,
+      "id": 64,
+      "info": "金蛋x4000",
+      "packageId": 320011704,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 64
+    },
+    {
+      "goldEgg": 3000,
+      "id": 65,
+      "info": "金蛋x3000",
+      "packageId": 320011705,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 65
+    },
+    {
+      "goldEgg": 2000,
+      "id": 66,
+      "info": "金蛋x2000",
+      "packageId": 320011706,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 66
+    },
+    {
+      "goldEgg": 1500,
+      "id": 67,
+      "info": "金蛋x1500",
+      "packageId": 320011707,
+      "rankRange": [
+        21,
+        30
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 67
+    },
+    {
+      "goldEgg": 1200,
+      "id": 68,
+      "info": "金蛋x1200",
+      "packageId": 320011708,
+      "rankRange": [
+        31,
+        50
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 68
+    },
+    {
+      "goldEgg": 1000,
+      "id": 69,
+      "info": "金蛋x1000",
+      "packageId": 320011709,
+      "rankRange": [
+        51,
+        70
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 69
+    },
+    {
+      "goldEgg": 800,
+      "id": 70,
+      "info": "金蛋x800",
+      "packageId": 320011710,
+      "rankRange": [
+        70,
+        100
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 70
+    },
+    {
+      "goldEgg": 0,
+      "id": 71,
+      "info": "福券x5000",
+      "packageId": 320011801,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 71
+    },
+    {
+      "goldEgg": 0,
+      "id": 72,
+      "info": "福券x3000",
+      "packageId": 320011802,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 72
+    },
+    {
+      "goldEgg": 30000,
+      "id": 73,
+      "info": "金蛋x30000",
+      "packageId": 320011803,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 73
+    },
+    {
+      "goldEgg": 20000,
+      "id": 74,
+      "info": "金蛋x20000",
+      "packageId": 320011804,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 74
+    },
+    {
+      "goldEgg": 15000,
+      "id": 75,
+      "info": "金蛋x15000",
+      "packageId": 320011805,
+      "rankRange": [
+        6,
+        8
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 75
+    },
+    {
+      "goldEgg": 10000,
+      "id": 76,
+      "info": "金蛋x10000",
+      "packageId": 320011806,
+      "rankRange": [
+        9,
+        14
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 76
+    },
+    {
+      "goldEgg": 8000,
+      "id": 77,
+      "info": "金蛋x8000",
+      "packageId": 320011807,
+      "rankRange": [
+        15,
+        22
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 77
+    },
+    {
+      "goldEgg": 6000,
+      "id": 78,
+      "info": "金蛋x6000",
+      "packageId": 320011808,
+      "rankRange": [
+        23,
+        32
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 78
+    },
+    {
+      "goldEgg": 5000,
+      "id": 79,
+      "info": "金蛋x5000",
+      "packageId": 320011809,
+      "rankRange": [
+        33,
+        48
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 79
+    },
+    {
+      "goldEgg": 4000,
+      "id": 80,
+      "info": "金蛋x4000",
+      "packageId": 320011810,
+      "rankRange": [
+        49,
+        68
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 80
+    },
+    {
+      "goldEgg": 0,
+      "id": 81,
+      "info": "福券x200",
+      "packageId": 320012001,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 81
+    },
+    {
+      "goldEgg": 1000,
+      "id": 82,
+      "info": "金蛋x1000",
+      "packageId": 320012002,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 82
+    },
+    {
+      "goldEgg": 800,
+      "id": 83,
+      "info": "金蛋x800",
+      "packageId": 320012003,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 83
+    },
+    {
+      "goldEgg": 400,
+      "id": 84,
+      "info": "金蛋x400",
+      "packageId": 320012004,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 84
+    },
+    {
+      "goldEgg": 200,
+      "id": 85,
+      "info": "金蛋x200",
+      "packageId": 320012005,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 85
+    },
+    {
+      "goldEgg": 160,
+      "id": 86,
+      "info": "金蛋x160",
+      "packageId": 320012006,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 86
+    },
+    {
+      "goldEgg": 100,
+      "id": 87,
+      "info": "金蛋x100",
+      "packageId": 320012007,
+      "rankRange": [
+        41,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 87
+    },
+    {
+      "goldEgg": 40,
+      "id": 88,
+      "info": "金蛋x40",
+      "packageId": 320012008,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 88
+    },
+    {
+      "goldEgg": 0,
+      "id": 90,
+      "info": "福券x500",
+      "packageId": 320012101,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 90
+    },
+    {
+      "goldEgg": 2000,
+      "id": 91,
+      "info": "金蛋x2000",
+      "packageId": 320012102,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 91
+    },
+    {
+      "goldEgg": 1600,
+      "id": 92,
+      "info": "金蛋x1600",
+      "packageId": 320012103,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 92
+    },
+    {
+      "goldEgg": 800,
+      "id": 93,
+      "info": "金蛋x800",
+      "packageId": 320012104,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 93
+    },
+    {
+      "goldEgg": 400,
+      "id": 94,
+      "info": "金蛋x400",
+      "packageId": 320012105,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 94
+    },
+    {
+      "goldEgg": 320,
+      "id": 95,
+      "info": "金蛋x320",
+      "packageId": 320012106,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 95
+    },
+    {
+      "goldEgg": 240,
+      "id": 96,
+      "info": "金蛋x240",
+      "packageId": 320012107,
+      "rankRange": [
+        41,
+        60
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 96
+    },
+    {
+      "goldEgg": 200,
+      "id": 97,
+      "info": "金蛋x200",
+      "packageId": 320012108,
+      "rankRange": [
+        61,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 97
+    },
+    {
+      "goldEgg": 80,
+      "id": 98,
+      "info": "金蛋x80",
+      "packageId": 320012109,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 98
+    },
+    {
+      "goldEgg": 0,
+      "id": 100,
+      "info": "福券x500",
+      "packageId": 320012201,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 100
+    },
+    {
+      "goldEgg": 10000,
+      "id": 101,
+      "info": "金蛋x10000",
+      "packageId": 320012202,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 101
+    },
+    {
+      "goldEgg": 4000,
+      "id": 102,
+      "info": "金蛋x4000",
+      "packageId": 320012203,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 102
+    },
+    {
+      "goldEgg": 2000,
+      "id": 103,
+      "info": "金蛋x2000",
+      "packageId": 320012204,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 103
+    },
+    {
+      "goldEgg": 1200,
+      "id": 104,
+      "info": "金蛋x1200",
+      "packageId": 320012205,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 104
+    },
+    {
+      "goldEgg": 800,
+      "id": 105,
+      "info": "金蛋x800",
+      "packageId": 320012206,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 105
+    },
+    {
+      "goldEgg": 600,
+      "id": 106,
+      "info": "金蛋x600",
+      "packageId": 320012207,
+      "rankRange": [
+        41,
+        60
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 106
+    },
+    {
+      "goldEgg": 500,
+      "id": 107,
+      "info": "金蛋x500",
+      "packageId": 320012208,
+      "rankRange": [
+        61,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 107
+    },
+    {
+      "goldEgg": 200,
+      "id": 108,
+      "info": "金蛋x200",
+      "packageId": 320012209,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 108
+    },
+    {
+      "goldEgg": 0,
+      "id": 110,
+      "info": "福券x5000",
+      "packageId": 320012301,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 110
+    },
+    {
+      "goldEgg": 0,
+      "id": 111,
+      "info": "福券x1200",
+      "packageId": 320012302,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 111
+    },
+    {
+      "goldEgg": 15000,
+      "id": 112,
+      "info": "金蛋x15000",
+      "packageId": 320012303,
+      "rankRange": [
+        3,
+        5
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 112
+    },
+    {
+      "goldEgg": 10000,
+      "id": 113,
+      "info": "金蛋x10000",
+      "packageId": 320012304,
+      "rankRange": [
+        6,
+        11
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 113
+    },
+    {
+      "goldEgg": 5000,
+      "id": 114,
+      "info": "金蛋x5000",
+      "packageId": 320012305,
+      "rankRange": [
+        12,
+        20
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 114
+    },
+    {
+      "goldEgg": 4000,
+      "id": 115,
+      "info": "金蛋x4000",
+      "packageId": 320012306,
+      "rankRange": [
+        21,
+        40
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 115
+    },
+    {
+      "goldEgg": 3200,
+      "id": 116,
+      "info": "金蛋x3200",
+      "packageId": 320012307,
+      "rankRange": [
+        41,
+        60
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 116
+    },
+    {
+      "goldEgg": 2000,
+      "id": 117,
+      "info": "金蛋x2000",
+      "packageId": 320012308,
+      "rankRange": [
+        61,
+        80
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 117
+    },
+    {
+      "goldEgg": 1000,
+      "id": 118,
+      "info": "金蛋x1000",
+      "packageId": 320012309,
+      "rankRange": [
+        81,
+        120
+      ],
+      "rewardBigCoin": 0,
+      "rewardId": 118
+    },
+    {
+      "goldEgg": 0,
+      "id": 201,
+      "info": "游戏豆x160000000",
+      "packageId": 0,
+      "rankRange": [
+        1,
+        1
+      ],
+      "rewardBigCoin": 160000000,
+      "rewardId": 201
+    },
+    {
+      "goldEgg": 0,
+      "id": 202,
+      "info": "游戏豆x88888000",
+      "packageId": 0,
+      "rankRange": [
+        2,
+        2
+      ],
+      "rewardBigCoin": 88888000,
+      "rewardId": 202
+    },
+    {
+      "goldEgg": 0,
+      "id": 203,
+      "info": "游戏豆x60000000",
+      "packageId": 0,
+      "rankRange": [
+        3,
+        3
+      ],
+      "rewardBigCoin": 60000000,
+      "rewardId": 203
+    },
+    {
+      "goldEgg": 0,
+      "id": 204,
+      "info": "游戏豆x40000000",
+      "packageId": 0,
+      "rankRange": [
+        4,
+        5
+      ],
+      "rewardBigCoin": 40000000,
+      "rewardId": 204
+    },
+    {
+      "goldEgg": 0,
+      "id": 205,
+      "info": "游戏豆x30000000",
+      "packageId": 0,
+      "rankRange": [
+        6,
+        8
+      ],
+      "rewardBigCoin": 30000000,
+      "rewardId": 205
+    },
+    {
+      "goldEgg": 0,
+      "id": 206,
+      "info": "游戏豆x26666000",
+      "packageId": 0,
+      "rankRange": [
+        9,
+        14
+      ],
+      "rewardBigCoin": 26666000,
+      "rewardId": 206
+    },
+    {
+      "goldEgg": 0,
+      "id": 207,
+      "info": "游戏豆x20000000",
+      "packageId": 0,
+      "rankRange": [
+        15,
+        22
+      ],
+      "rewardBigCoin": 20000000,
+      "rewardId": 207
+    },
+    {
+      "goldEgg": 0,
+      "id": 208,
+      "info": "游戏豆x16000000",
+      "packageId": 0,
+      "rankRange": [
+        23,
+        32
+      ],
+      "rewardBigCoin": 16000000,
+      "rewardId": 208
+    },
+    {
+      "goldEgg": 0,
+      "id": 209,
+      "info": "游戏豆x13000000",
+      "packageId": 0,
+      "rankRange": [
+        33,
+        45
+      ],
+      "rewardBigCoin": 13000000,
+      "rewardId": 209
+    },
+    {
+      "goldEgg": 0,
+      "id": 210,
+      "info": "游戏豆x11000000",
+      "packageId": 0,
+      "rankRange": [
+        46,
+        60
+      ],
+      "rewardBigCoin": 11000000,
+      "rewardId": 210
+    },
+    {
+      "goldEgg": 0,
+      "id": 211,
+      "info": "游戏豆x8888000",
+      "packageId": 0,
+      "rankRange": [
+        61,
+        80
+      ],
+      "rewardBigCoin": 8888000,
+      "rewardId": 211
+    }
+  ]
+}

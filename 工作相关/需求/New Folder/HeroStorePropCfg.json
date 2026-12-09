@@ -1,0 +1,13 @@
+{
+"HeroStorePropCfg":
+[
+{"id":"1","swithId":"1","goodsName":"每日免费福袋","itemId":"0","packageId":"1007100","purchaseWay":"0","jiaGe":"0","quotaWay":"1","quotaNum":"1","luckWenYuMap":{"20":20,"40":10,"80":5,"0":65}},
+{"id":"2","swithId":"1","goodsName":"每日纹玉礼盒","itemId":"0","packageId":"1007101","purchaseWay":"1","jiaGe":"10","quotaWay":"3","quotaNum":"7","luckWenYuMap":{"100":12,"200":8,"400":5,"600":3,"900":2,"0":70}},
+{"id":"3","swithId":"1","goodsName":"每周纹玉礼盒","itemId":"0","packageId":"1007102","purchaseWay":"1","jiaGe":"120","quotaWay":"2","quotaNum":"1"},
+{"id":"4","swithId":"1","goodsName":"普通纹玉礼盒","itemId":"2124","packageId":"1007103","purchaseWay":"2","jiaGe":"3","quotaWay":"0","quotaNum":"0"},
+{"id":"5","swithId":"1","goodsName":"高级纹玉礼盒","itemId":"2125","packageId":"1007104","purchaseWay":"2","jiaGe":"30","quotaWay":"0","quotaNum":"0"},
+{"id":"6","swithId":"1","goodsName":"尊享纹玉礼盒","itemId":"2126","packageId":"1007105","purchaseWay":"2","jiaGe":"128","quotaWay":"0","quotaNum":"0"}
+]
+}
+
+

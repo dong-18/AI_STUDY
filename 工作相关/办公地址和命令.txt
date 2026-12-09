@@ -1,0 +1,31 @@
+http://zengame.majiang/711401/?host=127.0.0.1:7805&userID=322476——http禅游麻将
+ sh mahjong.sh proto/MaJiangGame.proto
+ sh plat.sh proto/PlatEvent.proto 
+get /home/scmj_phone/work/config2/
+./oss_shell.sh payitem 32001 322472 100938 0 1 0 1 0 0 2
+http://10.10.1.70:8011/
+./s1_restart.sh && ./s2_restart.sh
+debug代码
+        byte[] bc = SubscriptionGuideProto.Req_GetSubscriptionGuideInfo.newBuilder().build().toByteArray();
+        SubscriptionGuideProto.Rsp_GetSubscriptionGuideInfo rc = SubscriptionGuideProto.Rsp_GetSubscriptionGuideInfo.newBuilder().build();
+        PlatPortInfo pc = new PlatPortInfo(GamePrivateProtoCode.GET_SUBSCRIPTION_GUIDE_INFO, bc, rc);
+        cmdMap.put(GamePrivateProtoCode.GET_SUBSCRIPTION_GUIDE_INFO, pc);
+        byte[] bc1 = SubscriptionGuideProto.Req_SetSubscriptionGuideInfo.newBuilder().build().toByteArray();
+        SubscriptionGuideProto.Rsp_SetSubscriptionGuideInfo rc1 = SubscriptionGuideProto.Rsp_SetSubscriptionGuideInfo.newBuilder().build();
+        PlatPortInfo pc1 = new PlatPortInfo(GamePrivateProtoCode.SET_SUBSCRIPTION_GUIDE, bc1, rc1);
+        cmdMap.put(GamePrivateProtoCode.SET_SUBSCRIPTION_GUIDE, pc1);
+Colin.wang@CH-□□□□ MINGW64 /d/project/MahJong (dev)
+$ ./addRobot802.bat 443
+jps   -lmvV |grep 4686
+./hotfix-online-java-405-multi.sh GameSvr com.zengame.GameSvr.Cmd.TableCmd /home/scmj_phone/work/Colin/TableCmd.java
+PlatEventMachine		if(cmdID == 10285){
+			cmdID = 14930;
+		}
+
+work】 hotupdate
+[scmj_phone@loc_qile henry]$ java -jar arthas-boot.jar
+grep -n --color=always "10383|1829184386" billStat.game2
+
+
+./hotfix-online-java-405-multi.sh GameServer com.zengame.games.server.service.BackpackService /home/scmj_phone/work/Colin/BackpackService.java
+    private int registerTime;//注册天数限制（闭区间）》=才生效，比如隔一天填个1就会生效

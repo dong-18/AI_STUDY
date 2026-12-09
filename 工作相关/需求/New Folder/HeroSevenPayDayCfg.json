@@ -1,0 +1,14 @@
+{
+"HeroSevenPayDayCfg":
+[
+{"cfgId":"1","day":"1","packageId":"620023835","pay":"30"},
+{"cfgId":"1","day":"2","packageId":"620023836","pay":"30"},
+{"cfgId":"1","day":"3","packageId":"620023837","pay":"30"},
+{"cfgId":"1","day":"4","packageId":"620023838","pay":"30"},
+{"cfgId":"1","day":"5","packageId":"620023839","pay":"30"},
+{"cfgId":"1","day":"6","packageId":"620023840","pay":"30"},
+{"cfgId":"1","day":"7","packageId":"620023841","pay":"30"}
+]
+}
+
+

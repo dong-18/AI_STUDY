@@ -1,0 +1,17 @@
+{
+"NewMaShenHandoutCfg":
+[
+{"channelIndex":"100000","shareVersion":"2","type":"1","baseCoin":"3000","extraCoin":"6000","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"2","type":"2","baseCoin":"9000","extraCoin":"0","dailyLimit":"8"},
+{"channelIndex":"100000","shareVersion":"3","type":"1","baseCoin":"3000","extraCoin":"6000","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"3","type":"2","baseCoin":"9000","extraCoin":"0","dailyLimit":"8"},
+{"channelIndex":"100000","shareVersion":"9","type":"1","baseCoin":"3000","extraCoin":"6000","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"9","type":"2","baseCoin":"9000","extraCoin":"0","dailyLimit":"8"},
+{"channelIndex":"100000","shareVersion":"10","type":"1","baseCoin":"3000","extraCoin":"6000","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"10","type":"2","baseCoin":"9000","extraCoin":"0","dailyLimit":"8"},
+{"channelIndex":"100000","shareVersion":"11","type":"1","baseCoin":"3000","extraCoin":"6000","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"11","type":"2","baseCoin":"9000","extraCoin":"0","dailyLimit":"8"}
+]
+}
+
+

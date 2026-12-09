@@ -1,0 +1,12 @@
+{
+"TicketCfg":
+[
+{"itemId":"100968","sceneIdList":[622,497,557,567,417,482,582,742,612,1142,882,957,967,897],"dailyCanUseTimes":"3","coinType":"25","priority":"0"},
+{"itemId":"100969","sceneIdList":[623,498,558,568,418,483,583,743,898,968,958,983,883,1143,613],"dailyCanUseTimes":"3","coinType":"25","priority":"0"},
+{"itemId":"100926","sceneIdList":[499,569,559,419,484,584,624,744,899,969,959,984,884,1144,614],"dailyCanUseTimes":"3","coinType":"25","priority":"0"},
+{"itemId":"100927","sceneIdList":[560,561,485,585,625,745,1145,485,985,960,615],"dailyCanUseTimes":"3","coinType":"25","priority":"0"},
+{"itemId":"100966","sceneIdList":[626,627,586,587,746,986,1146,616],"dailyCanUseTimes":"3","coinType":"25","priority":"0"}
+]
+}
+
+

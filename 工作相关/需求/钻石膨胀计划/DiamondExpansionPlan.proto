@@ -1,0 +1,39 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "DiamondExpansionPlanProto";
+import "proto/PlatEvent.proto";
+
+//14967 获取礼包信息
+message Req_GetExpansionPlanInfo{
+}
+
+message Rsp_GetExpansionPlanInfo{
+  	 repeated gift_info giftsInfo = 1; //礼包信息
+	optional int64 rewardTime= 2;//领取每日奖励时间
+	optional int64 startTime= 3;//活动开始时间
+	optional int64 endTime= 4;//活动结束时间
+	optional int64 dayReward= 5;//每日奖励金额
+	optional int32 payItemId= 6;//购买的itemId
+	optional EAwardRet ret = 7;
+}
+message gift_info{
+	optional int32 level= 1;//挡位
+	optional int32 itemId= 2;//礼包id
+  	repeated GoodsInfo goodsInfo = 3; //奖励
+	optional int32 diamondsNum = 4;//钻石数量
+	optional int32 incPercent= 5;//钻石数量百分比
+	optional int32 price= 6;//价格
+	optional int32 flagBuy= 7;//是否买过
+	optional int32 order= 8;//顺序
+}
+
+//14968 获取每日奖励
+message Req_SetExpansionPlanInfo{
+}
+
+message Rsp_SetExpansionPlanInfo{
+	optional int64 dayReward= 1;//每日奖励金额
+	optional EAwardRet ret = 2;
+}

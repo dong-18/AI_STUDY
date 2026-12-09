@@ -1,0 +1,37 @@
+{
+  "PackItemCfg":
+  [
+    {"itemId":886,"needRMB":1,"needGold":10,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":887,"needRMB":6,"needGold":60,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":888,"needRMB":12,"needGold":120,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":889,"needRMB":30,"needGold":300,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":890,"needRMB":68,"needGold":680,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":891,"needRMB":128,"needGold":1280,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":892,"needRMB":328,"needGold":3280,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":893,"needRMB":648,"needGold":6480,"canVideoTimes":0,"goodsType":2,"packType":1},
+    {"itemId":894,"needRMB":1,"needGold":10,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":895,"needRMB":6,"needGold":60,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":896,"needRMB":12,"needGold":120,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":897,"needRMB":30,"needGold":300,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":898,"needRMB":68,"needGold":680,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":899,"needRMB":128,"needGold":1280,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":1401,"needRMB":328,"needGold":3280,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":1402,"needRMB":648,"needGold":6480,"canVideoTimes":0,"goodsType":25,"packType":1},
+    {"itemId":1403,"needRMB":1,"needGold":10,"canVideoTimes":1,"goodsType":2,"packType":2},
+    {"itemId":1404,"needRMB":6,"needGold":60,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1405,"needRMB":12,"needGold":120,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1406,"needRMB":30,"needGold":300,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1407,"needRMB":68,"needGold":680,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1408,"needRMB":128,"needGold":1280,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1409,"needRMB":328,"needGold":3280,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1410,"needRMB":648,"needGold":6480,"canVideoTimes":0,"goodsType":2,"packType":2},
+    {"itemId":1411,"needRMB":1,"needGold":10,"canVideoTimes":1,"goodsType":25,"packType":2},
+    {"itemId":1412,"needRMB":6,"needGold":60,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1413,"needRMB":12,"needGold":120,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1414,"needRMB":30,"needGold":300,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1415,"needRMB":68,"needGold":680,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1416,"needRMB":128,"needGold":1280,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1417,"needRMB":328,"needGold":3280,"canVideoTimes":0,"goodsType":25,"packType":2},
+    {"itemId":1418,"needRMB":648,"needGold":6480,"canVideoTimes":0,"goodsType":25,"packType":2}
+  ]
+}

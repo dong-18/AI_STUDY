@@ -1,0 +1,13 @@
+{
+"ActivityGoodsCfg":
+[
+{"activityId":"1","needPoint":"5000","packageId":"10002024"},
+{"activityId":"1","needPoint":"2000","packageId":"10002025"},
+{"activityId":"1","needPoint":"3000","packageId":"10002026"},
+{"activityId":"2","needPoint":"5000","packageId":"10002024"},
+{"activityId":"2","needPoint":"2000","packageId":"10002025"},
+{"activityId":"2","needPoint":"3000","packageId":"10002026"}
+]
+}
+
+

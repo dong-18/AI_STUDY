@@ -1,0 +1,9 @@
+{
+"NewYearCfg":
+[
+{"round":"1","gameExpLimit":"4500","plusPackageId":"-1","normalPackageId":"-1","weekExpLimit":"-1","drawItemId":"100964","randomNumList":[80,80,80,6,80,80,6,60,60,60,60,60,34,34,6,34,34,34,20,20,20,6,20,6,20],"sceneStr":".*","giftMap":{"1822":"98-320013819"},"itemTransform":"60000","randomStep":"1000000","keyBonusMap":{"0-15":["1823-30-30-320013760-1","1824-128-50-320013761-1","1825-328-50-320013762-1","1826-648-60-320013763-3"]},"universalStickerItemId":"100967","stickerItemTransform":"60000","bigPackageId":"320013824","exchangeRatio":"5","stickerLimit":"99999","downRateList":[0,70,40,30],"bigAwardCount":"300","dailyAwardId":"320013764","discount":"60","previewAwardId":"320013990"},
+{"round":"2","gameExpLimit":"4500","plusPackageId":"-1","normalPackageId":"-1","weekExpLimit":"-1","drawItemId":"100964","randomNumList":[80,80,80,6,80,80,6,60,60,60,60,60,34,34,6,34,34,34,20,20,20,6,20,6,20],"sceneStr":".*","giftMap":{"1822":"98-320013819"},"itemTransform":"60000","randomStep":"1000000","keyBonusMap":{"0-15":["1823-30-30-320013760-1","1824-128-50-320013761-1","1825-328-50-320013762-1","1826-648-60-320013763-1"]},"universalStickerItemId":"100967","stickerItemTransform":"60000","bigPackageId":"320013824","exchangeRatio":"5","stickerLimit":"99999","downRateList":[0,70,40,30],"bigAwardCount":"300","dailyAwardId":"320013764","discount":"60","previewAwardId":"320013990"}
+]
+}
+
+

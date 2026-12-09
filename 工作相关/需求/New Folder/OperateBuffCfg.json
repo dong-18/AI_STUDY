@@ -1,0 +1,244 @@
+{
+  "OperateBuffCfg": [
+    {
+      "buffId": 1,
+      "buffType": 3,
+      "id": 1,
+      "interval": 0,
+      "price": 200,
+      "value": 5
+    },
+    {
+      "buffId": 2,
+      "buffType": 3,
+      "id": 2,
+      "interval": 0,
+      "price": 300,
+      "value": 7
+    },
+    {
+      "buffId": 3,
+      "buffType": 3,
+      "id": 3,
+      "interval": 0,
+      "price": 600,
+      "value": 9
+    },
+    {
+      "buffId": 4,
+      "buffType": 3,
+      "id": 4,
+      "interval": 0,
+      "price": 1000,
+      "value": 11
+    },
+    {
+      "buffId": 5,
+      "buffType": 3,
+      "id": 5,
+      "interval": 0,
+      "price": 1500,
+      "value": 13
+    },
+    {
+      "buffId": 6,
+      "buffType": 3,
+      "id": 6,
+      "interval": 0,
+      "price": 360,
+      "value": 8
+    },
+    {
+      "buffId": 7,
+      "buffType": 3,
+      "id": 7,
+      "interval": 0,
+      "price": 520,
+      "value": 12
+    },
+    {
+      "buffId": 8,
+      "buffType": 3,
+      "id": 8,
+      "interval": 0,
+      "price": 800,
+      "value": 16
+    },
+    {
+      "buffId": 9,
+      "buffType": 3,
+      "id": 9,
+      "interval": 0,
+      "price": 1300,
+      "value": 21
+    },
+    {
+      "buffId": 10,
+      "buffType": 3,
+      "id": 10,
+      "interval": 0,
+      "price": 2200,
+      "value": 26
+    },
+    {
+      "buffId": 11,
+      "buffType": 1,
+      "id": 11,
+      "interval": 0,
+      "price": 360,
+      "value": 1800
+    },
+    {
+      "buffId": 12,
+      "buffType": 1,
+      "id": 12,
+      "interval": 0,
+      "price": 520,
+      "value": 3600
+    },
+    {
+      "buffId": 13,
+      "buffType": 1,
+      "id": 13,
+      "interval": 0,
+      "price": 800,
+      "value": 5400
+    },
+    {
+      "buffId": 14,
+      "buffType": 1,
+      "id": 14,
+      "interval": 0,
+      "price": 1300,
+      "value": 5400
+    },
+    {
+      "buffId": 15,
+      "buffType": 1,
+      "id": 15,
+      "interval": 0,
+      "price": 2200,
+      "value": 5400
+    },
+    {
+      "buffId": 16,
+      "buffType": 2,
+      "id": 16,
+      "interval": 300,
+      "price": 360,
+      "value": 10
+    },
+    {
+      "buffId": 17,
+      "buffType": 2,
+      "id": 17,
+      "interval": 180,
+      "price": 520,
+      "value": 12
+    },
+    {
+      "buffId": 18,
+      "buffType": 2,
+      "id": 18,
+      "interval": 120,
+      "price": 800,
+      "value": 15
+    },
+    {
+      "buffId": 19,
+      "buffType": 2,
+      "id": 19,
+      "interval": 120,
+      "price": 1300,
+      "value": 20
+    },
+    {
+      "buffId": 20,
+      "buffType": 2,
+      "id": 20,
+      "interval": 0,
+      "price": 2200,
+      "value": 0
+    },
+    {
+      "buffId": 21,
+      "buffType": 4,
+      "id": 21,
+      "interval": 300,
+      "price": 360,
+      "value": 3
+    },
+    {
+      "buffId": 22,
+      "buffType": 4,
+      "id": 22,
+      "interval": 180,
+      "price": 520,
+      "value": 4
+    },
+    {
+      "buffId": 23,
+      "buffType": 4,
+      "id": 23,
+      "interval": 180,
+      "price": 800,
+      "value": 5
+    },
+    {
+      "buffId": 24,
+      "buffType": 4,
+      "id": 24,
+      "interval": 120,
+      "price": 1300,
+      "value": 6
+    },
+    {
+      "buffId": 25,
+      "buffType": 4,
+      "id": 25,
+      "interval": 0,
+      "price": 2200,
+      "value": 0
+    },
+    {
+      "buffId": 26,
+      "buffType": 5,
+      "id": 26,
+      "interval": 300,
+      "price": 360,
+      "value": 1
+    },
+    {
+      "buffId": 27,
+      "buffType": 5,
+      "id": 27,
+      "interval": 180,
+      "price": 520,
+      "value": 1
+    },
+    {
+      "buffId": 28,
+      "buffType": 5,
+      "id": 28,
+      "interval": 180,
+      "price": 800,
+      "value": 2
+    },
+    {
+      "buffId": 29,
+      "buffType": 5,
+      "id": 29,
+      "interval": 120,
+      "price": 1300,
+      "value": 2
+    },
+    {
+      "buffId": 30,
+      "buffType": 5,
+      "id": 30,
+      "interval": 60,
+      "price": 2200,
+      "value": 3
+    }
+  ]
+}

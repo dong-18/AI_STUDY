@@ -1,0 +1,12 @@
+{
+"RebirthGiftLevelCfg":
+[
+{"id":"1","pid":"1","level":"1","price":"1","lowerLimit":"200000000","upperLimit":"50000000000","returnRatio":"3","returnMax":"100000000"},
+{"id":"2","pid":"1","level":"2","price":"6","lowerLimit":"50000000000","upperLimit":"10000000000000","returnRatio":"4","returnMax":"9990000000"},
+{"id":"3","pid":"1","level":"3","price":"30","lowerLimit":"10000000000000","upperLimit":"50000000000000","returnRatio":"5","returnMax":"999000000000"},
+{"id":"4","pid":"1","level":"4","price":"68","lowerLimit":"50000000000000","upperLimit":"100000000000000","returnRatio":"7","returnMax":"5000000000000"},
+{"id":"5","pid":"1","level":"5","price":"98","lowerLimit":"100000000000000","upperLimit":"0","returnRatio":"10","returnMax":"50000000000000"}
+]
+}
+
+

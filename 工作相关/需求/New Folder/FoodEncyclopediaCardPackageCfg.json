@@ -1,0 +1,16 @@
+{
+"FoodEncyclopediaCardPackageCfg":
+[
+{"round":"1","id":"1","cardList":[1,2,3],"weightList":[75,23,2],"cardNumWeightList":[70,25,5]},
+{"round":"1","id":"2","cardList":[1,2,3,4],"weightList":[50,35,10,5],"cardNumWeightList":[55,35,10]},
+{"round":"1","id":"3","cardList":[1,2,3,4],"weightList":[30,25,30,15],"cardNumWeightList":[40,50,10]},
+{"round":"2","id":"1","cardList":[1,2,3],"weightList":[75,23,2],"cardNumWeightList":[70,25,5]},
+{"round":"2","id":"2","cardList":[1,2,3,4],"weightList":[50,35,10,5],"cardNumWeightList":[55,35,10]},
+{"round":"2","id":"3","cardList":[1,2,3,4],"weightList":[30,25,30,15],"cardNumWeightList":[40,50,10]},
+{"round":"3","id":"1","cardList":[1,2,3],"weightList":[75,23,2],"cardNumWeightList":[70,25,5]},
+{"round":"3","id":"2","cardList":[1,2,3,4],"weightList":[50,35,10,5],"cardNumWeightList":[55,35,10]},
+{"round":"3","id":"3","cardList":[1,2,3,4],"weightList":[30,25,30,15],"cardNumWeightList":[40,50,10]}
+]
+}
+
+

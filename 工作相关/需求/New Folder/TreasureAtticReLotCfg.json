@@ -1,0 +1,9 @@
+{
+"TreasureAtticReLotCfg":
+[
+{"channelIndex":"4000","poolId":"1","awards":"[10001793,10001791,10001792]","resettableReLotTimes":"0","rate":"100","resetReLotTimes":"0","desc":"再抽一次"},
+{"channelIndex":"4000","poolId":"2","awards":"[10001793,10001791,10001792]","resettableReLotTimes":"2","rate":"50","resetReLotTimes":"1","desc":"保底奖池"}
+]
+}
+
+

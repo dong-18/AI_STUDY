@@ -1,0 +1,6 @@
+{
+  "MKBKCfg": [
+    {"id":"10001","buff2V2Rate":"0.05","buffCoinRoundRate":"0.2","rewardTimes":"10000","dailySendCoin":"0","bankruptcySendCoin":"5000","dailyAttTimes":"4","noAddTimes":"8"},
+    {"id":"10011","buff2V2Rate":"0.08","buffCoinRoundRate":"0.2","rewardTimes":"10000","dailySendCoin":"1200000","bankruptcySendCoin":"50000","dailyAttTimes":"4","noAddTimes":"10"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+"HuntingTaskCfg":
+[
+{"id":"1","huntingId":"25","description":"今日充值30元","type":"2","target":"30","packageId":"320016821","resetWay":"0"},
+{"id":"2","huntingId":"25","description":"今日对局30局","type":"3","target":"30","packageId":"320016821","resetWay":"0"},
+{"id":"3","huntingId":"25","description":"今日消耗100钻石","type":"4","target":"100","packageId":"320016821","resetWay":"0"},
+{"id":"4","huntingId":"25","description":"今日消耗300钻石","type":"4","target":"300","packageId":"320016821","resetWay":"0"},
+{"id":"5","huntingId":"25","description":"今日消耗500钻石","type":"4","target":"500","packageId":"320016821","resetWay":"0"},
+{"id":"6","huntingId":"25","description":"今日消耗1000钻石","type":"4","target":"1000","packageId":"320016821","resetWay":"0"},
+{"id":"7","huntingId":"25","description":"今日消耗2000钻石","type":"4","target":"2000","packageId":"320016821","resetWay":"0"},
+{"id":"8","huntingId":"25","description":"活动期间抽奖3次","type":"5","target":"3","packageId":"320016821","resetWay":"-1"},
+{"id":"9","huntingId":"25","description":"活动期间抽奖10次","type":"5","target":"10","packageId":"320016821","resetWay":"-1"},
+{"id":"10","huntingId":"25","description":"活动期间抽奖30次","type":"5","target":"30","packageId":"320016821","resetWay":"-1"}
+]
+}
+
+

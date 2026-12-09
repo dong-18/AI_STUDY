@@ -1,0 +1,38 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.15 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.15">
+  <diagram name="第 1 页" id="id920MBnuR2DWFJDnXMs">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6YcG5H6p_z-XacnkZipB-1" value="stat_script代码库写脚本" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="520" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-2" value="根据时间获取打点文件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="380" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-3" value="脚本一般逻辑" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="530" y="330" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-4" value="读取文件后进行拆分" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="510" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-5" value="存入数据库，自己建表" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="545" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="6YcG5H6p_z-XacnkZipB-1" target="6YcG5H6p_z-XacnkZipB-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="560" as="sourcePoint" />
+            <mxPoint x="440" y="510" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-7" value="到0ss配置列表加上自己的菜单栏，自己建表的数据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="145" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6YcG5H6p_z-XacnkZipB-8" value="然后到游戏数据统计那里进行查看" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="145" y="840" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,11 @@
+{
+"KungFuWarOrderItemCfg":
+[
+{"itemId":"2026","itemName":"免费礼包","buyLimit":"1","orgPrice":"0","exp":"0","packageId":"1005001"},
+{"itemId":"2027","itemName":"初级礼包","buyLimit":"1","orgPrice":"30","exp":"200","packageId":"1005002"},
+{"itemId":"2028","itemName":"中级礼包","buyLimit":"1","orgPrice":"128","exp":"500","packageId":"1005003"},
+{"itemId":"2029","itemName":"高级礼包","buyLimit":"1","orgPrice":"328","exp":"1000","packageId":"1005004"}
+]
+}
+
+

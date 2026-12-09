@@ -1,0 +1,30 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "PermanentGiftProto";
+import "proto/PlatEvent.proto";
+
+//14963 获取礼包信息
+message Req_GetPermanentGiftInfo{
+}
+
+message Rsp_GetPermanentGiftInfo{
+	repeated gift_info info = 1;
+	optional int32 ret = 2; //1是成功 0是失败 2是参数异常
+}
+message gift_info{
+	optional int32 itemId = 1;//礼包id
+	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 num = 3;//剩余购买次数
+	optional double price = 4;//价格
+	optional int32 type = 5;//1是指尖币 2是游戏豆
+	optional int32 level = 6;//挡位1，2，3，从低到高
+	optional double originalPrice = 7;//价格
+}
+//14964 购买后礼包信息
+message Rsp_GetPermanentGiftReturn{
+	optional int32 itemId = 1;//礼包id
+	optional int32 num = 2;//剩余购买次数
+	optional int32 ret = 3; //1是成功 0是失败 2是参数异常
+}

@@ -1,0 +1,4895 @@
+{
+    "TurnCfg": [{
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-100": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "-100": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 101,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-100": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "-100": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 201,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-100": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "-100": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 301,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-100": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "-100": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 401,
+            "limitOutMap": {
+                "-1000": 1
+            },
+            "lossOutMap": {
+                "-1000": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 501,
+            "limitOutMap": {
+                "-1000": 1
+            },
+            "lossOutMap": {
+                "-1000": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 601,
+            "limitOutMap": {
+                "-1000": 1
+            },
+            "lossOutMap": {
+                "-1000": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 701,
+            "limitOutMap": {
+                "-1000": 1
+            },
+            "lossOutMap": {
+                "-1000": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 801,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 901,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1001,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1101,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 300,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-100": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-100": 1
+            },
+            "round": 1,
+            "scoreConvert": 0,
+            "turnNum": 1,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 2,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-50": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "-50": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 102,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-50": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "-50": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 202,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-50": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "-50": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 302,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "-50": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "-50": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 402,
+            "limitOutMap": {
+                "-500": 1
+            },
+            "lossOutMap": {
+                "-500": 1
+            },
+            "playerNum": 258,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 502,
+            "limitOutMap": {
+                "-500": 1
+            },
+            "lossOutMap": {
+                "-500": 1
+            },
+            "playerNum": 258,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 602,
+            "limitOutMap": {
+                "-500": 1
+            },
+            "lossOutMap": {
+                "-500": 1
+            },
+            "playerNum": 258,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 702,
+            "limitOutMap": {
+                "-500": 1
+            },
+            "lossOutMap": {
+                "-500": 1
+            },
+            "playerNum": 258,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 802,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 902,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1002,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1102,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 256,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "-50": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "-50": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 2,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 3,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 103,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 203,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 303,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 403,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 218,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 503,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 218,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 603,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 218,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 703,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 218,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 803,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 903,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1003,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1103,
+            "limitOutMap": {
+                "0": 1
+            },
+            "lossOutMap": {
+                "0": 1
+            },
+            "playerNum": 212,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "0": 1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 3,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 4,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 104,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320011101,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 204,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320011201,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 304,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320011301,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "0": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 404,
+            "limitOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "playerNum": 176,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 4,
+            "winOutMap": {
+                "1100": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 504,
+            "limitOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "playerNum": 176,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 4,
+            "winOutMap": {
+                "1100": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 604,
+            "limitOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "playerNum": 176,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 4,
+            "winOutMap": {
+                "1100": 1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 704,
+            "limitOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1700": 0.2,
+                "2200": 0.1
+            },
+            "playerNum": 176,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 4,
+            "winOutMap": {
+                "1100": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 804,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320011405,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 904,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320012006,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1004,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320011607,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1104,
+            "limitOutMap": {
+                "200": 1,
+                "400": 0.2,
+                "600": 0.1
+            },
+            "lossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "playerNum": 172,
+            "reliveGoodsId": 320012102,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "100": 1,
+                "200": 0.2,
+                "300": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "0": 1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 4,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 5,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 105,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320011102,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 205,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320011202,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 305,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320011302,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 405,
+            "limitOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "lossOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 5,
+            "winOutMap": {
+                "1700": 1,
+                "2800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 505,
+            "limitOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "lossOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 5,
+            "winOutMap": {
+                "1700": 1,
+                "2800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 605,
+            "limitOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "lossOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 5,
+            "winOutMap": {
+                "1700": 1,
+                "2800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 705,
+            "limitOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "lossOutMap": {
+                "2200": 1,
+                "2800": 0.2,
+                "3300": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 5,
+            "winOutMap": {
+                "1700": 1,
+                "2800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 805,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320011407,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 905,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320012106,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1005,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320012402,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 1105,
+            "limitOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "800": 0.1
+            },
+            "lossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "playerNum": 136,
+            "reliveGoodsId": 320012405,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "200": 1,
+                "300": 0.2,
+                "400": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 5,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 6,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 106,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320011103,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 206,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320011203,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 306,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320011303,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 406,
+            "limitOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "lossOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 6,
+            "winOutMap": {
+                "2400": 1,
+                "3000": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 506,
+            "limitOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "lossOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 6,
+            "winOutMap": {
+                "2400": 1,
+                "3000": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 606,
+            "limitOutMap": {
+                "10000": 0.2,
+                "13000": 0.1,
+                "6000": 1,
+                "8000": 0.3
+            },
+            "lossOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 6,
+            "winOutMap": {
+                "2400": 1,
+                "3000": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 706,
+            "limitOutMap": {
+                "10000": 0.2,
+                "13000": 0.1,
+                "6000": 1,
+                "8000": 0.3
+            },
+            "lossOutMap": {
+                "3000": 1,
+                "4000": 0.3,
+                "5000": 0.2,
+                "6500": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 6,
+            "winOutMap": {
+                "2400": 1,
+                "3000": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": true,
+            "id": 806,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320012006,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 906,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320011103,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1006,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320012206,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1106,
+            "limitOutMap": {
+                "1000": 0.2,
+                "1200": 0.1,
+                "600": 1,
+                "800": 0.3
+            },
+            "lossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "playerNum": 100,
+            "reliveGoodsId": 320011704,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "300": 1,
+                "400": 0.3,
+                "500": 0.2,
+                "600": 0.1
+            },
+            "reliveMaxScore": 800,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 6,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 7,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 107,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011104,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 207,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011204,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 307,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011304,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "100": 1,
+                "200": 0.1
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "100": 1,
+                "200": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 407,
+            "limitOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "lossOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 7,
+            "winOutMap": {
+                "3500": 1,
+                "4500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 507,
+            "limitOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "lossOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 7,
+            "winOutMap": {
+                "3500": 1,
+                "4500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 607,
+            "limitOutMap": {
+                "11000": 1,
+                "14000": 0.3,
+                "16000": 0.2,
+                "18000": 0.1
+            },
+            "lossOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 7,
+            "winOutMap": {
+                "4000": 1,
+                "4500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 707,
+            "limitOutMap": {
+                "11000": 1,
+                "14000": 0.3,
+                "16000": 0.2,
+                "18000": 0.1
+            },
+            "lossOutMap": {
+                "5500": 1,
+                "7000": 0.3,
+                "8000": 0.2,
+                "9000": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 7,
+            "winOutMap": {
+                "4000": 1,
+                "4500": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 807,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011610,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 907,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011406,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1007,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011603,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1107,
+            "limitOutMap": {
+                "1000": 1,
+                "1200": 0.3,
+                "1400": 0.2,
+                "1600": 0.1
+            },
+            "lossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "playerNum": 72,
+            "reliveGoodsId": 320011703,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "500": 1,
+                "600": 0.3,
+                "700": 0.2,
+                "800": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 7,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 8,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 108,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320011105,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 208,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320011205,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 308,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320011305,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 408,
+            "limitOutMap": {
+                "15000": 1,
+                "17000": 0.3,
+                "19000": 0.2,
+                "21000": 0.1
+            },
+            "lossOutMap": {
+                "10500": 0.1,
+                "7500": 1,
+                "8500": 0.3,
+                "9500": 0.2
+            },
+            "playerNum": 36,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 8,
+            "winOutMap": {
+                "5000": 1,
+                "6500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 508,
+            "limitOutMap": {
+                "15000": 1,
+                "17000": 0.3,
+                "19000": 0.2,
+                "21000": 0.1
+            },
+            "lossOutMap": {
+                "10500": 0.1,
+                "7500": 1,
+                "8500": 0.3,
+                "9500": 0.2
+            },
+            "playerNum": 36,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 8,
+            "winOutMap": {
+                "5000": 1,
+                "6500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 608,
+            "limitOutMap": {
+                "15000": 1,
+                "17000": 0.3,
+                "19000": 0.2,
+                "21000": 0.1
+            },
+            "lossOutMap": {
+                "10500": 0.1,
+                "7500": 1,
+                "8500": 0.3,
+                "9500": 0.2
+            },
+            "playerNum": 36,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 8,
+            "winOutMap": {
+                "5500": 1,
+                "6500": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 708,
+            "limitOutMap": {
+                "15000": 1,
+                "17000": 0.3,
+                "19000": 0.2,
+                "21000": 0.1
+            },
+            "lossOutMap": {
+                "10500": 0.1,
+                "7500": 1,
+                "8500": 0.3,
+                "9500": 0.2
+            },
+            "playerNum": 36,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 8,
+            "winOutMap": {
+                "5500": 1,
+                "6500": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 808,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320011609,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 908,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320011606,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1008,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320012403,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1108,
+            "limitOutMap": {
+                "1200": 1,
+                "1400": 0.3,
+                "1600": 0.2,
+                "1800": 0.1
+            },
+            "lossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "playerNum": 48,
+            "reliveGoodsId": 320012406,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "600": 1,
+                "700": 0.3,
+                "800": 0.2,
+                "900": 0.1
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 8,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 9,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 109,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320011106,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 209,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320011206,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 309,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320011306,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 409,
+            "limitOutMap": {
+                "18000": 1,
+                "20000": 0.3,
+                "22000": 0.2,
+                "24000": 0.1
+            },
+            "lossOutMap": {
+                "10000": 0.3,
+                "11000": 0.2,
+                "12000": 0.1,
+                "9000": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 9,
+            "winOutMap": {
+                "7500": 1,
+                "9000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 509,
+            "limitOutMap": {
+                "18000": 1,
+                "20000": 0.3,
+                "22000": 0.2,
+                "24000": 0.1
+            },
+            "lossOutMap": {
+                "10000": 0.3,
+                "11000": 0.2,
+                "12000": 0.1,
+                "9000": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 9,
+            "winOutMap": {
+                "7500": 1,
+                "9000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 609,
+            "limitOutMap": {
+                "18000": 1,
+                "20000": 0.3,
+                "22000": 0.2,
+                "24000": 0.1
+            },
+            "lossOutMap": {
+                "10000": 0.3,
+                "11000": 0.2,
+                "12000": 0.1,
+                "9000": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 9,
+            "winOutMap": {
+                "7500": 1,
+                "9000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 709,
+            "limitOutMap": {
+                "18000": 1,
+                "20000": 0.3,
+                "22000": 0.2,
+                "24000": 0.1
+            },
+            "lossOutMap": {
+                "10000": 0.3,
+                "11000": 0.2,
+                "12000": 0.1,
+                "9000": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 9,
+            "winOutMap": {
+                "7500": 1,
+                "9000": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 809,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320012106,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 909,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320012401,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1009,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320012404,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1109,
+            "limitOutMap": {
+                "1400": 1,
+                "1600": 0.3,
+                "1800": 0.2,
+                "2000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "playerNum": 32,
+            "reliveGoodsId": 320012407,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 0.1,
+                "700": 1,
+                "800": 0.3,
+                "900": 0.2
+            },
+            "reliveMaxScore": 900,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 9,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2,
+                "700": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 10,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 110,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320011107,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 210,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320011207,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 310,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320011307,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "200": 1,
+                "400": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "200": 1,
+                "400": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 410,
+            "limitOutMap": {
+                "18000": 1,
+                "23000": 0.3,
+                "27000": 0.2,
+                "29000": 0.1
+            },
+            "lossOutMap": {
+                "11500": 0.3,
+                "13500": 0.2,
+                "14500": 0.1,
+                "9500": 1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 10,
+            "winOutMap": {
+                "8000": 1,
+                "9500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 510,
+            "limitOutMap": {
+                "18000": 1,
+                "23000": 0.3,
+                "27000": 0.2,
+                "29000": 0.1
+            },
+            "lossOutMap": {
+                "11500": 0.3,
+                "13500": 0.2,
+                "14500": 0.1,
+                "9500": 1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 10,
+            "winOutMap": {
+                "8000": 1,
+                "9500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 610,
+            "limitOutMap": {
+                "18000": 1,
+                "23000": 0.3,
+                "27000": 0.2,
+                "29000": 0.1
+            },
+            "lossOutMap": {
+                "11500": 0.3,
+                "13500": 0.2,
+                "14500": 0.1,
+                "9500": 1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 10,
+            "winOutMap": {
+                "8500": 1,
+                "9500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 710,
+            "limitOutMap": {
+                "18000": 1,
+                "23000": 0.3,
+                "27000": 0.2,
+                "29000": 0.1
+            },
+            "lossOutMap": {
+                "11500": 0.3,
+                "13500": 0.2,
+                "14500": 0.1,
+                "9500": 1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 10,
+            "winOutMap": {
+                "10000": 0.2,
+                "9000": 1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 810,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320011606,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 910,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320012002,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1010,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 32001945,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1110,
+            "limitOutMap": {
+                "1800": 1,
+                "2400": 0.3,
+                "2600": 0.2,
+                "2800": 0.1
+            },
+            "lossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "playerNum": 20,
+            "reliveGoodsId": 320012408,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1200": 0.3,
+                "1300": 0.2,
+                "1400": 0.1,
+                "900": 1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 10,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 11,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 111,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320011108,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 211,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320011208,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 311,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320011308,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 411,
+            "limitOutMap": {
+                "27000": 1,
+                "35000": 0.3,
+                "37000": 0.2,
+                "41000": 0.1
+            },
+            "lossOutMap": {
+                "13500": 1,
+                "17500": 0.3,
+                "18500": 0.2,
+                "20500": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 11,
+            "winOutMap": {
+                "10500": 1,
+                "11500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 511,
+            "limitOutMap": {
+                "27000": 1,
+                "35000": 0.3,
+                "37000": 0.2,
+                "41000": 0.1
+            },
+            "lossOutMap": {
+                "13500": 1,
+                "17500": 0.3,
+                "18500": 0.2,
+                "20500": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 11,
+            "winOutMap": {
+                "10500": 1,
+                "11500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 611,
+            "limitOutMap": {
+                "29000": 1,
+                "37000": 0.3,
+                "39000": 0.2,
+                "43000": 0.1
+            },
+            "lossOutMap": {
+                "14500": 1,
+                "18500": 0.3,
+                "19500": 0.2,
+                "21500": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 11,
+            "winOutMap": {
+                "12500": 1,
+                "13500": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 711,
+            "limitOutMap": {
+                "29000": 1,
+                "37000": 0.3,
+                "39000": 0.2,
+                "43000": 0.1
+            },
+            "lossOutMap": {
+                "14500": 1,
+                "18500": 0.3,
+                "19500": 0.2,
+                "21500": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 11,
+            "winOutMap": {
+                "12500": 1,
+                "13500": 0.2
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 811,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320012002,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 911,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320012102,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1011,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320011703,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 1,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1111,
+            "limitOutMap": {
+                "2000": 1,
+                "2600": 0.2,
+                "3000": 0.1
+            },
+            "lossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "playerNum": 12,
+            "reliveGoodsId": 320012409,
+            "reliveLimitTime": 90,
+            "reliveLossOutMap": {
+                "1000": 1,
+                "1300": 0.3,
+                "1400": 0.2,
+                "1500": 0.1
+            },
+            "reliveMaxScore": 1000,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 11,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 12,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 112,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 212,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 312,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "400": 1,
+                "600": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "400": 1,
+                "600": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 412,
+            "limitOutMap": {
+                "99999": 1
+            },
+            "lossOutMap": {
+                "16000": 1,
+                "19500": 0.3,
+                "21500": 0.2,
+                "24500": 0.1
+            },
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 12,
+            "winOutMap": {
+                "14000": 1,
+                "15000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 512,
+            "limitOutMap": {
+                "99999": 1
+            },
+            "lossOutMap": {
+                "16000": 1,
+                "19500": 0.3,
+                "21500": 0.2,
+                "24500": 0.1
+            },
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 12,
+            "winOutMap": {
+                "14000": 1,
+                "15000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 612,
+            "limitOutMap": {
+                "99999": 1
+            },
+            "lossOutMap": {
+                "19000": 1,
+                "21500": 0.3,
+                "23500": 0.2,
+                "26500": 0.1
+            },
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 12,
+            "winOutMap": {
+                "16000": 1,
+                "18000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 256,
+            "firstReliveFreeForAllMatch": false,
+            "id": 712,
+            "limitOutMap": {
+                "99999": 1
+            },
+            "lossOutMap": {
+                "20000": 1,
+                "21500": 0.3,
+                "23500": 0.2,
+                "26500": 0.1
+            },
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 12,
+            "winOutMap": {
+                "16000": 1,
+                "18000": 0.2
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 812,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 912,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1012,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1112,
+            "limitOutMap": {
+                "999999": 1
+            },
+            "lossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "playerNum": 8,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveLossOutMap": {
+                "1100": 1,
+                "1400": 0.3,
+                "1500": 0.2,
+                "1600": 0.1
+            },
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "reliveWinOutMap": {
+                "500": 1,
+                "700": 0.2
+            },
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 12,
+            "winOutMap": {
+                "500": 1,
+                "700": 0.2,
+                "800": 0.1
+            }
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 13,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 113,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 213,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 313,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 413,
+            "playerNum": 2,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 513,
+            "playerNum": 2,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 613,
+            "playerNum": 2,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 713,
+            "playerNum": 2,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.35,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 813,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 913,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1013,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }, {
+            "canSave": 0,
+            "combineScore": 0,
+            "fengDing": 0,
+            "firstReliveFreeForAllMatch": false,
+            "id": 1113,
+            "playerNum": 4,
+            "reliveGoodsId": 0,
+            "reliveLimitTime": 0,
+            "reliveMaxScore": 0,
+            "reliveScore": 0,
+            "round": 1,
+            "scoreConvert": 0.4,
+            "turnNum": 13
+        }
+    ]
+}

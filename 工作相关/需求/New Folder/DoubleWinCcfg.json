@@ -1,0 +1,12 @@
+{
+"DoubleWinCcfg":
+[
+{"id":"1","min":"0","max":"5000","doubleMin":"2","doubleMax":"4","percentSign":"0","limit":"20000"},
+{"id":"2","min":"5000","max":"10000","doubleMin":"2","doubleMax":"2","percentSign":"0","limit":"20000"},
+{"id":"3","min":"10000","max":"20000","doubleMin":"80","doubleMax":"99","percentSign":"1","limit":"20000"},
+{"id":"4","min":"20000","max":"30000","doubleMin":"60","doubleMax":"80","percentSign":"1","limit":"20000"},
+{"id":"5","min":"30000","max":"60000","doubleMin":"50","doubleMax":"60","percentSign":"1","limit":"20000"}
+]
+}
+
+

@@ -1,0 +1,14 @@
+{
+  "channel": "zhangqu.zjscmj.5006000051",
+  "startDate": "2021-10-15 12:20:00",
+  "endDate": "2021-11-30 23:59:59",
+  "sceneIdSet": [
+    454
+  ],
+  "lotterySceneIdSet": [
+    452,
+    453,
+    454
+  ],
+  "needLimit": "0"
+}

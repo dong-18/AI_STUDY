@@ -1,0 +1,10 @@
+{
+"HeroStoreCfg":
+[
+{"id":"205","swithId":"1","heroItemId":"100205","gainWay":"1","wenYuNum":"666","heroQuality":"4"},
+{"id":"210","swithId":"1","heroItemId":"100210","gainWayStr":"2009","gainWay":"0","heroQuality":"5"},
+{"id":"211","swithId":"1","heroItemId":"100211","gainWayStr":"2011","gainWay":"0","heroQuality":"2"}
+]
+}
+
+

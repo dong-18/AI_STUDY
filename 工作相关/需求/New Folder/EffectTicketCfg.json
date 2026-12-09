@@ -1,0 +1,12 @@
+{
+"EffectTicketCfg":
+[
+{"effectId":"901","sceneIdList":[622,497,557,567,417,482,582,592,632,662,742,612,1142,882,957,967,897],"dailyCanUseTimes":"99","coinType":"25"},
+{"effectId":"902","sceneIdList":[623,498,558,568,418,483,583,593,633,663,743,898,968,958,983,883,1143,613],"dailyCanUseTimes":"99","coinType":"25"},
+{"effectId":"903","sceneIdList":[499,569,559,419,484,584,624,594,634,664,744,899,969,959,984,884,1144,614],"dailyCanUseTimes":"99","coinType":"25"},
+{"effectId":"904","sceneIdList":[560,561,485,585,625,595,635,665,745,1145,485,985,960,615],"dailyCanUseTimes":"99","coinType":"25"},
+{"effectId":"905","sceneIdList":[626,627,586,596,587,636,666,746,986.1146,616],"dailyCanUseTimes":"99","coinType":"25"}
+]
+}
+
+

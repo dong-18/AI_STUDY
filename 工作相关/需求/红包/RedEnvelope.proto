@@ -1,0 +1,64 @@
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "RedEnvelopeProto";
+
+//14947 分享红包初始化
+message Req_GetRedEnvelopeInfo{
+}
+
+message Rsp_GetRedEnvelopeInfo{
+	optional EAwardRet state = 1;//4.还没有分享 2.没有领完 3.领完了 0.失败
+	optional int64 num = 2;//指尖币数量
+	repeated UserReceiveInfo info = 3;//领取信息
+}
+//14948 分享红包
+message Req_SetRedEnvelope{
+}
+
+message Rsp_SetRedEnvelope{
+	optional string uuid = 1;//链接所带的uuid，失败为null
+	optional EAwardRet state = 2;//1.成功 2.没有领完 3.领完了 0.失败
+}
+
+//14949 领取红包初始化
+message Req_ReceiveRedEnvelopeDate{
+	optional string uuid = 1;//链接所带的uuid
+}
+
+message Rsp_ReceiveRedEnvelopeDate{
+	optional int64 userId = 1;//用户名
+	optional string gamePicUrl = 2;//头像
+	optional string gamePicUrl2 = 3;//新头像
+	optional string gameNickName = 4;//用户名
+	optional EAwardRet state = 5;//1.成功 0.失败 3.领完了 5.过期 7.超出一天领的红包限制
+	optional string uuid = 6;//链接所带的uuid
+	repeated UserReceiveInfo info = 7;//领取信息
+}
+//14950 领取红包
+message Req_ReceiveRedEnvelope{
+	optional string uuid = 1;//链接所带的uuid
+}
+
+message Rsp_ReceiveRedEnvelope{
+	repeated UserReceiveInfo info = 1;//领取信息
+	optional EAwardRet state = 2;//1.成功 0.失败 7.超出一天领的红包限制 5.过期 6.领过了3.领完了
+	optional string uuid = 3;//链接所带的uuid
+}
+message UserReceiveInfo{
+	optional int64 num = 1;//指尖币数量
+	optional int64 userId = 2;
+	optional string gamePicUrl = 3;//头像
+	optional string gamePicUrl2 = 4;//新头像
+	optional string gameNickName = 5;//用户名
+}
+enum EAwardRet{
+	FAILD = 0;//失败
+	SUCCESS = 1; //成功
+      	NOT_RECEIVED_ALL= 2;//没有领完
+       	FINISHED_RECEIVING= 3;//领完了
+       	NO_SHARES_YET = 4;//还没有分享
+      	EXPIRED= 5;//过期
+      	RECEIVED= 6;//领过了
+	EXCEEDING_LIMITS = 7;//超出限制
+}

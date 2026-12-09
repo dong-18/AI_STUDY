@@ -1,0 +1,17 @@
+{
+"CardTableLotteryTwoAwardCfg":
+[
+{"round":"1","lv":"1","targetNum":"2","packageId":"320017018"},
+{"round":"1","lv":"2","targetNum":"4","packageId":"320017019"},
+{"round":"1","lv":"3","targetNum":"8","packageId":"320017020"},
+{"round":"1","lv":"4","targetNum":"10","packageId":"320017021"},
+{"round":"1","lv":"5","targetNum":"12","packageId":"320017022"},
+{"round":"2","lv":"1","targetNum":"2","packageId":"320017018"},
+{"round":"2","lv":"2","targetNum":"4","packageId":"320017019"},
+{"round":"2","lv":"3","targetNum":"8","packageId":"320017020"},
+{"round":"2","lv":"4","targetNum":"10","packageId":"320017021"},
+{"round":"2","lv":"5","targetNum":"12","packageId":"320017022"}
+]
+}
+
+

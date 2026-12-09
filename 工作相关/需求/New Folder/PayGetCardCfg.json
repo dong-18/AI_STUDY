@@ -1,0 +1,15 @@
+{
+"PayGetCardCfg":
+[
+{"pay":"3","getRate":"0.5","cardGetRangeList":[1,5]},
+{"pay":"6","getRate":"0.5","cardGetRangeList":[3,10]},
+{"pay":"18","getRate":"0.5","cardGetRangeList":[10,20]},
+{"pay":"30","getRate":"0.5","cardGetRangeList":[30,50]},
+{"pay":"68","getRate":"0.5","cardGetRangeList":[50,100]},
+{"pay":"128","getRate":"0.5","cardGetRangeList":[100,150]},
+{"pay":"328","getRate":"0.5","cardGetRangeList":[200,300]},
+{"pay":"648","getRate":"0.5","cardGetRangeList":[500,600]}
+]
+}
+
+

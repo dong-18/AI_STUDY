@@ -1,0 +1,12 @@
+{
+"MJMasterPathBaseCfgV2":
+[
+{"channel":"1000","activityStartDate":"2023-5-1 0:00:00","activityEndDate":"-1","playIDs":"[866,893,901,898,891,885,883,870,895,869,868,867,803,911]"},
+{"channel":"2000","activityStartDate":"2023-5-1 0:00:00","activityEndDate":"-1","playIDs":"[866,867,868,869,870,883,885,886,891,893,895,898,901,911]"},
+{"channel":"3000","activityStartDate":"2023-5-1 0:00:00","activityEndDate":"-1","playIDs":"[866,893,901,898,891,885,883,870,895,869,868,867,803]","rankStartDate":"2023-5-1 0:00:00","rankEndDate":"2023-11-1 0:00:00","rankIndex":"1","dailyAward":"1002255"},
+{"channel":"4000","activityStartDate":"2023-5-1 0:00:00","activityEndDate":"-1","playIDs":"[866,893,901,898,891,885,883,870,895,869,868,867,803,911]","rankStartDate":"2023-5-1 0:00:00","rankEndDate":"2023-12-1 0:00:00","rankIndex":"2","dailyAward":"1002255"},
+{"channel":"5000","activityStartDate":"2023-5-1 0:00:00","activityEndDate":"-1","playIDs":"[866,893,901,898,891,885,883,870,895,869,868,867,803,911]"}
+]
+}
+
+

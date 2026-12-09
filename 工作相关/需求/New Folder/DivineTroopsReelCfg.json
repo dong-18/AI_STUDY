@@ -1,0 +1,14 @@
+{
+"DivineTroopsReelCfg":
+[
+{"gameExpLimit":"10000","packageId":"320017080","round":"1","weekExpLimit":"5000","addRate":"50","normalPackageId":"-1"},
+{"gameExpLimit":"10000","packageId":"320017280","round":"2","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"},
+{"gameExpLimit":"10000","packageId":"320017280","round":"3","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"},
+{"gameExpLimit":"10000","packageId":"320017080","round":"4","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"},
+{"gameExpLimit":"10000","packageId":"320017280","round":"5","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"},
+{"gameExpLimit":"10000","packageId":"320018880","round":"6","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"},
+{"gameExpLimit":"10000","packageId":"320018880","round":"7","weekExpLimit":"5000","addRate":"50","normalPackageId":"320017281"}
+]
+}
+
+

@@ -1,0 +1,10 @@
+{
+"ThreeRobotCoinCfg":
+[
+{"id":"1","coinRangeList":[[-1,0.15],[-1,0.15]]},
+{"id":"2","coinRangeList":[[-1,0.15],[0.3,0.5]]},
+{"id":"3","coinRangeList":[[0.3,0.4],[0.3,0.4]]}
+]
+}
+
+

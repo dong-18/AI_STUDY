@@ -1,0 +1,16 @@
+{
+"MedalExchangeCfg":
+[
+{"round":"1","exchangeId":"1","desc":"雀圣场入场券","integral":"40","limit":"1","label":"3","packageId":"320020250"},
+{"round":"1","exchangeId":"2","desc":"120万亿","integral":"40","limit":"1","label":"3","packageId":"320020251"},
+{"round":"1","exchangeId":"3","desc":"20万亿","integral":"8","limit":"2","packageId":"320020252"},
+{"round":"1","exchangeId":"4","desc":"轩辕剑碎片*1","integral":"4","limit":"5","packageId":"320020253"},
+{"round":"1","exchangeId":"5","desc":"月度活动抽奖币","integral":"4","limit":"5","packageId":"320020254"},
+{"round":"1","exchangeId":"6","desc":"五行牌桌*永久","integral":"120","limit":"1","packageId":"320020255"},
+{"round":"1","exchangeId":"7","desc":"五行牌背*永久","integral":"80","limit":"1","packageId":"320020256"},
+{"round":"1","exchangeId":"8","desc":"五行头像框*永久","integral":"80","limit":"1","packageId":"320020257"},
+{"round":"1","exchangeId":"9","desc":"火焰术互动表情*永久","integral":"100","limit":"1","packageId":"320020258"}
+]
+}
+
+

@@ -1,0 +1,9 @@
+{
+"HeroDiscountsCfg":
+[
+{"id":"1","startTime":"2023.11.20","endTime":"2024.12.30","heroId":"206","itemId":"1751","limitations":"4","debrisPkIdList":[320013501,320013502,320013503],"debrisProbList":[80,95,100]},
+{"id":"2","startTime":"2023.11.20","endTime":"2024.12.30","heroId":"207","itemId":"1782","limitations":"4","debrisPkIdList":[320013505,320013506,320013507],"debrisProbList":[80,95,100]}
+]
+}
+
+

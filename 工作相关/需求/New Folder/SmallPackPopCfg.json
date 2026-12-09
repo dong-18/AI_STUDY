@@ -1,0 +1,9 @@
+{
+"SmallPackPopCfg":
+[
+{"type":"1","needRoundMap":{},"needRoundTotalTimes":"0","fingerLevelLower":"10","fingerLevelUpper":"11","payRangeMap":{"7":[0,10]},"packRefreshDay":"1","limitBuySeconds":"86402"},
+{"type":"2","needRoundMap":{},"needRoundTotalTimes":"0","fingerLevelLower":"0","fingerLevelUpper":"11","payRangeMap":{"7":[0,10000]},"packRefreshDay":"1","limitBuySeconds":"86400"}
+]
+}
+
+

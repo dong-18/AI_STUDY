@@ -1,0 +1,15 @@
+{
+"XiYouDiscRandomCfg":
+[
+{"discRandomId":"1001","buffWeightMap":{"7":200,"8":200,"9":67,"10":200},"defaultEventMapList":[{"26":7},{"27":7},{"15":5}],"discId":"1","eventCountWeightMap":{"7":20,"8":20,"9":100,"10":100,"11":20,"12":20}},
+{"discRandomId":"2001","buffWeightMap":{"7":200,"8":200,"9":200,"10":200},"defaultEventMapList":[{"26":7},{"27":7},{"15":5}],"discId":"2","eventCountWeightMap":{"5":20,"6":20,"7":100,"8":100,"9":20,"10":20}},
+{"discRandomId":"3001","buffWeightMap":{"7":20,"8":20,"9":0,"10":20},"defaultEventMapList":[{"26":7},{"27":7},{"15":5},{"33":5}],"discId":"3","eventCountWeightMap":{"7":20,"8":20,"9":100,"10":100,"11":20,"12":20}},
+{"discRandomId":"4001","buffWeightMap":{"7":20,"8":20,"9":20,"10":20},"defaultEventMapList":[{"27":7}],"discId":"8","eventCountWeightMap":{"9":30,"10":100,"11":150,"12":100},"tuDiMiaoDiscId":"1000","tuDiMiaoCountWeightMap":{[4,3]:70,[5,3]:20,[6,3]:10},"tuDiMiaoGenPosList":[1,6,11,16],"tuDiMiaoMinRange":"3","tuDiMiaoMaxRange":"5","triggerEventCountWeightInTuDiMiaoMap":{"4":100}},
+{"discRandomId":"5001","buffWeightMap":{"7":20,"8":20,"9":20,"10":20},"defaultEventMapList":[{"38":5},{"39":5},{"40":5},{"41":5},{"42":5}],"discId":"2","eventCountWeightMap":{"5":20,"6":20,"7":100,"8":100,"9":20,"10":20},"tuDiMiaoDiscId":"1000","tuDiMiaoCountWeightMap":{[4,3]:70,[5,3]:20,[6,3]:10},"tuDiMiaoGenPosList":[1,6,11,16],"tuDiMiaoMinRange":"3","tuDiMiaoMaxRange":"5","triggerEventCountWeightInTuDiMiaoMap":{"4":100}},
+{"discRandomId":"6001","buffWeightMap":{"7":20,"8":20,"9":20,"10":20},"defaultEventMapList":[{"26":7},{"27":7},{"15":5}],"discId":"8","eventCountWeightMap":{"5":20,"6":20,"7":100,"8":100,"9":20,"10":20},"tuDiMiaoDiscId":"1000","tuDiMiaoCountWeightMap":{[4,3]:70,[5,3]:20,[6,3]:10},"tuDiMiaoGenPosList":[1,6,11,16],"tuDiMiaoMinRange":"3","tuDiMiaoMaxRange":"5","triggerEventCountWeightInTuDiMiaoMap":{"4":100}},
+{"discRandomId":"7001","buffWeightMap":{"7":20,"8":20,"9":20,"10":20},"defaultEventMapList":[{"26":7},{"27":7},{"15":5}],"discId":"9","eventCountWeightMap":{"15":20},"tuDiMiaoDiscId":"2000","tuDiMiaoCountWeightMap":{[4,3]:70,[5,3]:20,[6,3]:10},"tuDiMiaoGenPosList":[1,6,11,16],"tuDiMiaoMinRange":"3","tuDiMiaoMaxRange":"5","triggerEventCountWeightInTuDiMiaoMap":{"4":100}},
+{"discRandomId":"8001","buffWeightMap":{"7":20,"8":20,"9":20,"10":20},"defaultEventMapList":[{"26":7},{"27":7},{"15":5},{"62":5},{"63":5},{"64":5}],"discId":"10","eventCountWeightMap":{"18":20},"tuDiMiaoDiscId":"3000","tuDiMiaoCountWeightMap":{[4,3]:70,[5,3]:20,[6,3]:10},"tuDiMiaoGenPosList":[1,6,11,16],"tuDiMiaoMinRange":"3","tuDiMiaoMaxRange":"5","triggerEventCountWeightInTuDiMiaoMap":{"4":100}}
+]
+}
+
+

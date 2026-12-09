@@ -1,0 +1,13 @@
+{
+"MahjongBattleLevelCfg":
+[
+{"cfgId":"1","lv":"1","name":"码牌徒","scoreLimit":"0","rewardId":"620023926","rank":"-1"},
+{"cfgId":"1","lv":"2","name":"听牌者","scoreLimit":"1000","rewardId":"620023927","rank":"-1"},
+{"cfgId":"1","lv":"3","name":"门清客","scoreLimit":"3000","rewardId":"620023928","rank":"-1"},
+{"cfgId":"1","lv":"4","name":"九莲长老","scoreLimit":"12000","rewardId":"620023929","rank":"-1"},
+{"cfgId":"1","lv":"5","name":"国士传人","scoreLimit":"-1","rewardId":"620023930","rank":"10"},
+{"cfgId":"1","lv":"6","name":"会长","scoreLimit":"-1","rewardId":"620023931","rank":"1"}
+]
+}
+
+

@@ -1,0 +1,12 @@
+{
+"KFMatchStepCfg":
+[
+{"startDate":"2025-10-30 00:00:00","endDate":"2025-10-31 18:20:00","matchStep":"0"},
+{"startDate":"2025-11-01 00:20:00","endDate":"2025-11-11 16:00:00","matchStep":"1","matchTypeList":[1],"totalRank":"1000","dailyTuPoDanLimit":"5","tuPoDanExtraChance":"10","payRewardList":[68,128,328,648,998],"anchorHotRankUidList":[1615917985,1722873078,1835424222],"dailyVoteHotRankLimit":"1","voteHotRankAddScore":"1","voteRewardIdWeightMap":{"620024211":100,"620024212":25,"620024056":0,"620024057":0,"620024058":0},"nextStepAnchorNum":"100","rankRewardIdMap":{"1":620024014,"2":620024015,"3":620024016,"10":620024017,"100":620024018,"1000":620024019},"anchorRankRewardIdMap":{"1":620024048,"2":620024049,"3":620024050,"10":620024051,"100":620024052},"dailyRankRewardIdMap":{"1":620024008,"2":620024009,"3":620024010,"10":620024011,"100":620024012,"1000":620024013}},
+{"startDate":"2025-11-11 16:31:00","endDate":"2025-12-03 23:35:00","matchStep":"2","payRewardList":[68,128,328,648,998]},
+{"startDate":"2025-12-04 00:50:01","endDate":"2025-12-07 21:50:01","matchStep":"10","matchTypeList":[2],"dailyTuPoDanLimit":"5","tuPoDanExtraChance":"10","payRewardList":[68,128,328,648,998],"rankRewardIdMap":{"1":620024026,"2":620024027,"3":620024028,"10":620024030},"anchorRankRewardIdMap":{"1":620024031,"2":620024032,"3":620024033},"mvpPlayerTeamRankRewardIdMap":{"1":620024021},"mvpTeamLeaderRankRewardId":"620024020","mvpAnchorTeamRankRewardIdMap":{"1":620024021},"finalTeamRankRewardIdMap":{"1":620024023,"2":620024024,"3":620024025,"10":620024035},"playerMvpPhysicalRewardStrMap":{"1":"价值约5万金条+定制奖杯"}},
+{"startDate":"2025-12-08 23:55:00","endDate":"2025-12-09 20:20:00","matchStep":"11"}
+]
+}
+
+

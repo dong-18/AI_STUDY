@@ -1,0 +1,13 @@
+{
+"LeagueGearCfg":
+[
+{"gearId":"1","awardId":"-100","name":"冠军","rankType":"1","num":"1","tie":"2","packageId":"32002015","level":"-1","desc":"默认冠军奖励"},
+{"gearId":"2","awardId":"-100","name":"2-50名","rankType":"1","num":"50","tie":"2","packageId":"32002016","level":"-1","desc":"默认2-50名奖励"},
+{"gearId":"3","awardId":"-100","name":"S级","rankType":"2","num":"5","tie":"2","packageId":"32002020","level":"1","desc":"默认S级奖励"},
+{"gearId":"4","awardId":"-100","name":"A级","rankType":"2","num":"15","tie":"2","packageId":"32002021","level":"2","desc":"默认A级奖励"},
+{"gearId":"5","awardId":"-100","name":"B级","rankType":"2","num":"30","tie":"2","packageId":"32002022","level":"3","desc":"默认B级奖励"},
+{"gearId":"6","awardId":"-100","name":"C级","rankType":"2","num":"70","tie":"2","packageId":"32002023","level":"4","desc":"默认C级奖励"}
+]
+}
+
+

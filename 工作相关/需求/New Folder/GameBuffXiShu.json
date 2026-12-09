@@ -1,0 +1,11 @@
+{
+"GameBuffXiShu":
+[
+{"sceneID":"486","buffType":"1","moPaiRateStr":"1_5|2_12|6_20|13_35","faPaiRateStr":"12_60|13_80|15_100-7_20-2_100","moPaiXiShu":"1","changeCardXiShu":"1","faPaiXiShu":"1","huanPaiNumberRateStr":"1_60|2_85","limitCoinRange":"[3000,1200000]","huanPaiMode3RateStr":"2_10|3_20|4_100"},
+{"sceneID":"487","buffType":"1","moPaiRateStr":"1_5|2_12|6_20|13_35","faPaiRateStr":"12_70|13_90|15_100-7_30-2_100","moPaiXiShu":"1","changeCardXiShu":"1","faPaiXiShu":"1","huanPaiNumberRateStr":"1_60|2_80","limitCoinRange":"[1000000,60000000]","huanPaiMode3RateStr":"2_10|3_20|4_100"},
+{"sceneID":"488","buffType":"1","moPaiRateStr":"1_5|2_12|6_20|13_35","faPaiRateStr":"12_70|13_85|15_100-7_35-2_100","moPaiXiShu":"1","changeCardXiShu":"1","faPaiXiShu":"1","huanPaiNumberRateStr":"1_50|2_70","limitCoinRange":"[50000000,5290132175]","huanPaiMode3RateStr":"2_10|3_20|4_100"},
+{"sceneID":"489","buffType":"1","moPaiRateStr":"1_5|2_12|6_20|13_35","faPaiRateStr":"12_70|13_85|15_100-7_35-2_100","moPaiXiShu":"1","changeCardXiShu":"1","faPaiXiShu":"1","huanPaiNumberRateStr":"1_80|2_85","limitCoinRange":"[200000000,1600468540169]","huanPaiMode3RateStr":"2_10|3_20|4_100"}
+]
+}
+
+

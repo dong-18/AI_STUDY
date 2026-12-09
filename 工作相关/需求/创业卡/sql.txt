@@ -1,0 +1,9 @@
+INSERT INTO LanguageTemplateCfg (TemplateKey, LanguageTypeID, Content, Remarks, ShowType, ShowSubType, GameID) VALUES('32001_startup_card', 0, '创业卡到期通知|创业卡已经将未领取奖励发放', '', 0, 0, 32001);
+INSERT INTO ItemCfg (GameID, ItemID, `Type`, Config, Name, Price, VIPPrice, `Describe`, SalePrice, PriceType, BuyLimitType, BuyLimitParam, ExtraBit, ShowTypeID) VALUES(32001, 1004011, 1, '{effectID:2821,subEffectID:-200,immediateUse:1,time:86400}', '机缘奇才称号', 1, 1, '机缘奇才称号', 0, 1000, -1, 0, 0, 0);
+insert into PackageCfg (GameID,PackageID,`Name`,`Describe`,IsRandom) values (32001,620027002,'创业卡Day1','null',0);
+insert into PackageCfg (GameID,PackageID,`Name`,`Describe`,IsRandom) values (32001,620027003,'创业卡Day23','null',0);
+insert into PackageCfg (GameID,PackageID,`Name`,`Describe`,IsRandom) values (32001,620027004,'创业卡称号','null',0);
+insert into PackageGoodsCfg (GameID,PackageID,GoodsName,GoodsType,GoodsID,MinNum,MaxNum) values (32001,620027002,'创业卡Day1',1,100055,2,2);
+insert into PackageGoodsCfg (GameID,PackageID,GoodsName,GoodsType,GoodsID,MinNum,MaxNum) values (32001,620027003,'创业卡Day23',1,100055,1,1);
+insert into PackageGoodsCfg (GameID,PackageID,GoodsName,GoodsType,GoodsID,MinNum,MaxNum) values (32001,620027004,'创业卡称号',1,1004011,30,30);
+insert into ItemCfg (`GameID`,ItemID,Type,Config,`Name`,Price,VIPPrice,`Describe`,SalePrice,PriceType,BuyLimitType,BuyLimitParam,ExtraBit,ShowTypeID) values (32001,'2920','1','{}','机缘红中创业卡','98','0','机缘红中创业卡','0','1000','-1','0','0','0');

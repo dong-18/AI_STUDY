@@ -1,0 +1,9 @@
+{
+"BrokeHelpV2Cfg":
+[
+{"channelIndex":"100000","shareVersion":"2|3|9|10","type":"1","baseCoin":"3000","baseMult":"0","adMult":"1","dailyLimit":"3"},
+{"channelIndex":"100000","shareVersion":"2|3|9|10","type":"2","baseCoin":"3000","baseMult":"2","adMult":"0","dailyLimit":"5"}
+]
+}
+
+

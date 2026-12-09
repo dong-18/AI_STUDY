@@ -1,0 +1,21 @@
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "SubscriptionGuideProto";
+import "proto/PlatEvent.proto";
+
+//14843 订阅引导信息
+message Req_GetSubscriptionGuideInfo{
+}
+
+message Rsp_GetSubscriptionGuideInfo{
+	optional int32 state= 1;//是否订阅过且领奖 0否1是
+  	 repeated GoodsInfo goodsInfo = 2; //奖励
+}
+//14844 订阅
+message Req_SetSubscriptionGuideInfo{
+}
+
+message Rsp_SetSubscriptionGuideInfo{
+	optional int32 state= 1;//是否订阅成功 0否1是
+}

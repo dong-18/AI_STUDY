@@ -1,0 +1,10 @@
+{
+"ControlPlayerCfg":
+[
+{"channelId":"1000","ctrlId":"101","historyPayRangeList":[0,-1],"todayPayRangeList":[0,-1],"recent30DaysPayRangeList":[0,-1],"startCoinRangeList":[500000000000000000,1000000000000000000],"matchingCardIdMap":{"10000":20,"1":80}},
+{"channelId":"1000","ctrlId":"102","historyPayRangeList":[0,-1],"todayPayRangeList":[0,-1],"recent30DaysPayRangeList":[0,-1],"startCoinRangeList":[1000000000000000001,1500000000000000000],"matchingCardIdMap":{"10000":15,"1":35,"2":40}},
+{"channelId":"1000","ctrlId":"103","historyPayRangeList":[0,-1],"todayPayRangeList":[0,-1],"recent30DaysPayRangeList":[0,-1],"startCoinRangeList":[1500000000000000001,-1],"matchingCardIdMap":{"10000":15,"1":25,"2":30,"3":30}}
+]
+}
+
+

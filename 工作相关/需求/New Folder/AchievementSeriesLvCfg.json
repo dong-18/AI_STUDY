@@ -1,0 +1,17 @@
+{
+"AchievementSeriesLvCfg":
+[
+{"lv":"1","lvPid":"1","pointNum":"10","packageId":"320013400","imgType":"2"},
+{"lv":"2","lvPid":"1","pointNum":"30","packageId":"320013401","imgType":"2"},
+{"lv":"3","lvPid":"1","pointNum":"50","packageId":"320013402","imgType":"6"},
+{"lv":"4","lvPid":"1","pointNum":"80","packageId":"320013403","imgType":"2"},
+{"lv":"5","lvPid":"1","pointNum":"100","packageId":"320013404","imgType":"4"},
+{"lv":"6","lvPid":"1","pointNum":"120","packageId":"320013405","imgType":"2"},
+{"lv":"7","lvPid":"1","pointNum":"150","packageId":"320013406","imgType":"6"},
+{"lv":"8","lvPid":"1","pointNum":"200","packageId":"320013407","imgType":"2"},
+{"lv":"9","lvPid":"1","pointNum":"250","packageId":"320013408","imgType":"2"},
+{"lv":"10","lvPid":"1","pointNum":"300","packageId":"320013409","imgType":"5"}
+]
+}
+
+

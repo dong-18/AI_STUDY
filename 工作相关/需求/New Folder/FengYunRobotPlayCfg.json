@@ -1,0 +1,15 @@
+{
+"FengYunRobotPlayCfg":
+[
+{"cfgId":"1","round":"1","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"1","round":"2","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"1","round":"3","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"1","round":"4","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"2","round":"1","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"2","round":"2","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"2","round":"3","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"},
+{"cfgId":"2","round":"4","maxRate":"0","minRate":"100","midRate":"0","notPlayRate":"0"}
+]
+}
+
+

@@ -1,0 +1,36 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "RegularSupplyProto";
+import "proto/PlatEvent.proto";
+
+//14926 获取定时补给信息
+message Req_GetRegularSupplyInfo{
+}
+
+message Rsp_GetRegularSupplyInfo{
+  	 repeated gift_info giftsInfo = 1; //礼包信息
+  	 repeated user_info usersInfo = 2; //用户信息
+	optional int32 num= 3;//配置的看广告翻倍数
+	optional EAwardRet ret = 4;
+}
+message gift_info{
+	optional int32 packageId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional string time= 3;//时间
+}
+message user_info{
+	optional string time= 1;//时间
+	optional int32 multiple= 2;//倍数
+}
+//14927 请求定时补给
+message Req_SetRegularSupplyInfo{
+	optional string time= 1;//时间点
+	optional int32 state= 2;//是否翻倍 1是0否
+}
+
+message Rsp_SetRegularSupplyInfo{
+	optional EAwardRet ret = 1;
+  	 repeated user_info usersInfo = 2; //用户信息
+}

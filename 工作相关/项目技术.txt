@@ -1,0 +1,1 @@
+netty（rpc+连接）+redis+mina+maven+ Protocol Buffer+cmd（反射，注册）+注解（自研）+jdbc+shell脚本+git+mysql+c3po

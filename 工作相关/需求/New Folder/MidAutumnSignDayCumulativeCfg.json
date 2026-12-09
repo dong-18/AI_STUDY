@@ -1,0 +1,17 @@
+{
+"MidAutumnSignDayCumulativeCfg":
+[
+{"round":"1","day":"10","lv":"1","packageId":"320018951"},
+{"round":"1","day":"21","lv":"2","packageId":"320018952"},
+{"round":"2","day":"10","lv":"1","packageId":"320018951"},
+{"round":"2","day":"21","lv":"2","packageId":"320018952"},
+{"round":"3","day":"10","lv":"1","packageId":"320018951"},
+{"round":"3","day":"21","lv":"2","packageId":"320018952"},
+{"round":"4","day":"10","lv":"1","packageId":"320017621"},
+{"round":"4","day":"21","lv":"2","packageId":"320020348"},
+{"round":"5","day":"10","lv":"1","packageId":"620021557"},
+{"round":"5","day":"21","lv":"2","packageId":"620021558"}
+]
+}
+
+

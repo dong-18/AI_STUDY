@@ -1,0 +1,8 @@
+{
+"HeroSeekTreasureGiftCfg":
+[
+{"pid":"1","shift":"1","vipLv":"5","itemIdList":[],"Limiting":"2"},
+{"pid":"1","shift":"2","vipLv":"10","itemIdList":[],"Limiting":"2"},
+{"pid":"1","shift":"3","vipLv":"15","itemIdList":[],"Limiting":"2"}
+]
+}

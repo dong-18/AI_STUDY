@@ -1,0 +1,17 @@
+{
+"NewUserAwardCfg":
+[
+{"id":"1","pid":"1","type":"1","packageId":"320014808","target":"3"},
+{"id":"2","pid":"1","type":"1","packageId":"320014809","target":"7"},
+{"id":"3","pid":"1","type":"2","packageId":"320014873","target":"10"},
+{"id":"4","pid":"1","type":"2","packageId":"320014874","target":"20"},
+{"id":"5","pid":"1","type":"2","packageId":"320014875","target":"30"},
+{"id":"6","pid":"1","type":"2","packageId":"320014876","target":"40"},
+{"id":"7","pid":"1","type":"2","packageId":"320014877","target":"50"},
+{"id":"8","pid":"1","type":"3","packageId":"320014904","target":"2"},
+{"id":"9","pid":"1","type":"3","packageId":"320014905","target":"4"},
+{"id":"10","pid":"1","type":"3","packageId":"320014906","target":"6"}
+]
+}
+
+

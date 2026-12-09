@@ -1,0 +1,14 @@
+{
+"RobotMatchCfg":
+[
+{"sceneIdList":[627],"todayMaxOutCoin":"1000000000000000000","bigRTodayMaxOutCoin":"1000000000000000000","todaySceneMaxOutCoin":"1000000000000000000","robotIdList":[1,2,3],"n":"1"},
+{"sceneIdList":[561],"todayMaxOutCoin":"1000000000000000000","bigRTodayMaxOutCoin":"1000000000000000000","todaySceneMaxOutCoin":"1000000000000000000","robotIdList":[1,3],"n":"1"},
+{"sceneIdList":[596],"todayMaxOutCoin":"1000000000000000000","bigRTodayMaxOutCoin":"1000000000000000000","todaySceneMaxOutCoin":"1000000000000000000","robotIdList":[1,2,3],"n":"1"},
+{"sceneIdList":[586,587,746,1146,776,777],"todayMaxOutCoin":"10000000000000000000","bigRTodayMaxOutCoin":"1600000000000000000000","todaySceneMaxOutCoin":"5000000000000000000000","robotIdList":[1],"n":"1"},
+{"sceneIdList":[615,636],"todayMaxOutCoin":"800000000000000000000","bigRTodayMaxOutCoin":"800000000000000000000","todaySceneMaxOutCoin":"800000000000000000000","robotIdList":[6],"n":"1"},
+{"sceneIdList":[616],"todayMaxOutCoin":"100000000000000000000","bigRTodayMaxOutCoin":"100000000000000000000","todaySceneMaxOutCoin":"800000000000000000000","robotIdList":[7],"n":"1","pengCiCoinRangeList":[6000000000,9000000000],"needPengCiPlayerNumWeightMap":{"0":0,"1":100,"2":100,"3":100,"4":0},"youDouRobotIdList":[8]},
+{"sceneIdList":[831],"todayMaxOutCoin":"10000000000000000000","bigRTodayMaxOutCoin":"16000000000000000000","arrestTodayMaxOutCoin":"12000000000000000000","todaySceneMaxOutCoin":"500000000000000000","robotIdList":[9],"n":"1"}
+]
+}
+
+

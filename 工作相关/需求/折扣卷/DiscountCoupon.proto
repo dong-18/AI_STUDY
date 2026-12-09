@@ -1,0 +1,23 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "DiscountCouponProto";
+import "proto/PlatEvent.proto";
+
+//14969 获得折扣卷信息
+message Req_GetDiscountCouponInfo{
+}
+
+message Rsp_GetDiscountCouponInfo{
+  	 repeated DiscountCoupongift_info giftsInfo = 1; //礼包信息
+	optional EAwardRet ret = 2;
+}
+message DiscountCoupongift_info{
+	optional int32 dcId= 1;//配表id，支付时透传给后端
+	optional int32 effctId= 2;//折扣卷的effctId
+  	repeated int32 itemIds = 3; //打折的原始item
+	optional int32 type= 4;//类型 是否是全场卡：0是1否
+  	optional int32 sale = 5; //打的折扣
+	optional string price= 6;//价格
+}

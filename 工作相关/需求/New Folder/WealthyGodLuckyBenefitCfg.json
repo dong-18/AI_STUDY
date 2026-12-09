@@ -1,0 +1,11 @@
+{
+"WealthyGodLuckybenefitCfg":
+[
+{"id":"1","pid":"1","itemId":"1","amount":"0","packageId":"400000253","limitNum":"1","isFree":"0","orPrice":"18","name":"免费祈福礼包"},
+{"id":"2","pid":"1","itemId":"2177","amount":"3","packageId":"400000254","limitNum":"1","isFree":"0","orPrice":"18","name":"3元特惠礼包"},
+{"id":"3","pid":"1","itemId":"2178","amount":"30","packageId":"400000255","limitNum":"1","isFree":"0","orPrice":"60","name":"10连祈福特惠礼包"},
+{"id":"4","pid":"1","itemId":"2179","amount":"198","packageId":"400000256","limitNum":"1","isFree":"0","orPrice":"300","name":"50连祈福特惠礼包"}
+]
+}
+
+

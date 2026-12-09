@@ -1,0 +1,8 @@
+{
+"NewUserCfg":
+[
+{"id":"1","startTime":"2024.03.02","endTime":"2024.06.01","matchNumTop":"15","sustainDay":"15","singPid":"1","taskPid":"1","awardPid":"1","fundPid":"1","tankMax":"99999999999","highTankMax":"9999999999999","makaPacId":"320014878","dressPacId":"320014907","voicePacId":"320014908","fundPrice":"6","hTankPrice":"30","saintDayPk":"320014903","hTankItemId":"1877","fundItemId":"1861","saintWorth":"588","fundWorth":"188"}
+]
+}
+
+

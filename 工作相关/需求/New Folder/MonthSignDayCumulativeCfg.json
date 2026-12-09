@@ -1,0 +1,13 @@
+{
+"MonthSignDayCumulativeCfg":
+[
+{"round":"1","day":"3","lv":"1","packageId":"320015525"},
+{"round":"1","day":"7","lv":"2","packageId":"320015526"},
+{"round":"1","day":"11","lv":"3","packageId":"320015527"},
+{"round":"1","day":"18","lv":"4","packageId":"320015528"},
+{"round":"1","day":"21","lv":"5","packageId":"320015529"},
+{"round":"1","day":"25","lv":"6","packageId":"320015530"}
+]
+}
+
+

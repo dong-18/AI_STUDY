@@ -1,0 +1,9 @@
+{
+"CustomTreasureOtherCfg_alpha":
+[
+{"channel":"1000","topThreshold":"4","refreshHour":"5","payItemIds":"1502|1506|1507|1508|1509|1510|1511|1512","everySelectedNum":"8","beforeDrawRetainTime":"120"},
+{"channel":"2000","topThreshold":"1","refreshHour":"5","payItemIds":"1502|1506|1507|1508|1509|1510|1511|1512","everySelectedNum":"8","beforeDrawRetainTime":"120"}
+]
+}
+
+

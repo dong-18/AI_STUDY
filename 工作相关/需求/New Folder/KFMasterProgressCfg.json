@@ -1,0 +1,17 @@
+{
+"KFMasterProgressCfg":
+[
+{"index":"1","progress":"20","packageId":"1006234","isTriggerWheel":"0"},
+{"index":"2","progress":"40","packageId":"1006235","isTriggerWheel":"0"},
+{"index":"3","progress":"50","packageId":"1006236","isTriggerWheel":"0"},
+{"index":"4","progress":"20","packageId":"1006237","isTriggerWheel":"0"},
+{"index":"5","progress":"200","packageId":"1006238","isTriggerWheel":"0"},
+{"index":"6","progress":"40","packageId":"1006239","isTriggerWheel":"0"},
+{"index":"7","progress":"100","packageId":"1006240","isTriggerWheel":"0"},
+{"index":"8","progress":"80","packageId":"1006241","isTriggerWheel":"0"},
+{"index":"9","progress":"200","packageId":"1006242","isTriggerWheel":"0"},
+{"index":"10","progress":"600","packageId":"1006243","isTriggerWheel":"1"}
+]
+}
+
+

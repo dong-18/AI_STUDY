@@ -1,0 +1,10 @@
+{
+"SpringFestivalMarroonCfg":
+[
+{"type":"1","desc":"水桶","hurt":"10"},
+{"type":"2","desc":"肥料","hurt":"20"},
+{"type":"3","desc":"铲子","hurt":"50"}
+]
+}
+
+

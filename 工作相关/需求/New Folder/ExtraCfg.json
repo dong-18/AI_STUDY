@@ -1,0 +1,14 @@
+{
+    "ExtraCfg": [{
+            "applyGoodsId": 320011001,
+            "awardTurn": 9,
+            "expression": "totalRound>100",
+            "extraId": 1,
+            "gameId": 0,
+            "matchId": 32001001,
+            "rewardCfgIds": [1, 2, 3, 4, 5, 6, 7, 8],
+            "turnIds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+        }
+    ]
+}
+

@@ -1,0 +1,11 @@
+{
+"CTLotRewardCfg":
+[
+{"channelIndex":"1000","rewardId":"1000035","lotTimes":"5"},
+{"channelIndex":"3000","rewardId":"10001801","lotTimes":"5"},
+{"channelIndex":"4000","rewardId":"10001801","lotTimes":"5"},
+{"channelIndex":"5000","rewardId":"10001801","lotTimes":"5"}
+]
+}
+
+

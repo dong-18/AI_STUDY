@@ -1,0 +1,9 @@
+{
+"CoinCardCfg":
+[
+{"cfgId":"1","cueLimit":"100000000","dayLimit":"10000000","winAnteMul":"10000","loseAnteMul":"1","winCommission":"5"},
+{"cfgId":"2","cueLimit":"10000000","dayLimit":"1000000","winAnteMul":"100","loseAnteMul":"1","winCommission":"5"}
+]
+}
+
+

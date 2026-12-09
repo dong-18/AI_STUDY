@@ -1,0 +1,10 @@
+{
+"XiYouDiscTriggerCfgV2":
+[
+{"id":"910","xuanCardListWeightMap":{"3":5,"5":10,"16":30,"31":45},"playerMovePowerUpper":"200","initPowerWeightMap":{[30]:4,[60]:25,[70]:55,[80]:10,[100]:4,[150]:1},"drawColorAddPowerMap":{"11":25,"2":25,"3":25,"7":25,"8":25,"9":25,"10":25},"randomDiceLimit":"6","discardDiceMoveMap":{"1":[1],"2":[2],"3":[3]},"needMoveTriggerResidentEvent":"0","xiYouCardSkillCloseList":[115]},
+{"id":"928","xuanCardListWeightMap":{"3":5,"5":10,"16":30,"31":45},"playerMovePowerUpper":"200","randomDiceLimit":"0","discardDiceMoveMap":{"1":[1],"2":[2],"3":[3]},"needMoveTriggerResidentEvent":"1","tuDiMiaoBaseNotHuEventWeightMap":{"43":30,"44":30,"45":25,"46":20},"tuDiMiaoBaseHuEventWeightMap":{"59":40,"60":40,"61":20},"moveToEventPossibility":"90","zhuiMengCoinRangeList":[5000000000,9000000000],"zhuiMengEventMoveList":[21,23,24,31,34],"zhuiMengEventMoveRate":"100","zhuiMengExtraDice3WeightMap":{"1":15,"2":10,"3":5,"4":3},"zhuiMengExtraRascalWeightMap":{"1":15,"2":5,"3":5}},
+{"id":"931","xuanCardListWeightMap":{"3":5,"5":10,"16":30,"31":45},"playerMovePowerUpper":"200","randomDiceLimit":"0","discardDiceMoveMap":{"1":[1],"2":[2],"3":[3]},"needMoveTriggerResidentEvent":"1","tuDiMiaoBaseNotHuEventWeightMap":{"43":30,"44":30,"45":25,"46":20},"tuDiMiaoBaseHuEventWeightMap":{"59":40,"60":40,"61":20},"moveToEventPossibility":"90","zhuiMengCoinRangeList":[5000000000,9000000000],"zhuiMengEventMoveList":[21,23,24,31,34],"zhuiMengEventMoveRate":"100","zhuiMengExtraDice3WeightMap":{"1":15,"2":10,"3":5,"4":3},"zhuiMengExtraRascalWeightMap":{"1":15,"2":5,"3":5}}
+]
+}
+
+

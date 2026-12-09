@@ -1,0 +1,12 @@
+{
+"FingerGroupBuyTeamCfg":
+[
+{"id":"1","desc":"速拼福气团1","minTime":"1","maxTime":"10","addRatio":"3"},
+{"id":"2","desc":"速拼福气团2","minTime":"10","maxTime":"20","addRatio":"5"},
+{"id":"3","desc":"速拼福气团3","minTime":"20","maxTime":"40","addRatio":"10"},
+{"id":"4","desc":"速拼福气团4","minTime":"40","maxTime":"60","addRatio":"20"},
+{"id":"5","desc":"速拼福气团5","minTime":"60","maxTime":"90","addRatio":"30"}
+]
+}
+
+

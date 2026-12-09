@@ -1,0 +1,46 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "AdmissionTicketHitProto";
+import "proto/PlatEvent.proto";
+
+//14997 获得入场卷信息
+message Req_GetAdmissionTicketHitInfo{
+}
+
+message Rsp_GetAdmissionTicketHitInfo{
+	optional int64 buffStartTime= 1;//buff开始时间
+	optional int64 buffEndTime= 2;//buff结束时间
+	optional int32 gameIndex= 3;//上次打的gameIndex -1就是没有记录，读取type为1
+  	repeated AdmissionHitGift_info giftsInfo = 4; //礼包信息
+	optional int32 flag= 5;////首次是否已经使用1是yes0是no
+	optional int32 flagHit= 6;//用过或者买过为1,，其他为0
+	optional EAwardRet ret = 7;
+}
+message AdmissionHitGift_info{
+	optional int32 itemId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 price= 3;//价格
+	optional int32 type= 4;//类型 0是1场单独处理的展示1是读不到最后的场次时默认取的值
+	optional int32 up= 5;//特权等级上限
+	optional int32 down= 6;//特权等级下限
+	optional int32 direction = 7;//方向，0是左边1是右边
+}
+//14998 获得入场卷暴击
+message Req_GetAdmissionTicketRewardInfo{
+	optional int32 flag= 1;//是否使用了入场卡1是用了
+	optional int32 sceneId= 2;//场次Id
+}
+message Rsp_GetAdmissionTicketRewardInfo{
+	optional int64 num= 1;//获得的奖励
+	optional int64 numFinal= 2;//最终获得的奖励
+	optional EAwardRet ret = 3;
+}
+//14999 用或者买入场卡
+message Req_GetAdmissionTicketRewardBuy{
+}
+message Rsp_GetAdmissionTicketRewardBuy{
+	optional int32 flagHit= 1;//用过或者买过为1,，其他为0
+	optional EAwardRet ret = 2;
+}

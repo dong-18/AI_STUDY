@@ -1,0 +1,15 @@
+{
+"JourneyTurnTableAwardCfg":
+[
+{"tableId":"1","packageId":"620023254","weight":"1","dayLimit":"1","awardName":"通过转盘格子获得狩猎*永久"},
+{"tableId":"1","packageId":"620023255","weight":"1000","awardName":"通过转盘格子获得功夫币*50"},
+{"tableId":"1","packageId":"620023256","weight":"1000","awardName":"通过转盘格子获得功夫币*100"},
+{"tableId":"1","packageId":"620023257","weight":"1000","awardName":"通过转盘格子获得指尖币*5万亿"},
+{"tableId":"1","packageId":"620023258","weight":"4000","awardName":"通过转盘格子获得指尖币*5千亿"},
+{"tableId":"1","packageId":"620023259","weight":"2000","awardName":"通过转盘格子获得指尖币*1千亿"},
+{"tableId":"1","packageId":"620023260","weight":"1000","awardName":"通过转盘格子获得祈愿券*6"},
+{"tableId":"1","packageId":"620023261","weight":"100","awardName":"通过转盘格子获得指尖币加成卡*1"}
+]
+}
+
+

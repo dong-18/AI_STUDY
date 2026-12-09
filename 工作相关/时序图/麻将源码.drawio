@@ -1,0 +1,330 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.15 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.15">
+  <diagram name="第 1 页" id="doehwpxrTEbp0lesbyzA">
+    <mxGraphModel dx="1674" dy="2013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-3" value="客户端" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="110" y="295" width="100" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-4" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="tt-HLa-mQ8CM9wm7723U-3" vertex="1">
+          <mxGeometry x="45" y="100" width="10" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-51" value="" style="endArrow=classic;html=1;rounded=0;" parent="tt-HLa-mQ8CM9wm7723U-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="60" y="335" as="sourcePoint" />
+            <mxPoint x="420" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-5" value="服务器" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="480" y="295" width="100" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-6" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="tt-HLa-mQ8CM9wm7723U-5" vertex="1">
+          <mxGeometry x="45" y="100" width="10" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-53" value="" style="endArrow=classic;html=1;rounded=0;" parent="tt-HLa-mQ8CM9wm7723U-5" target="tt-HLa-mQ8CM9wm7723U-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="40" y="415" as="sourcePoint" />
+            <mxPoint x="90" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-7" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="tt-HLa-mQ8CM9wm7723U-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="440" as="sourcePoint" />
+            <mxPoint x="450.5" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-8" value="cmd:200 进enterTable,选房间" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="418" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-9" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="-180" width="370" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-10" value="服务器" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="370" y="-160" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="-130" width="320" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-12" value="服务器对象关系" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="440" y="-220" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-13" value="room对象（房间是唯一的，房间号也是如此）" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="180" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-14" value="room对象，服务器启动时就会根据配置初始化各个房间，每个房间一般会初始化一个空闲桌子" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="415" y="-120" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-15" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="415" y="-80" width="223" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-16" value="&lt;br&gt;&lt;div style=&quot;white-space: pre-wrap;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;freeTableList，空闲桌子队列，&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;当等待匹配队列有人，&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;在休息桌子队列为0时使用&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="421.5" y="-70" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-17" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;restTableList休息桌子队列，当等待匹配队列有人，休息桌子有空位时使用&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="415" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-18" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;waitEnterList等待匹配队列，当有人选择房间时，就会加入这个队列等待匹配&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="416.5" y="70" width="223.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-19" value="enterTable方法流程（按第一次进入）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="770" y="-200" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-22" value="根据传来的gameId，和sceneId获得房间号，通过这个号码获得room对象" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="775" y="-150" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-23" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;room.enterTable加入等待匹配队列&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="775" y="-40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-24" value="服务器定时任务，也是在主线程跑，以normalRoom为例" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1290" y="-200" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-25" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;crontabToCheckRoomWaitEnter方法&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1337.5" y="-160" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-29" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-27" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-34" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-35" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-40" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-26" value="BaseRoom.&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;checkWaitEnter()按顺序遍历&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;checkType&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;[0, 1, 2, 4, 8, 32, 64]&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1337.5" y="-60" width="212.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-27" value="0是监测被动换桌，目前没涉及" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="950" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-29" value="1是撮合休息桌的人，至少要有两个休息桌，目前没涉及" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1110" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-31" value="2是替换机器人，当等待匹配队列有人，休息桌子有机器人，桌子也允许真人时，将机器人踢掉，换上真人" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="80" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.608;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-34" value="4是补足休息桌，也就是当等待匹配队列有人，休息桌子有空位就会将等待的人放进空位，进入桌子。这里如果自动准备的话，也会检测人齐与否，齐了就走&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;checkGameStart，这部分在进入桌子的逻辑里，会判断是否自动准备&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="80" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-35" value="8是等待桌补全，但看代码和4差不多，不清楚存在意义" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1630" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-38" value="32是找新桌进入，一般房间刚开始是没有休息桌子的，当等待匹配队列有人，而没有休息桌子时就会走这里，拿一个空闲桌子，且拿走后会动态再生成空闲桌子，然后把之前的空闲桌子塞进休息桌子队列，再将等待匹配的人塞进去" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1760" y="80" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.588;entryY=0.067;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-26" target="tt-HLa-mQ8CM9wm7723U-38" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-40" value="64是补送机器人，暂时没涉及机器人逻辑" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2120" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-42" value="进入桌子的逻辑，一般是BaseRoom.&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;justDirectEnterTable&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1345" y="240" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-43" value="通过一系列检测，获得桌位（0-3）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-44" value="然后这里会发消息给客户端，主要是两部分消息，一个是把当前房间的信息发给当前用户（&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Ans_Pro_OnEnterTable&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;），cmd为200，另一部分是将当前的玩家信息（&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;TableProto.Ans_Pro_AddTablePlayer&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;）发给房间的其他人（包括自己），cmd是210，这两个信息都是基本信息，然后会发送1051告诉客户端，玩家已经进入游戏，然后也会发送当前用户的道具列表信息给所有人，是群发，cmd2005，但是不知道当前用户是怎么拿到其他人的道具列表信息，这在前面的基本信息里是不包含的，如果是自动准备，这里消息发完后会检测人齐与否。。。。等等，如果是非自动准备，得等客户端收到以上消息后，发319。&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1213.44" y="370" width="453.12" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-48" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-49" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="529.5" y="510" as="sourcePoint" />
+            <mxPoint x="159.5" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-50" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="tt-HLa-mQ8CM9wm7723U-49" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="529.5" y="510" as="sourcePoint" />
+            <mxPoint x="159.5" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-49" value="当一个人选的房间没有休息桌子时，那么右边的定时任务就会跑32，后续还有人选择房间，就会跑6，进入桌子后就会发送相关信息给客户端" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="230" y="500" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-52" value="客户端接受相关信息后发送cmd为319&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;，意思为准备好了&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="175" y="598" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-54" value="这里服务器会设置坐下的玩家ready状态为true，且当前玩家信息发&lt;div&gt;送319给房间内所有人然后&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;会检测人是否齐了，齐了就会开始游戏&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="165" y="673" width="370" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTq80E4ZLKOm8nZbj2af-1" value="CMD319检查人齐后（&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;checkGameStart&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;）&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="290" y="950" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hTq80E4ZLKOm8nZbj2af-2" value="&lt;div style=&quot;background-color:#1e1f22;color:#bcbec4&quot;&gt;&lt;pre style=&quot;font-family:&#39;JetBrains Mono&#39;,monospace;font-size:15.0pt;&quot;&gt;&lt;div style=&quot;text-wrap-mode: wrap;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;/pre&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="330" y="1020" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hTq80E4ZLKOm8nZbj2af-3" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;setGameStart游戏开始，先是在增加daycache的玩家数量字段值，然后设置开始金币，再是洗牌，确定最大番，扣掉门票钱，发送300开始游戏给客户端，空闲桌子放到运行桌子列表，选取庄家（第一次是随机），初始化发牌配置（回收机制是什么，发牌影响因素有，是否有好牌buff，是否开启玩家配牌，还有幸运值（这个看上去是随机）&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;），初始化摸牌系数（系数会影响摸胡牌杠子刻字对子的概率，是新手玩的场次小于20，这个系数为2，不是新手的话，影响因素为好运buff，前面得到的&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MJPockerTypeCfg），随机两个骰子的值，再发送1052给客户端通知游戏开始（不知和前面的300有什么区别）&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1010" width="617.5" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7T8vBimKTs8lJLmmDThh-1" value="开始切换状态（未开始，发牌，换n张，定缺，对局），现在状态为0，要切为1，拿到1对应的方法（&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;onTransToInitHandCards_1&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;），进行反射调用，开始发牌，发牌的逻辑是拿着上面其中方法usescripte，然后和场次id关联的&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;matchingCardCfg来发牌（看起来和上面的初始化发牌配置没什么关系，而且看起来是公平的，因为四个玩家都是同一个&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;matchingCardCfg，因为都在同一个场次&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;）。具体发牌机制为，4张4张的发，这四张是顺子还是癞子还是别的，看随机数和权重，会从上面发的牌里面按顺序抽想要的牌，最后剩余几张就随机发，其实是按顺序拿（因为前面已经洗过牌了），再把发的牌打散，最后发送1053（通知客户端手牌），每个玩家客户端都会收到四个玩家的手牌，群发1710告诉客户端赖子是红中（&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;onEventAfterInitHandcards&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve;&quot;&gt;）,最后会设置一个定时器在主线程跑3200（切换状态）&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="111.75" y="1190" width="476.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7T8vBimKTs8lJLmmDThh-2" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;以下分析代码为血流红中6高级场，不自动准备，全是真人&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="775" y="-420" width="325" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-1" value="定时器开始跑3200，切换状态为换三张" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="871.25" y="960" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-2" value="&lt;div style=&quot;white-space: pre-wrap;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="956.25" y="1020" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-3" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;gameTransToChangeCards方法由服务器通过算法推荐给用户可以换掉的三张，发送1701给用户。设置定时器3101（换三张超时）&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="841.25" y="990" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-4" value="这里如果用户选择自己的换三张就会发送1501给服务器，1501会对用户选择的牌进行校验，通过了则发1601给所有人，然后判断是否都选好了哪三张，是的话就会走&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleChangeCards，如果有人超时未选择，则会触发定时器走3101，3101还是走&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleChangeCards，&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleChangeCards就是遍历四个玩家，根据类型（顺序，对位）进行换牌，然后发送1702给到客户端，走完&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleChangeCards就会将3200加入定时器&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="820" y="1139" width="362.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-5" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;定时器开始跑3200，切换状态为定缺&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1312.5" y="955" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-6" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;gameTransToFixedMissing将推荐花色给到客户端，发送7103，设置3102（定缺超时）&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1307.5" y="1020" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8xqtbxN8ijDySVesZ3-7" value="这里如果用户选择定缺花色，就会发送1502给服务器，1502也会进行校验，然后发送1602，1611，1611这里是群发，给自己发花色，给其他人不发花色（避免作弊），然后走&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleFixedMissing，如果有人超时未选择，则会触发定时器走3102，3102还是走&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleFixedMissing，&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleFixedMissing遍历四个玩家设置定缺，然后群发1704，走完&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;handleFixedMissing。将3200加入定时器&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1303.75" y="1120" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-4" target="D0AjLfcVflQvEQg0AZyA-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-4" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;定时器开始跑3200，切换状态为打牌&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1780" y="850" width="247.5" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-7" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;onTransToPlaying_4从庄家开始，庄家有14张牌，默认摸了一张牌&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1843.75" y="970" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-8" target="D0AjLfcVflQvEQg0AZyA-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-8" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;onPlayerAfterDraw（摸牌之后的处理）&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1843.75" y="1120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-9" target="D0AjLfcVflQvEQg0AZyA-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-9" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve; background-color: transparent;&quot;&gt;主要逻辑为&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve; background-color: transparent;&quot;&gt;afterDrawCheckForSingleCard检测庄家是否能胡牌，检测逻辑大概是遍历每张牌，都打一次，然后再遍历每一种牌加进牌组，检测当前牌型是否能胡，先去掉赖子牌，然后选择一组做将牌，再选择一组做面子（做面子这里用递归），通过比较胡牌需要的赖子数和所拥有的赖子数得知能否胡牌，再检查番型，算番数，将数据保存&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2193.75" y="955" width="415" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-10" target="D0AjLfcVflQvEQg0AZyA-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-10" target="D0AjLfcVflQvEQg0AZyA-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-10" value="&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;onEventAfterDraw &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve; background-color: transparent;&quot;&gt;检测当前的牌是否有&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve; background-color: transparent;&quot;&gt;Block（天胡，自摸，杠子）&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2341.25" y="1120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-11" target="D0AjLfcVflQvEQg0AZyA-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-11" value="&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;notifyBlock&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;发送1054（显示相关block按钮）给他，&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;设置block定时器，&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;其他玩家发送1056（等待block操作）&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2153.75" y="1280" width="160" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-12" target="D0AjLfcVflQvEQg0AZyA-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-12" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve; background-color: transparent;&quot;&gt;通过1058群发保存的信息给所有人，设置定时超时帮打3104，然后会检测其他人13张牌的胡牌结果（不需要打出牌）通过1064发送&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2461.25" y="1280" width="192.5" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1903.75" y="1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-28" value="没有block，会先摸牌，这里摸什么牌有幸运之类的操作空间" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="D0AjLfcVflQvEQg0AZyA-27" vertex="1" connectable="0">
+          <mxGeometry x="-0.5782" y="5" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-13" value="3104或者客户端发送1001打牌，打牌之后&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;onEventAfterDiscard检查是否有block（碰牌，胡牌之类）&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2463.13" y="1460" width="188.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="D0AjLfcVflQvEQg0AZyA-14" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1903.75" y="1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-14" value="block定时器超时或者用户发送1002选择碰牌或者胡牌之类，走相关block的&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;doBlock方法，&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;1055通知block结果发给所有人，再跑相关block的&lt;/span&gt;&lt;span style=&quot;white-space-collapse: preserve; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;onEventBlockEnd决定下一步跑什么&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2143.75" y="1430" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-15" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="D0AjLfcVflQvEQg0AZyA-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1903.75" y="1040" as="sourcePoint" />
+            <mxPoint x="1953.75" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-19" value="有" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2273.75" y="1198" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-21" value="没有" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2448.75" y="1188" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-25" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="D0AjLfcVflQvEQg0AZyA-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2453.75" y="1490" as="sourcePoint" />
+            <mxPoint x="2463.75" y="1430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-26" value="有block" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2353.75" y="1368" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-30" value="例如碰牌后，走摸牌之后的逻辑" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1928.75" y="1448" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-32" value="" style="endArrow=none;html=1;rounded=0;exitX=0.8;exitY=0.945;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="tt-HLa-mQ8CM9wm7723U-4" target="tt-HLa-mQ8CM9wm7723U-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="810" as="sourcePoint" />
+            <mxPoint x="350" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-33" value="之后的逻辑看下面，从左往右看" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="D0AjLfcVflQvEQg0AZyA-32" vertex="1" connectable="0">
+          <mxGeometry x="-0.0559" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-34" value="" style="endArrow=classic;html=1;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="810" as="sourcePoint" />
+            <mxPoint x="1690" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-36" value="&lt;font style=&quot;color: rgb(255, 51, 51);&quot;&gt;从左往右看&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1070" y="778" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-38" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;1&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="392.5" y="-350" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-39" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;2&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="720" y="-360" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-40" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;3&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1312.5" y="-360" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-41" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;4&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="240" y="245" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-42" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;5&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="240" y="830" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-43" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;7&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1303.75" y="820" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-44" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;6&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="860" y="820" width="205" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="D0AjLfcVflQvEQg0AZyA-45" value="&lt;font style=&quot;font-size: 46px; color: rgb(255, 51, 51);&quot;&gt;8&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1801.25" y="738" width="205" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

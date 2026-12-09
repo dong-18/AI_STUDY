@@ -1,0 +1,10 @@
+{
+"SpectatorMatchCfg":
+[
+{"id":"1","lowNum":"4","highNum":"10000","applyTimeList":[2,5,10],"revivalExpendList":[1,1,1,1,1,1,1,1,1,1],"anchorReExpendList":[1,1,1,1,1,1,1,1,1,1],"revivalItemId":"100997","spectatorPlayPId":"1","playIdMap":{"926":"功夫麻将","927":"西游行","8003":"机缘红中"},"matchTimeList":[30],"anMatchTimeList":[2,60,120],"freeRevivalTime":"60","sendAwardTime":"2","revivalDownTime":"90","revivalLimit":"100","taskIdList":[30000,30001,30002,30003,30004,30005,30006,30007],"anTopAwardMap":{"1":50,"2":30,"3":10,"4":5,"5":5},"applyCiList":[2000000000000000000,5000000000000000000],"sensitiveStrList":["123456789","零一二三四五六七八九十","零壹贰叁肆伍陆柒捌玖拾","〇①②③④⑤⑥⑦⑧⑨"]},
+{"id":"2","lowNum":"4","highNum":"10000","applyTimeList":[2,5,10],"revivalExpendList":[1,1,1,1,1,1,1,1,1,1],"anchorReExpendList":[1,1,1,1,1,1,1,1,1,1],"revivalItemId":"100997","spectatorPlayPId":"1","playIdMap":{"916":"功夫麻将","927":"西游行"},"matchTimeList":[30],"anMatchTimeList":[2,60,120],"freeRevivalTime":"60","sendAwardTime":"2","revivalDownTime":"90","revivalLimit":"100","taskIdList":[30000,30001,30002,30003,30004,30005,30006,30007],"anTopAwardMap":{"1":50,"2":30,"3":10,"4":5,"5":5},"applyCiList":[2000000000000000000,5000000000000000000],"sensitiveStrList":["123456789","零一二三四五六七八九十","零壹贰叁肆伍陆柒捌玖拾","〇①②③④⑤⑥⑦⑧⑨"]},
+{"id":"3","lowNum":"4","highNum":"10000","applyTimeList":[2,5,10],"revivalExpendList":[1,2,4,8,16,16,16,16,16,16],"anchorReExpendList":[1,1,1,1,1,1,1,1,1,1],"revivalItemId":"100997","spectatorPlayPId":"2","playIdMap":{"916":"功夫麻将","927":"西游行"},"matchTimeList":[2,30],"anMatchTimeList":[2,90],"freeRevivalTime":"0","sendAwardTime":"2","revivalDownTime":"90","revivalLimit":"100","taskIdList":[30000,30001,30002,30003,30004,30005,30006,30007],"anTopAwardMap":{"1":100},"applyCiList":[200000000000000000,500000000000000000],"sensitiveStrList":["123456789","零一二三四五六七八九十","零壹贰叁肆伍陆柒捌玖拾","〇①②③④⑤⑥⑦⑧⑨"]}
+]
+}
+
+

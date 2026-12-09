@@ -1,0 +1,9 @@
+{
+"MonthCardCfg":
+[
+{"channelIndex":"1000","subEffect":"100030","InstantRewardId":"1007000","dailyRewardId":"1007001","newPlayerGivePackageId":"1007004","price":"30","itemId":"2095","name":"超值月卡","afterDiscountItemID":"2120"},
+{"channelIndex":"1000","subEffect":"100031","InstantRewardId":"1007002","dailyRewardId":"1007003","newPlayerGivePackageId":"1007004","price":"98","itemId":"2096","name":"至尊月卡"}
+]
+}
+
+

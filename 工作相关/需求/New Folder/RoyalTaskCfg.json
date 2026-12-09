@@ -1,0 +1,46 @@
+{
+  "RoyalTaskCfg": [
+    {
+      "type": "1",
+      "subType": "1",
+      "desc": "充值1元",
+      "exp": "50",
+      "dayLimitExp": "-1"
+    },
+    {
+      "type": "2",
+      "subType": "1",
+      "desc": "完成对局",
+      "exp": "1",
+      "dayLimitExp": "20"
+    },
+    {
+      "type": "2",
+      "subType": "2",
+      "desc": "对局胜利",
+      "exp": "2",
+      "dayLimitExp": "20"
+    },
+    {
+      "type": "2",
+      "subType": "3",
+      "desc": "兑换道具",
+      "exp": "5",
+      "dayLimitExp": "5"
+    },
+    {
+      "type": "2",
+      "subType": "4",
+      "desc": "签到/补签",
+      "exp": "2",
+      "dayLimitExp": "2"
+    },
+    {
+      "type": "2",
+      "subType": "5",
+      "desc": "转盘",
+      "exp": "2",
+      "dayLimitExp": "10"
+    }
+  ]
+}

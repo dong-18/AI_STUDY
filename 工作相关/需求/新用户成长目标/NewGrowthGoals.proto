@@ -1,0 +1,38 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "NewGrowthGoalsProto";
+import "proto/PlatEvent.proto";
+
+//15148 获得新人成长目标初始化信息
+message Req_GetNewGrowthGoalsInfo{
+}
+
+message Rsp_GetNewGrowthGoalsInfo{
+	optional int64 sumValue= 1;//当前累计值
+  	repeated NewGrowthGoals_info xmlInfo = 2; //配表信息
+  	repeated NewGrowthGoals_get getInfo = 3; //领取信息
+	optional int64 createTime= 4;//用户游戏创建时间
+	optional EAwardRet ret = 5;
+}
+message NewGrowthGoals_info{
+	optional int32 day= 1;//第几天
+	optional int32 stageCount= 2;//当前天数目标的阶段数
+	optional int64 goalValue= 3;//目标值
+}
+message  NewGrowthGoals_get{
+	optional int32 day= 1;//第几天
+	repeated int32 stageCount= 2;//当前天数已经领取的阶段数
+}
+//15149 领取挑战值
+message Req_GetNewGrowthGoalsGet{
+	optional int32 day= 1;//领取第几天
+	optional int32 stageCount= 2;//领取第几阶段数
+	optional int32 clickCount= 3;//点击次数
+}
+
+message Rsp_GetNewGrowthGoalsGet{
+	optional int64 value= 1;//领取值
+	optional EAwardRet ret = 2;
+}

@@ -1,0 +1,9 @@
+{
+"SanGuoDiamondCfg":
+[
+{"channelId":"1000","startTimeStr":"2024-02-01 00:00:00","endTimeStr":"2024-02-15 00:00:00","awardIdList":[1864,1865,1866]},
+{"channelId":"2000","startTimeStr":"2024-02-01 00:00:00","endTimeStr":"2024-02-15 00:00:00","awardIdList":[1864,1865,1866]}
+]
+}
+
+

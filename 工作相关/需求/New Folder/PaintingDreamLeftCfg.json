@@ -1,0 +1,17 @@
+{
+"PaintingDreamLeftCfg":
+[
+{"id":"1","pid":"1","awardName":"传说角色—绘梦","quality":"1","weight":"10","initProb":"0.10%","packageId":"620021484","canReDraw":"1"},
+{"id":"2","pid":"1","awardName":"绘梦胡牌特效","quality":"2","weight":"9000","initProb":"14.84%","packageId":"620021491","canReDraw":"1"},
+{"id":"3","pid":"1","awardName":"绘梦称号","quality":"2","weight":"9000","initProb":"8.90%","packageId":"620021487","canReDraw":"1"},
+{"id":"4","pid":"1","awardName":"120万亿指尖币","quality":"2","weight":"5000","initProb":"8.90%","packageId":"620021493","canReDraw":"1"},
+{"id":"5","pid":"1","awardName":"绘梦头像","quality":"2","weight":"9000","initProb":"14.84%","packageId":"620021486","canReDraw":"1"},
+{"id":"6","pid":"1","awardName":"绘梦表情","quality":"2","weight":"15000","initProb":"14.84%","packageId":"620021490","canReDraw":"1"},
+{"id":"7","pid":"1","awardName":"绘梦头像框","quality":"3","weight":"15000","initProb":"14.84%","packageId":"620021485","canReDraw":"1"},
+{"id":"8","pid":"1","awardName":"5万亿指尖币","quality":"3","weight":"9000","initProb":"8.90%","packageId":"620021492","canReDraw":"1"},
+{"id":"9","pid":"1","awardName":"绘梦明牌按钮","quality":"2","weight":"15000","initProb":"8.90%","packageId":"620021488","canReDraw":"1"},
+{"id":"10","pid":"1","awardName":"绘梦聊天框","quality":"3","weight":"15000","initProb":"4.95%","packageId":"620021489","canReDraw":"1"}
+]
+}
+
+

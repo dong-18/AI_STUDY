@@ -1,0 +1,17 @@
+{
+"WishingWellLotteryCfg":
+[
+{"round":"1","id":"1","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"2","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"3","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"4","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"5","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"6","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"7","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"8","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"9","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"},
+{"round":"1","id":"10","packageId":"620022495","weight":"10","saveTime":"24","priceList":[10,20],"priceWeightList":[10,10],"open":"1"}
+]
+}
+
+

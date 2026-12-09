@@ -1,0 +1,11 @@
+{
+"XiYouTianYanCfg":
+[
+{"tianYanTypeId":"1","tianYanCommonCardList":[114,115,129,130,131,145,146,147,161,162,163],"weight":"40"},
+{"tianYanTypeId":"2","tianYanSeedMap":{"85":[39,40,41,42]},"weight":"0"},
+{"tianYanTypeId":"3","weight":"50"},
+{"tianYanTypeId":"4","tianYanCommonCardList":[113,114,115,129,130,131,145,146,147,161,162,163],"weight":"10"}
+]
+}
+
+

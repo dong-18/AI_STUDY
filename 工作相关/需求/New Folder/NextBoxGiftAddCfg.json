@@ -1,0 +1,10 @@
+{
+"NextBoxGiftAddCfg":
+[
+{"addId":"1","huntingId":"1","addRateList":[20,30,40],"weightList":[50,45,5],"fingerLvStr":"0-5"},
+{"addId":"2","huntingId":"1","addRateList":[30,40,50,60,100],"weightList":[30,50,14,5,1],"fingerLvStr":"6-9"},
+{"addId":"3","huntingId":"1","addRateList":[20,30,40],"weightList":[30,60,10],"fingerLvStr":"10-15"}
+]
+}
+
+

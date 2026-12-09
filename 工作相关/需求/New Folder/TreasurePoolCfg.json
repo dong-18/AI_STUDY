@@ -1,0 +1,11 @@
+{
+"TreasurePoolCfg":
+[
+{"level":"1","type":"1","lotTimesOneDay":"1","rewardIdMap":{"3":50,"2":100,"1":200,"15":1,"25":5,"39":50,"13":50,"14":20,"37":150,"38":80},"needPay":"30","fingerLevelLower":"0","fingerLevelUpper":"7"},
+{"level":"1","type":"2","lotTimesOneDay":"1","rewardIdMap":{"17":10,"18":2,"16":150,"26":300,"27":50,"28":30,"29":10,"7":50,"43":50,"6":200,"42":200,"5":300,"41":200,"4":500,"40":500},"needPay":"98","fingerLevelLower":"0","fingerLevelUpper":"7"},
+{"level":"2","type":"1","lotTimesOneDay":"1","rewardIdMap":{"21":50,"20":50,"45":20,"30":50,"44":100,"19":150,"31":1,"46":5,"9":80,"8":200},"needPay":"288","fingerLevelLower":"8","fingerLevelUpper":"15"},
+{"level":"2","type":"2","lotTimesOneDay":"1","rewardIdMap":{"49":30,"48":200,"47":500,"22":300,"35":30,"23":50,"36":50,"24":2,"33":200,"34":50,"11":200,"12":150,"10":500,"32":300,"50":10},"needPay":"588","fingerLevelLower":"8","fingerLevelUpper":"15"}
+]
+}
+
+

@@ -1,0 +1,11 @@
+{
+"ZCoinRMatchCfg":
+[
+{"sceneId":"666","bigRDailyPayRangeList":[160,-1],"bigRZCoinRangeList":[1200000000,3000000000],"richZCoinRangeList":[400000000000000,-1],"richPlayerNumWeightMap":{"1":0,"2":50,"3":50},"maxBigRWaitMS":"3000","maxTableWaitMS":"5000","needOpenTable":"0","robotMake":"0"},
+{"sceneId":"636","bigRDailyPayRangeList":[160,-1],"bigRZCoinRangeList":[1200000000,3000000000],"richZCoinRangeList":[400000000000000,-1],"richPlayerNumWeightMap":{"1":0,"2":50,"3":50},"maxBigRWaitMS":"3000","maxTableWaitMS":"5000","needOpenTable":"0","robotMake":"0"},
+{"sceneId":"616","bigRDailyPayRangeList":[160,-1],"bigRZCoinRangeList":[6000000000,15000000000],"richZCoinRangeList":[1000000000000000,-1],"richPlayerNumWeightMap":{"1":0,"2":50,"3":50},"maxBigRWaitMS":"3000","maxTableWaitMS":"5000","needOpenTable":"0","robotMake":"0"},
+{"sceneId":"746","bigRDailyPayRangeList":[160,-1],"bigRZCoinRangeList":[6000000000,15000000000],"richZCoinRangeList":[1000000000000000,-1],"richPlayerNumWeightMap":{"1":0,"2":0,"3":100},"maxBigRWaitMS":"3000","maxTableWaitMS":"5000","needOpenTable":"1","robotMake":"1"}
+]
+}
+
+

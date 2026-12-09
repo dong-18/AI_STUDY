@@ -1,0 +1,10 @@
+{
+"VideoAwardCfg":
+[
+{"receiveId":"2","packageId":"10002074","dailyLimit":"3","duration":"120"},
+{"receiveId":"3","packageId":"10002075","dailyLimit":"3","duration":"120"},
+{"receiveId":"5","packageId":"10001770","dailyLimit":"6","duration":"5"}
+]
+}
+
+

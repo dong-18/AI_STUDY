@@ -1,0 +1,13 @@
+{
+    "LiveSkillCfg":
+[
+
+{"id":"4001","type":"4","baseType":"9","scaleRatio":"2","staticRatio":"5","maxNum":"0.3"},
+{"id":"4002","type":"4","baseType":"7","scaleRatio":"0.002","staticRatio":"4","maxNum":"0.6"},
+{"id":"1001","type":"1","baseType":"1","scaleRatio":"10000","staticRatio":"10","maxNum":"-1"},
+{"id":"1002","type":"1","baseType":"3","scaleRatio":"50000","staticRatio":"1","maxNum":"1"},
+{"id":"1003","type":"1","baseType":"8","scaleRatio":"0.0001","staticRatio":"0.2","maxNum":"1.2"},
+{"id":"1004","type":"1","baseType":"4","scaleRatio":"100","staticRatio":"1","maxNum":"-1"}
+
+]
+}

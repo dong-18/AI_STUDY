@@ -1,0 +1,15 @@
+{
+"KFMasterCfg":
+[
+{"channelId":"1000","rankStep":"1","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2024-12-20 00:00:00","endTimeStr":"2024-12-21 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"1000","rankStep":"2","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2024-12-22 00:00:00","endTimeStr":"2024-12-23 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"1000","rankStep":"3","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2024-12-24 00:00:00","endTimeStr":"2024-12-30 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"1000","rankStep":"4","seasonId":"1","rankTypeList":[1,2,3],"sceneList":[636,666],"startTimeStr":"2024-12-31 00:00:00","endTimeStr":"2025-01-03 00:00:00","isSeasonEnd":"1","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"2000","rankStep":"1","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2024-12-20 00:00:00","endTimeStr":"2024-12-23 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"2000","rankStep":"2","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2024-12-29 00:00:00","endTimeStr":"2025-01-01 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"2000","rankStep":"3","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2025-01-02 00:00:00","endTimeStr":"2025-01-06 00:00:00","broadcastNum":"10","wheelNeedProgress":"10"},
+{"channelId":"2000","rankStep":"4","seasonId":"1","rankTypeList":[1,2],"sceneList":[636,666],"startTimeStr":"2025-01-10 00:00:00","endTimeStr":"2025-01-13 00:00:00","isSeasonEnd":"1","broadcastNum":"10","wheelNeedProgress":"10"}
+]
+}
+
+

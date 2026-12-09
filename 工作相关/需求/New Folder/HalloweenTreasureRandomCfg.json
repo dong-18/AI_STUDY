@@ -1,0 +1,15 @@
+{
+"HalloweenTreasureRandomCfg":
+[
+{"round":"1","lv":"1","weight":"100","minNum":"1","maxNum":"20","type":"1"},
+{"round":"1","lv":"2","weight":"100","minNum":"20","maxNum":"40","type":"1"},
+{"round":"1","lv":"3","weight":"100","minNum":"40","maxNum":"60","type":"1"},
+{"round":"1","lv":"4","weight":"100","minNum":"60","maxNum":"80","type":"1"},
+{"round":"1","lv":"1","weight":"100","minNum":"1","maxNum":"20","type":"2"},
+{"round":"1","lv":"2","weight":"100","minNum":"20","maxNum":"40","type":"2"},
+{"round":"1","lv":"3","weight":"100","minNum":"40","maxNum":"60","type":"2"},
+{"round":"1","lv":"4","weight":"100","minNum":"60","maxNum":"80","type":"2"}
+]
+}
+
+

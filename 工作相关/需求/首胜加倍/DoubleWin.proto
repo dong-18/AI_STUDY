@@ -1,0 +1,22 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "DoubleWinProto";
+
+//114956 通知客户端可以弹出广告
+message Rsp_GetNotifyDoubleWin{
+	optional int64 num= 1; //赢得数量
+	optional int32 coinType= 2; //2是指尖币 1是游戏豆
+}
+
+//14955 领取首胜奖励
+message Req_GetDoubleWinAward{
+	
+}
+message Rsp_GetDoubleWinAward{
+	optional int64 num= 1;//给的数量（最终）
+	optional double magnification = 2; //倍率
+	optional int32 ret = 3; //1是成功 0是失败 2是参数异常
+	optional int32 coinType= 4; //2是指尖币 1是游戏豆
+}

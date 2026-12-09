@@ -1,0 +1,13 @@
+{
+"SpringFestivalTaskCfg":
+[
+{"lv":"1","type":"1","subType":"1","targetNum":"1","desc":"每日登录","marroonType":"-1","marroonNum":"5"},
+{"lv":"2","type":"2","subType":"1","targetNum":"1","desc":"每日对局一次","marroonType":"-1","marroonNum":"5"},
+{"lv":"3","type":"2","subType":"1","targetNum":"3","desc":"每日对局三次","marroonType":"-1","marroonNum":"5"},
+{"lv":"4","type":"2","subType":"1","targetNum":"5","desc":"每日对局五次","marroonType":"-1","marroonNum":"5"},
+{"lv":"5","type":"2","subType":"1","targetNum":"10","desc":"每日对局十次","marroonType":"3","marroonNum":"3"},
+{"lv":"6","type":"1","subType":"3","targetNum":"1","desc":"五一登录","marroonType":"3","marroonNum":"10"}
+]
+}
+
+

@@ -1,0 +1,10 @@
+{
+"KFTrainDiffcultyCfg":
+[
+{"id":"1","type":"9","level":"1","challNumList":[0,10],"sceneId":"666"},
+{"id":"2","type":"9","level":"2","challNumList":[11,20],"sceneId":"666"},
+{"id":"3","type":"9","level":"3","challNumList":[21,30],"sceneId":"666"}
+]
+}
+
+

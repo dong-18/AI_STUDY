@@ -1,0 +1,13 @@
+{
+"DivineTroopsReelTaskProgressCfg":
+[
+{"type":"16","progress":"1","targetNum":"1","packageId":"320017400"},
+{"type":"16","progress":"2","targetNum":"2","packageId":"320017401"},
+{"type":"16","progress":"3","targetNum":"3","packageId":"320017402"},
+{"type":"16","progress":"4","targetNum":"4","packageId":"320017403"},
+{"type":"17","progress":"1","targetNum":"1","packageId":"320017404"},
+{"type":"18","progress":"1","targetNum":"2","packageId":"320017405"}
+]
+}
+
+

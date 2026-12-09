@@ -1,0 +1,15 @@
+{
+"JSeedLibraryReSendBaseCfg":
+[
+{"resendBaseId":"1","sendNum":"14","weight":"0"},
+{"resendBaseId":"1","sendNum":"13","weight":"0"},
+{"resendBaseId":"1","sendNum":"12","weight":"2"},
+{"resendBaseId":"1","sendNum":"11","weight":"5"},
+{"resendBaseId":"1","sendNum":"10","weight":"13"},
+{"resendBaseId":"1","sendNum":"9","weight":"30"},
+{"resendBaseId":"1","sendNum":"8","weight":"30"},
+{"resendBaseId":"1","sendNum":"7","weight":"20"}
+]
+}
+
+

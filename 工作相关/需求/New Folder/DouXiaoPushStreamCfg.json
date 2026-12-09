@@ -1,0 +1,12 @@
+{
+"DouXiaoPushStreamCfg":
+[
+{"id":"1","contentId":"CONTENT12681841666","contentDec":"试玩","weight":"100","levelLower":"0","levelUper":"7"},
+{"id":"2","contentId":"CONTENT12647444482","contentDec":"转盘","weight":"10","levelLower":"0","levelUper":"7"},
+{"id":"3","contentId":"CONTENT12582144002","contentDec":"开运","weight":"0","levelLower":"0","levelUper":"8"},
+{"id":"4","contentId":"CONTENT12682298626","contentDec":"好牌","weight":"0","levelLower":"0","levelUper":"8"},
+{"id":"5","contentId":"CONTENT12662937602","contentDec":"图文","weight":"0","levelLower":"0","levelUper":"8"}
+]
+}
+
+

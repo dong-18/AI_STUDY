@@ -1,0 +1,31 @@
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "ReferralTrafficProto";
+import "proto/PlatEvent.proto";
+
+//14924 一次性礼包信息
+message Req_GetReferralTrafficInfo{
+}
+
+message Rsp_GetReferralTrafficInfo{
+  	 repeated gift_info giftsInfo = 1; //礼包信息
+	optional EAwardRet ret = 2;
+}
+message gift_info{
+	optional int32 packageId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 state= 3;//是否领取
+	optional int32 type= 4;//类型 1是获客 2是订阅
+}
+//14925 发送礼包
+message Req_SetReferralTrafficInfo{
+	optional int32 packageId= 1;//礼包id
+}
+
+message Rsp_SetReferralTrafficInfo{
+	optional EAwardRet ret = 1;
+	optional string userState= 2;//用户状态
+	optional int32 packageId= 3;//礼包id
+	optional int32 state= 4;//是否是领取的状态
+}

@@ -1,0 +1,16 @@
+{
+"FirstPayGiftAwardCfg":
+[
+{"channelId":"1000","grade":"1","itemId":"1951","packageId":"1001951","price":"6","limit":"1","originalPrice":"58","addRate":"68","extraAwardMap":{"1":1007106,"2":1007107,"3":1007108}},
+{"channelId":"1000","grade":"2","itemId":"1952","packageId":"1001952","price":"30","limit":"1","originalPrice":"30","addRate":"168","extraAwardMap":{"1":1007109,"2":1007110,"3":1007111}},
+{"channelId":"1000","grade":"3","itemId":"2129","packageId":"1007115","price":"128","limit":"1","originalPrice":"128","addRate":"648","extraAwardMap":{"1":1007112,"2":1007113,"3":1007114}},
+{"channelId":"2000","grade":"1","itemId":"1951","packageId":"1001951","price":"6","limit":"1","originalPrice":"58","addRate":"68","extraAwardMap":{"1":1007106,"2":1007107,"3":1007108}},
+{"channelId":"2000","grade":"2","itemId":"1952","packageId":"1001952","price":"30","limit":"1","originalPrice":"168","addRate":"168","extraAwardMap":{"1":1007109,"2":1007110,"3":1007111}},
+{"channelId":"2000","grade":"3","itemId":"2129","packageId":"1007115","price":"128","limit":"1","originalPrice":"648","addRate":"648","extraAwardMap":{"1":1007112,"2":1007113,"3":1007114}},
+{"channelId":"3000","grade":"1","itemId":"1951","packageId":"1001951","price":"6","limit":"1","originalPrice":"58","addRate":"68","extraAwardMap":{"1":620022496,"2":620022497,"3":620022498}},
+{"channelId":"3000","grade":"2","itemId":"1952","packageId":"1001952","price":"30","limit":"1","originalPrice":"168","addRate":"168","extraAwardMap":{"1":620022499,"2":620022500,"3":620022501}},
+{"channelId":"3000","grade":"3","itemId":"2129","packageId":"1007115","price":"128","limit":"1","originalPrice":"648","addRate":"648","extraAwardMap":{"1":620022502,"2":620022503,"3":620022504}}
+]
+}
+
+

@@ -1,0 +1,57 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "StartupCardProto";
+import "proto/PlatEvent.proto";
+
+//15140 获得创业卡信息
+message Req_GetStartupCardInfo{
+}
+
+message Rsp_GetStartupCardInfo{
+	optional int64 activityStartTime= 1;//活动开始时间
+	optional int64 activityEndTime= 2;//活动开始时间
+	optional int64 startTime = 3;//当前轮次开始时间
+	optional int64 endTime = 4;//当前轮次结束时间
+	optional int32 flag= 5;//是否已经领取了挑战奖励0否1是
+	optional int32 flagBuy= 6;//是否购买了创业卡0否1是
+	repeated int32 rewardId = 7;//已领取奖励（天数）
+	repeated StartupGift_info info =8;//每天的奖励
+	optional int64 realChallengeValue = 9;//实际挑战值
+	optional int64 challengeValue = 10;//配表挑战值
+	optional int32 itemId = 11;//创业卡id
+	optional int32 itemPrice= 12;//创业卡价格
+	repeated StartupUser_info userInfo =13;//跑马灯
+	optional int32 type = 14;//type为1走固定数值，为2则是赢了多少再领多少
+	optional int64 regularValue = 15;//固定数额
+	optional EAwardRet ret = 16;
+}
+message StartupGift_info{
+	optional int32 packageId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 day= 3;//天数
+	optional int32 flag= 4;//是否为额外赠送0否1是
+}
+message StartupUser_info{
+	optional int64 userId= 1;//用户id
+  	optional string userName = 2; //用户名
+	optional int32 sceneId= 3;//场景id
+	optional int64 num= 4;//赢得金额
+}
+//15141 创业卡领取每日奖励
+message Req_GetStartupCardReward{
+	optional int32 day = 1;//领取第几天的领奖
+}
+message Rsp_GetStartupCardReward{
+	optional int32 packageId= 1;//礼包id
+	optional EAwardRet ret = 2;
+}
+//15142 创业卡领取创业奖励
+message Req_GetStartupCardBigReward{
+}
+message Rsp_GetStartupCardBigReward{
+	optional int32 packageId= 1;//礼包id
+	optional int64 num= 2;//获得金额
+	optional EAwardRet ret = 3;
+}

@@ -1,0 +1,93 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "CoinCardProto";
+
+//14951 获取存币卡信息
+message Req_GetCoinCardInfo{
+}
+
+message Rsp_GetCoinCardInfo{
+	optional int64 startTime= 1;//周期开始时间
+	optional int64 endTime= 2;//周期结束
+	optional int32 loginDay= 3;//连续登录天数
+	optional int32 reLoginDay= 4;//还需要的天数
+	optional int64 balance = 5;//已积累的数额
+	optional int64 depositYeday = 6;//昨天积累可以返还的数额（看广告可以领取的金额）
+	optional int64 depositToday = 7;//今天积累的数额
+	optional double multiple= 8; //暴击倍数
+	optional int64 num= 9; //暴击后的数额
+	optional int32 adnums= 10; //暴击总数量
+	optional int32 reAdNums= 11; //剩余暴击的次数
+	optional int64 zNums= 12; //今天通过看广告领取的指尖币数量-1等于没看没领
+	optional int32 cfgId= 13; //1是指尖币 2是游戏豆
+	optional EAwardRet state = 14;//状态1.成功 0 失败
+	optional int64 total= 15; //上一次对局赢的数额，如果是输就为0
+	optional int32 doubleFlag= 16; //是否触发双倍 0否1是 2是其他请求
+	optional int32 critNum= 17; // 0代表领过
+	optional int64 depositYedayOne = 18;//昨天积累的数额
+}
+//14952 获取倍数
+message Req_SetCoinCard{
+
+}
+
+message Rsp_SetCoinCard{
+	optional double multiple= 1; //暴击倍数
+	optional int32 adNums= 2; //剩余观看广告的次数
+	optional EAwardRet state = 3;//1.成功 2.广告上限 0.失败 6.全部遍历
+}
+//14953 直接领取
+message Req_GetRewardCoinCard{
+
+}
+
+message Rsp_GetRewardCoinCard{
+	optional int32 loginDay= 1;//连续登录天数
+	optional int32 reLoginDay= 2;//还需要的天数
+	optional double multiple= 3; //暴击倍数
+	optional CoinCardGoodsInfo reward = 4;//领取的奖励
+	optional EAwardRet state = 5;//1.成功 3.天数不够 0.失败
+}
+//14954 领取昨天积累
+message Req_GetRewardCoinCardYes{
+
+}
+
+message Rsp_GetRewardCoinCardYes{
+	optional int64 balance = 1;//已积累的数额
+	optional int64 zNums= 2; //今天通过看广告领取的指尖币数量-1等于没看没领
+	optional EAwardRet state= 3;//1.成功 4.已经领取过 0.失败 5.达到上限
+}
+//14965 双倍领取对局奖励
+message Req_GetDoubleRewardCoinCard{
+
+}
+message Rsp_GetDoubleRewardCoinCard{
+	optional EAwardRet state= 1;//1.成功  0.失败
+}
+//14966 领取昨日积累暴击
+message Req_GetCritRewardCoinCard{
+	optional int32 type= 1;//1.领取  0.暴击
+}
+message Rsp_GetCritRewardCoinCard{
+	optional int64 awardGet = 1;//领取的数量
+	optional int32 critNum = 2;//领取的暴击率
+	optional int32 recentCritNum = 3;//当前暴击率
+	optional EAwardRet state= 4;//1.成功  0.失败 2广告上限
+}
+message CoinCardGoodsInfo{
+	optional int32 type = 1;//物品类型1：道具，2：游戏豆，3：积分，4兑换券 5比赛积分, 6钻石 20 经验道具
+	optional int64 num = 2;//物品数量 如果为0表示无. 负数的道具表示永久道
+}
+enum EAwardRet{
+	FAILD = 0;//失败
+	SUCCESS = 1; //成功
+	AD_CAP = 2;//广告上限
+	NOT_ENOUGH_DAYS = 3;//天数不够
+	AWARD_REPEAT = 4;//已经领取过
+	LIMIT_UPPER = 5;//已到上限
+	FINISHED_THE_TRAVERSAL = 6;//全部遍历过了
+	CAN_NOT_JOIN = 7;//处于不能参加活动的状态
+}

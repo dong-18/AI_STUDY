@@ -1,0 +1,14 @@
+{
+"ChargePoolCfg":
+[
+{"channelId":"1000","id":"1","poolId":"1","minNum":"50","maxNum":"100","weight":"420"},
+{"channelId":"1000","id":"2","poolId":"1","minNum":"100","maxNum":"200","weight":"420"},
+{"channelId":"1000","id":"3","poolId":"1","minNum":"200","maxNum":"300","weight":"3000"},
+{"channelId":"1000","id":"4","poolId":"1","minNum":"300","maxNum":"400","weight":"1500"},
+{"channelId":"1000","id":"5","poolId":"1","minNum":"500","maxNum":"500","weight":"902"},
+{"channelId":"1000","id":"6","poolId":"1","minNum":"1000","maxNum":"1000","weight":"50"},
+{"channelId":"1000","id":"7","poolId":"1","minNum":"2000","maxNum":"2000","weight":"10"}
+]
+}
+
+

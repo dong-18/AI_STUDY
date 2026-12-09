@@ -1,0 +1,59 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "ThemeContestProto";
+import "proto/PlatEvent.proto";
+
+//14973 获取礼包信息
+message Req_GetThemeContestInfo{
+}
+
+message Rsp_GetThemeContestInfo{
+	repeated gift_points pointsInfo = 1; //积分礼包信息
+	repeated gift_index indexInfo = 2; //排名礼包信息
+	optional int64 startTime= 3;//活动开始时间
+	optional int64 endTime= 4;//活动结束时间
+	optional int32 points= 5; //玩家积分
+	optional int32 index= 6; //玩家名次
+	optional int32 packageId= 7; //名次领奖的packageId
+	repeated robot_info robotInfo = 8; //机器人信息
+	optional int32 themeId= 9; //主题id
+	optional int32 flag= 10; //开启活动
+	optional EAwardRet ret = 11;
+}
+message gift_points{
+	optional int32 points = 1; //积分
+	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 flagReward= 3;//是否领取过
+	optional int32 packageId = 4; //packageId
+}
+message gift_index{
+	optional int32 index = 1; //排名
+	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 packageId = 3; //packageId
+}
+message robot_info{
+	optional string nickName = 1; //名字
+	optional int32 pic= 2; //头像
+	optional int32 avatarFrame= 3; //头像框
+	optional int32 points= 4; //积分
+	optional int32 index= 5; //名次
+}
+//14974 获取积分奖励
+message Req_GetThemeContestPointsReward{
+}
+
+message Rsp_GetThemeContestPointsReward{
+	repeated int32 packages = 1;//领取的packageId
+	optional EAwardRet ret = 2;
+}
+//14975 获取排名奖励
+message Req_GetThemeContestIndexReward{
+}
+
+message Rsp_GetThemeContestIndexReward{
+	repeated GoodsInfo goodsInfo = 1; //奖励
+	optional int32 index = 2; //排名
+	optional EAwardRet ret = 3;
+}

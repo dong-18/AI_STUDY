@@ -1,0 +1,8 @@
+{
+"MakeWealthCfg":
+[
+{"channelId":"2000","startTimeStr":"2024-12-18 00:00:00","endTimeStr":"2025-01-01 00:00:00","activeBowlTimeStr":"2024-12-25 00:00:00","bowlWeightMap":{"120":20,"150":20,"300":20,"500":100,"1000":2},"expiredMultiple":"1.2","discountTrigger":"60","diamondNum":"3","wealthDiamond":"3","discountMap":{"120103":10,"120104":30,"120105":50,"120106":80,"120107":180},"itemList":[2051,2052,2053,2054,2055]}
+]
+}
+
+

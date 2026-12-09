@@ -1,0 +1,11 @@
+{
+"JiangHuBaseCfg":
+[
+{"channelIndex":"1","startDate":"2024-10-20 00:00:00","endDate":"2024-11-07 23:59:59","periodSeconds":"604,800","periodDayStart":"0:00:00","rankAwardMap":{"3":320020400,"20":320020401,"100":320020402},"targetSceneList":[636,666],"miJiTrans":"5000","rankType":"1"},
+{"channelIndex":"2","startDate":"2024-11-08 00:00:01","endDate":"2024-11-14 23:59:59","periodSeconds":"604,800","periodDayStart":"0:00:00","rankAwardMap":{"3":320020400,"20":320020401,"100":320020402},"targetSceneList":[636,666],"miJiTrans":"5000","rankType":"1"},
+{"channelIndex":"3","startDate":"2024-12-19 00:00:01","endDate":"2024-12-31 23:59:59","periodSeconds":"604,800","periodDayStart":"0:00:00","rankAwardMap":{"3":320020400,"20":320020401,"100":320020402},"targetSceneList":[636],"miJiTrans":"5000","rankType":"2"},
+{"channelIndex":"4","startDate":"2025-01-01 00:00:01","endDate":"2025-01-18 23:59:59","periodSeconds":"604,800","periodDayStart":"0:00:00","rankAwardMap":{"3":320020400,"20":320020401,"100":320020402},"targetSceneList":[636],"miJiTrans":"5000","rankType":"2"}
+]
+}
+
+

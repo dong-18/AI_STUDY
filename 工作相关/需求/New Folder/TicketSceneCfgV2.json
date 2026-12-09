@@ -1,0 +1,11 @@
+{
+"TicketSceneCfgV2":
+[
+{"sceneIdList":[499,569,559,419,484,584],"itemIds":"[100926]","dailyCanUseTimes":"3","coinType":"25"},
+{"sceneIdList":[560,561,485,586],"itemIds":"[100927]","dailyCanUseTimes":"3","coinType":"25"},
+{"sceneIdList":[626,627],"itemIds":"[100966]","dailyCanUseTimes":"3","coinType":"25"},
+{"sceneIdList":[627],"itemIds":"[1002601,1002602,1002603]","dailyCanUseTimes":"5","coinType":"25"}
+]
+}
+
+

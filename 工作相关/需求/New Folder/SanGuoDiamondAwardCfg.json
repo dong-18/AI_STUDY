@@ -1,0 +1,13 @@
+{
+"SanGuoDiamondAwardCfg":
+[
+{"packageId":"1864","itemId":"1764","price":"128","limit":"2","desc":"2088钻","extraRewardId":"1002851"},
+{"packageId":"1002851","itemId":"1764","price":"128","limit":"2","desc":"美人计称号+牌桌","extraRewardId":"0"},
+{"packageId":"1865","itemId":"1765","price":"328","limit":"2","desc":"6088钻","extraRewardId":"1002852"},
+{"packageId":"1002852","itemId":"1765","price":"328","limit":"2","desc":"三英群雄称号+牌桌","extraRewardId":"0"},
+{"packageId":"1866","itemId":"1766","price":"648","limit":"2","desc":"13188钻","extraRewardId":"1002853"},
+{"packageId":"1002853","itemId":"1766","price":"648","limit":"2","desc":"四雄争霸称号+牌桌","extraRewardId":"0"}
+]
+}
+
+

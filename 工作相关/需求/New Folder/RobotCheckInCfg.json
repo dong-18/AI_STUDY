@@ -1,0 +1,9 @@
+{
+"RobotCheckInCfg":
+[
+{"sceneId":"746","matchPercent":"100","coinRangeForNRoundList":[1000000000000000,1000000000000000000],"playGameNum":"1","dailyMatchingLimit":"10000"},
+{"sceneId":"1146","matchPercent":"100","coinRangeForNRoundList":[1000000000000000,1000000000000000000],"playGameNum":"1","dailyMatchingLimit":"10000"}
+]
+}
+
+

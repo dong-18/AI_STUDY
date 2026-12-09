@@ -1,0 +1,10 @@
+{
+  "buyTableHigh": 4,
+  "buyTableLow": 8,
+  "initMahjongTableNum": 1,
+  "initOperateFund": 10000,
+  "offlineIncomeLimitTime": 7200,
+  "offlineRemindSeconds": 300,
+  "receiveOperateFundTimes": 10,
+  "tableSpace": 6
+}

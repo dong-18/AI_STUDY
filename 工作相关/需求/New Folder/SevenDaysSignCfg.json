@@ -1,0 +1,12 @@
+{
+"SevenDaysSignCfg":
+[
+{"id":"0","day":"1","packageID":"320012910"},
+{"id":"1","day":"2","packageID":"320012911"},
+{"id":"2","day":"3","packageID":"320012912"},
+{"id":"3","day":"4","packageID":"320012913"},
+{"id":"4","day":"5","packageID":"320012914"},
+{"id":"5","day":"6","packageID":"320012915"},
+{"id":"6","day":"7","packageID":"320012916"}
+]
+}

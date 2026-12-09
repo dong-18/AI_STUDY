@@ -1,0 +1,10 @@
+{
+"SeedLibrary":
+[
+{"seedId":"8502","color":"2","cardVals":"39|113|147|114","rascalMin":"0","rascalMax":"0","weight":"400","playType":"910,927,928","isFullMode":"0","fanTypeList":[3335],"minLaiZiCountWeight":"0"},
+{"seedId":"8209","color":"3","cardVals":"57|41|130|146","rascalMin":"0","rascalMax":"0","weight":"400","playType":"910,927,928","isFullMode":"0","fanTypeList":[3378,3325,3383,2350,2237,3417],"minLaiZiCountWeight":"0"},
+{"seedId":"8205","color":"2","cardVals":"37|38|129|145","rascalMin":"0","rascalMax":"0","weight":"290","playType":"910,927,928","isFullMode":"0","fanTypeList":[3334,3384,3332,2351,3417],"minLaiZiCountWeight":"0"},
+{"seedId":"8173","color":"3","cardVals":"53|55|163|162","rascalMin":"0","rascalMax":"0","weight":"230","playType":"910,927,928","isFullMode":"0","fanTypeList":[3379,3330,3378,3382,2237,3417],"minLaiZiCountWeight":"0"}
+]
+}
+

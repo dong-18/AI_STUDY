@@ -1,0 +1,12 @@
+{
+"SpringFestivalReceiverCfg":
+[
+{"lv":"1","integral":"200","name":"10000游戏豆","numLimit":"1","packageId":"320014210"},
+{"lv":"2","integral":"888","name":"30000游戏豆","numLimit":"1","packageId":"320014211"},
+{"lv":"3","integral":"1788","name":"60000游戏豆","numLimit":"1","packageId":"320014212"},
+{"lv":"4","integral":"2888","name":"80000游戏豆","numLimit":"1","packageId":"320014213"},
+{"lv":"5","integral":"6688","name":"200000游戏豆","numLimit":"1","packageId":"320014214"}
+]
+}
+
+

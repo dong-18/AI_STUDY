@@ -1,0 +1,12 @@
+{
+"ChallengeOrderTaskCfg":
+[
+{"taskId":"1","type":"2","requiredWins":"2","requiredRounds":"6","minFingerCoin":"0","maxFingerCoin":"120000000000","minDiamond":"0","maxDiamond":"99"},
+{"taskId":"2","type":"1","requiredWins":"2","requiredRounds":"6","minFingerCoin":"1200000000","maxFingerCoin":"12000000000","minDiamond":"50","maxDiamond":"99"},
+{"taskId":"3","type":"1","requiredWins":"3","requiredRounds":"6","minFingerCoin":"120000000001","maxFingerCoin":"12000000000001","minDiamond":"100","maxDiamond":"10000"},
+{"taskId":"4","type":"2","requiredWins":"2","requiredRounds":"6","minFingerCoin":"1200000000","maxFingerCoin":"12000000000","minDiamond":"50","maxDiamond":"99"},
+{"taskId":"5","type":"2","requiredWins":"3","requiredRounds":"6","minFingerCoin":"120000000001","maxFingerCoin":"12000000000001","minDiamond":"100","maxDiamond":"10000"}
+]
+}
+
+

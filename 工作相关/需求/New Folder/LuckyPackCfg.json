@@ -1,0 +1,16 @@
+{
+"LuckyPackCfg":
+[
+{"packId":"20","itemId":"2134","packageId":"1007116","price":"3","originPrice":"66","fingerLvList":[0,4],"pushLimit":"-1","pushPriority":"0","pushProbability":"100","diamond":"60","fingerCoinRangeList":[0,50000000],"buyLimit":"1","expireSeconds":"1800","packType":"5"},
+{"packId":"21","itemId":"2135","packageId":"1007117","price":"6","originPrice":"691","fingerLvList":[0,4],"pushLimit":"3","pushPriority":"1","pushProbability":"50","diamond":"60","fingerCoinRangeList":[50000000,1200000000],"buyLimit":"-1","expireSeconds":"1800","packType":"6"},
+{"packId":"22","itemId":"2136","packageId":"1007118","price":"3","originPrice":"1443","fingerLvList":[0,4],"pushLimit":"-1","pushPriority":"0","pushProbability":"100","diamond":"30","fingerCoinRangeList":[50000000,1200000000],"buyLimit":"1","expireSeconds":"1800","packType":"5"},
+{"packId":"23","itemId":"2137","packageId":"1007119","price":"6","originPrice":"1377","fingerLvList":[0,4],"pushLimit":"-1","pushPriority":"1","pushProbability":"100","diamond":"60","fingerCoinRangeList":[1200000000,10000000000],"buyLimit":"5","expireSeconds":"1800","packType":"5"},
+{"packId":"24","itemId":"2138","packageId":"1007120","price":"12","originPrice":"697","fingerLvList":[0,6],"pushLimit":"3","pushPriority":"2","pushProbability":"50","diamond":"120","fingerCoinRangeList":[0,50000000],"buyLimit":"-1","expireSeconds":"1800","packType":"6"},
+{"packId":"25","itemId":"2139","packageId":"1007121","price":"30","originPrice":"1336","fingerLvList":[0,8],"pushLimit":"2","pushPriority":"3","pushProbability":"50","diamond":"300","fingerCoinRangeList":[50000000,600000000],"buyLimit":"-1","expireSeconds":"1800","packType":"6"},
+{"packId":"26","itemId":"2140","packageId":"1007122","price":"128","originPrice":"1338","fingerLvList":[0,8],"pushLimit":"-1","pushPriority":"0","pushProbability":"100","diamond":"1280","fingerCoinRangeList":[50000000,600000000],"buyLimit":"1","expireSeconds":"1800","packType":"5"},
+{"packId":"27","itemId":"2141","packageId":"1007123","price":"128","originPrice":"1338","fingerLvList":[0,9],"pushLimit":"2","pushPriority":"1","pushProbability":"100","diamond":"1280","fingerCoinRangeList":[1200000000,100000000000],"buyLimit":"-1","expireSeconds":"1800","packType":"6"},
+{"packId":"28","itemId":"2142","packageId":"1007124","price":"328","originPrice":"1361","fingerLvList":[0,9],"pushLimit":"3","pushPriority":"2","pushProbability":"50","diamond":"3280","fingerCoinRangeList":[1200000000,100000000000],"buyLimit":"-1","expireSeconds":"1800","packType":"6"}
+]
+}
+
+

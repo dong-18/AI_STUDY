@@ -1,0 +1,12 @@
+{
+"LivePKMatchCfg":
+[
+{"mode":"0","playId":"893","delay":"3","sumAward":"20000000000","continueMinute":"20","awardsMap":{"1":20,"100":0.25,"10":5},"afterAwardMax":"0.2","rankPointMap":{"1":1,"100":50,"200":150,"300":300,"50":10},"afterRankPoint":"500","awardDiamondMap":{"1":35,"2":20,"3":10,"10":5},"diamondUnit":"100","maxDiamond":"1000","finalTime":"5","sceneIncrRateMap":{"496":0,"497":10,"498":20,"499":30,"569":40}},
+{"mode":"1","playId":"898","delay":"3","sumAward":"20000000000","continueMinute":"20","rankPointMap":{"100":50,"200":150,"300":300,"50":10,"10":0},"afterRankPoint":"500","reliveRate":"2000000","reliveLimit":"5","addGearMap":{"1":100,"2":500,"3":1000,"4":5000,"5":10000},"addRateMap":{"0":"0_100","1":"10_110","2":"30_120","3":"50_130","4":"70_140","5":"100_150"},"matchTime":"15","spyScore":"10","spyAttackMap":{"1":1000,"2":2000,"3":3000},"maxSpon":"10000000000000"},
+{"mode":"1","playId":"911","delay":"3","sumAward":"20000000000","continueMinute":"20","rankPointMap":{"100":50,"200":150,"300":300,"50":10,"10":0},"afterRankPoint":"500","reliveRate":"2000000","reliveLimit":"5","addGearMap":{"1":100,"2":500,"3":1000,"4":5000,"5":10000},"addRateMap":{"0":"0_100","1":"10_110","2":"30_120","3":"50_130","4":"70_140","5":"100_150"},"matchTime":"15","spyScore":"10","spyAttackMap":{"1":1000,"2":2000,"3":3000},"maxSpon":"10000000000000"},
+{"mode":"1","playId":"908","delay":"3","sumAward":"20000000000","continueMinute":"20","rankPointMap":{"100":50,"200":150,"300":300,"50":10,"10":0},"afterRankPoint":"500","reliveRate":"2000000","reliveLimit":"5","addGearMap":{"1":100,"2":500,"3":1000,"4":5000,"5":10000},"addRateMap":{"0":"0_100","1":"10_110","2":"30_120","3":"50_130","4":"70_140","5":"100_150"},"matchTime":"15","spyScore":"10","spyAttackMap":{"1":1000,"2":2000,"3":3000},"maxSpon":"10000000000000"},
+{"mode":"1","playId":"922","delay":"3","sumAward":"20000000000","continueMinute":"20","rankPointMap":{"100":50,"200":150,"300":300,"50":10,"10":0},"afterRankPoint":"500","reliveRate":"2000000","reliveLimit":"5","addGearMap":{"1":100,"2":500,"3":1000,"4":5000,"5":10000},"addRateMap":{"0":"0_100","1":"10_110","2":"30_120","3":"50_130","4":"70_140","5":"100_150"},"matchTime":"15","spyScore":"10","spyAttackMap":{"1":1000,"2":2000,"3":3000},"maxSpon":"10000000000000"}
+]
+}
+
+

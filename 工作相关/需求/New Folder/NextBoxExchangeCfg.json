@@ -1,0 +1,16 @@
+{
+"NextBoxExchangeCfg":
+[
+{"huntingId":"1","exchangeId":"1","integral":"1000","limit":"1","packageId":"320019457"},
+{"huntingId":"1","exchangeId":"2","integral":"1000","limit":"1","packageId":"320019458"},
+{"huntingId":"1","exchangeId":"3","integral":"1000","limit":"1","packageId":"320019459"},
+{"huntingId":"1","exchangeId":"4","integral":"1000","limit":"1","packageId":"320019460"},
+{"huntingId":"1","exchangeId":"5","integral":"500","limit":"1","packageId":"320019461"},
+{"huntingId":"1","exchangeId":"6","integral":"350","limit":"2","packageId":"320019462"},
+{"huntingId":"1","exchangeId":"7","integral":"50","limit":"3","packageId":"320019463"},
+{"huntingId":"1","exchangeId":"8","integral":"300","limit":"10","packageId":"320019464"},
+{"huntingId":"1","exchangeId":"9","integral":"1","limit":"-1","packageId":"320019465"}
+]
+}
+
+

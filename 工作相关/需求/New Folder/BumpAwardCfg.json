@@ -1,0 +1,17 @@
+{
+"BumpAwardCfg":
+[
+{"id":"1","packageID":"1000000","resetPoolAfterDraw":"0"},
+{"id":"2","packageID":"1000001","resetPoolAfterDraw":"0"},
+{"id":"3","packageID":"1000002","resetPoolAfterDraw":"0"},
+{"id":"4","packageID":"1000003","resetPoolAfterDraw":"0"},
+{"id":"5","packageID":"1000004","resetPoolAfterDraw":"0"},
+{"id":"6","packageID":"1000005","resetPoolAfterDraw":"0"},
+{"id":"7","packageID":"1000006","resetPoolAfterDraw":"0"},
+{"id":"8","packageID":"1000007","resetPoolAfterDraw":"0"},
+{"id":"9","packageID":"1000008","resetPoolAfterDraw":"0"},
+{"id":"10","packageID":"1000009","resetPoolAfterDraw":"0"}
+]
+}
+
+

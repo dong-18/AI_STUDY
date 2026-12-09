@@ -1,0 +1,12 @@
+return getTable().setMsTimer(timeID, intSeconds, resetIfExist, param);这里没懂这个时间干什么用
+com.zengame.GameSvr.service.TimeManager#onTimeOut这个定时任务什么时候塞进去的
+番数的计算，赖子的影响，怎么得到最大番
+3.断线重连
+
+功夫：
+debug下getUserGameInfo到底什么时候加载的
+种子牌库和发牌器，预留牌数量
+onEventAfterGameInit
+如果有十个bolck，那他们的时间前端和后端怎么处理，比如前端的时间是根据哪个，而后端的话是根据时间最短的那个吗
+其他玩家的等待block会根据不同的block而变化吗
+机器人

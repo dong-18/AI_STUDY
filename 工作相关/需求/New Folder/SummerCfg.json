@@ -1,0 +1,11 @@
+{
+"SummerCfg":
+[
+{"channel":"1000","startDate":"2023-07-19 00:00:00","endDate":"2023-08-18 23:59:59","taskIds":"[22000,22001,22002,22003,22004,22005,22006,22007,22008,22009,22010,22011,22012,22013,22014]","diceCanRollTimes":"5","dicePointExchange":"100030015","puzzleProgressAwardCfgs":"{12:100030001,24:100030020,36:100030014,48:100030013}","puzzleNumLimit":"48","puzzleOverflowConversion":"100030015","watermelonConvert":"100000","ticketConvert":"2000000"},
+{"channel":"2000","startDate":"2023-07-24 00:00:00","endDate":"2023-08-23 14:35:00","taskIds":"[22000,22001,22002,22003,22004,22005,22006,22007,22008,22009,22010,22011,22012,22013,22014]","diceCanRollTimes":"5","dicePointExchange":"100030015","puzzleProgressAwardCfgs":"{12:100030001,24:100030020,36:100030014,48:100030013}","puzzleNumLimit":"48","puzzleOverflowConversion":"100030015","watermelonConvert":"100000","ticketConvert":"2000000"},
+{"channel":"3000","startDate":"2023-07-20 00:00:00","endDate":"2023-08-19 23:59:59","taskIds":"[22000,22001,22002,22003,22004,22005,22006,22007,22008,22009,22010,22011,22012,22013,22014]","diceCanRollTimes":"5","dicePointExchange":"100030015","puzzleProgressAwardCfgs":"{12:100030001,24:100030020,36:100030014,48:100030013}","puzzleNumLimit":"48","puzzleOverflowConversion":"100030015","watermelonConvert":"100000","ticketConvert":"2000000"},
+{"channel":"4000","startDate":"2023-07-24 00:00:00","endDate":"2023-08-23 14:35:00","taskIds":"[22000,22001,22002,22003,22004,22005,22006,22007,22008,22009,22010,22011,22012,22013,22014]","diceCanRollTimes":"5","dicePointExchange":"100030015","puzzleProgressAwardCfgs":"{12:100030001,24:100030020,36:100030014,48:100030013}","puzzleNumLimit":"48","puzzleOverflowConversion":"100030015","watermelonConvert":"100000","ticketConvert":"2000000"}
+]
+}
+
+

@@ -1,0 +1,12 @@
+{
+"CTBaseCfg":
+[
+{"channelIndex":"1000","refreshHourInDay":"5","totalCanSelect":"8","everyLevelCanSelect":"2","needPowerList":[3,6,12,30,68,128,328,648]},
+{"channelIndex":"2000","refreshHourInDay":"5","totalCanSelect":"8","everyLevelCanSelect":"2","needPowerList":[3,6,12,30,68,128,328,648]},
+{"channelIndex":"3000","refreshHourInDay":"5","totalCanSelect":"8","everyLevelCanSelect":"2","needPowerList":[3,6,12,30,68,128,328,648]},
+{"channelIndex":"4000","refreshHourInDay":"5","totalCanSelect":"8","everyLevelCanSelect":"2","needPowerList":[3,6,12,30,68,128,328,648]},
+{"channelIndex":"5000","refreshHourInDay":"5","totalCanSelect":"8","everyLevelCanSelect":"2","needPowerList":[3,6,12,30,68,128,328,648]}
+]
+}
+
+

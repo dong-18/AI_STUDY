@@ -1,0 +1,11 @@
+ItemCfg道具表
+PackageGoodsCfg礼包表
+UserGameEffectInfo用户效果道具表
+UserItemInfo用户道具表
+qile_UserGameData一般活动用的表
+UserDataInfo以前活动用的表
+GameRoomCfg场次，服务器对应
+UserGameInfo指尖币，游戏豆
+ItemTypeCfg道具的type对应的class
+
+GameTableCfg通过gameid和roomId获取table type

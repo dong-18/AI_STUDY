@@ -1,0 +1,9 @@
+{
+"DouYinAdvertisementBackLoseCfg":
+[
+{"cfgId":"1","gameType":"2","betweenNumList":[[1,500000],[500000,1000000],[1000000,200000000]],"bonusInfoList":["2420-0.1","2421-0.2","2422-0.3"],"backMaxList":[500000,1000000,2000000],"tableIndexList":[1,2]},
+{"cfgId":"1","gameType":"1","betweenNumList":[[1,5000],[5000,10000],[10000,200000]],"bonusInfoList":["2425-0.1","2426-0.2","2427-0.3"],"backMaxList":[5000,10000,20000],"tableIndexList":[1,2]}
+]
+}
+
+

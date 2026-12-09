@@ -1,0 +1,6 @@
+{
+"WinPackCfg":
+[
+{"channelId":"1000","startTimeStr":"2024-07-09 00:00:00","endTimeStr":"2024-12-30 00:00:00","pushTimeOnBuy":"3","pushTimeNotBuy":"2","itemIdlist":[1943,1944,1945,1946]}
+]
+}

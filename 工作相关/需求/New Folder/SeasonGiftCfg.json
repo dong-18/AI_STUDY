@@ -1,0 +1,10 @@
+{
+"SeasonGiftCfg":
+[
+{"channelId":"1000","startTimeStr":"2024-07-19 00:00:00","endTimeStr":"2027-01-19 00:00:00","desc":"周年时节礼包活动"},
+{"channelId":"2000","startTimeStr":"2024-07-19 00:00:00","endTimeStr":"2024-09-19 00:00:00","desc":"h5周年时节礼包活动"},
+{"channelId":"3000","startTimeStr":"2025-05-23 00:00:00","endTimeStr":"2027-06-06 00:00:00","desc":"端午时节礼包活动"}
+]
+}
+
+

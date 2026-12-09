@@ -1,0 +1,13 @@
+{
+"SummerHutCfg":
+[
+{"packageId":"320018708","type":"1","exchangeLimit":"1","expendScore":"1280","sort":"1"},
+{"packageId":"320018709","type":"2","exchangeLimit":"1","expendScore":"1280","sort":"2"},
+{"packageId":"320018710","type":"3","exchangeLimit":"1","expendScore":"1280","sort":"3"},
+{"packageId":"320018711","type":"4","exchangeLimit":"15","expendScore":"150","sort":"4"},
+{"packageId":"320018712","type":"5","exchangeLimit":"120","expendScore":"80","sort":"5"},
+{"packageId":"320018713","type":"6","exchangeLimit":"300","expendScore":"50","sort":"6"}
+]
+}
+
+

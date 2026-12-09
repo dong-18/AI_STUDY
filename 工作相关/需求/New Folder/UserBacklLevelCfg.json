@@ -1,0 +1,22 @@
+{
+"UserBacklLevelCfg":
+	[
+		{"type":"2","lv":"1","day":"1","packageId":"32001529"},
+		{"type":"2","lv":"2","day":"2","packageId":"32001530"},
+		{"type":"2","lv":"3","day":"3","packageId":"32001531"},
+		{"type":"2","lv":"4","day":"4","packageId":"32001532"},
+		{"type":"2","lv":"5","day":"5","packageId":"32001533"},
+		{"type":"2","lv":"6","day":"6","packageId":"32001534"},
+		{"type":"2","lv":"7","day":"7","packageId":"32001535"},
+		{"type":"3","lv":"1","day":"1","packageId":"32001519"},
+		{"type":"3","lv":"2","day":"2","packageId":"32001520"},
+		{"type":"3","lv":"3","day":"3","packageId":"32001521"},
+		{"type":"3","lv":"4","day":"4","packageId":"32001522"},
+		{"type":"3","lv":"5","day":"5","packageId":"32001523"},
+		{"type":"3","lv":"6","day":"6","packageId":"32001524"},
+		{"type":"3","lv":"7","day":"7","packageId":"32001525"},
+		{"type":"1","lv":"1","day":"1","packageId":"32001526"},
+		{"type":"1","lv":"2","day":"3","packageId":"32001527"},
+		{"type":"1","lv":"3","day":"5","packageId":"32001528"}
+    ]
+}

@@ -1,0 +1,22 @@
+{
+	"DrawActivityLevelCfg":
+	[
+		{"lv":"1","type":"1","weight":"920","packageId":"320013000"},
+		{"lv":"2","type":"1","weight":"820","packageId":"320013001"},
+		{"lv":"3","type":"1","weight":"820","packageId":"320013002"},
+		{"lv":"4","type":"2","weight":"30","packageId":"320013003"},
+		{"lv":"5","type":"2","weight":"30","packageId":"320013004"},
+		{"lv":"6","type":"2","weight":"35","packageId":"320013005"},
+		{"lv":"7","type":"2","weight":"35","packageId":"320013006"},
+		{"lv":"8","type":"2","weight":"35","packageId":"320013007"},
+		{"lv":"9","type":"3","weight":"40","packageId":"320013008"},
+		{"lv":"10","type":"3","weight":"40","packageId":"320013009"},
+		{"lv":"11","type":"3","weight":"45","packageId":"320013010"},
+		{"lv":"12","type":"3","weight":"45","packageId":"320013011"},
+		{"lv":"13","type":"3","weight":"45","packageId":"320013012"},
+		{"lv":"14","type":"4","weight":"25","packageId":"320013013"},
+		{"lv":"15","type":"4","weight":"25","packageId":"320013014"},
+		{"lv":"16","type":"4","weight":"25","packageId":"320013015"},
+		{"lv":"17","type":"4","weight":"30","packageId":"320013016"}
+	]
+}

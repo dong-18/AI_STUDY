@@ -1,0 +1,10 @@
+{
+"SuppressMatchSpecCfg":
+[
+{"channelId":"1000","id":"1","enterLower":"1","enterUpper":"2","triggerRate":"100","minSeconds":"10","maxSeconds":"15"},
+{"channelId":"1000","id":"2","enterLower":"2","enterUpper":"5","triggerRate":"0","minSeconds":"10","maxSeconds":"15"},
+{"channelId":"1000","id":"3","enterLower":"5","enterUpper":"10","triggerRate":"0","minSeconds":"10","maxSeconds":"15"}
+]
+}
+
+

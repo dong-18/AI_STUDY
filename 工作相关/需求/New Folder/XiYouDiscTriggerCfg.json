@@ -1,0 +1,8 @@
+{
+"XiYouDiscTriggerCfg":
+[
+{"filterOtherSeedForChange":"1","filterRascalCardForChange":"1","filterOriginalCardForChange":"1","filterDiceForChange":"1","xuanCardListWeightMap":{"3":5,"5":10,"16":30,"31":45},"playerMovePowerUpper":"200","initPowerWeightMap":{[0]:100000,[30]:4,[60]:25,[70]:55,[80]:10,[100]:4,[150]:1},"drawColorAddPowerMap":{"11":30,"2":10,"3":10,"7":20,"8":20,"9":20,"10":20},"randomDiceLimit":"6","tangSengSwitch":"0","repeatHitTangSengSeqList":[],"bigHitTangSengTimes":"2","specialEventNeedMove":"1","specialEventBeforeHuWeightMap":{"0":30,"5":5,"6":20,"7":20,"8":15,"9":5,"11":5},"specialEventAfterHuWeightMap":{"0":40,"5":10,"10":35,"4":15},"tangSengMoveNeedTriggerTimes":"12","moveByGahterRateMap":{"0":5,"1":5,"2":5,"3":10,"4":10,"5":10,"6":10,"7":15,"8":15,"9":15,"10":15,"11":15,"12":20},"xiYouTurnTableLineCircleMovePowerMap":{},"discardDiceMoveMap":{"1":[1],"2":[2],"3":[3]},"xiYouLightRoadsBianMap":{"4":0,"15":1,"20":2},"qiYuFanPercentMap":{}}
+]
+}
+
+

@@ -1,0 +1,13 @@
+{
+"PeakRankAwardV2Cfg":
+[
+{"matchId":"1","name":"王者之巅（15天）+6666钻石","rank":"1","awardId":"1002600"},
+{"matchId":"1","name":"天下无双（15天）+4000钻石","rank":"2","awardId":"1002601"},
+{"matchId":"1","name":"勇冠三军（15天）+3000钻石","rank":"3","awardId":"1002602"},
+{"matchId":"1","name":"巅峰精英（15天）+888钻石","rank":"10","awardId":"1002603"},
+{"matchId":"1","name":"120万亿指尖币","rank":"50","awardId":"1002604"},
+{"matchId":"1","name":"60万亿指尖币","rank":"500","awardId":"1002605"}
+]
+}
+
+

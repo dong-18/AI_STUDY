@@ -1,0 +1,22 @@
+ctrl+d退出当前服到root界面选择，logout退出当前服
+ssz+服id，去某个服
+只能用子账号操作su - scmj_phone
+一般是中心服务器-》work-》game 执行autoScp.sh 旧的jar xin的jar（jar包从git库拿master分支的，点击三个点下载）
+操作数据库去中心服，bin目录下
+bin目录下./selectShard.sh 1654404959看用户在哪个库，./lgmysql 3去第三个库
+work目录下loginRedis.sh 2查redis
+work目录下./searchZipGameFile.sh game*.txt.2025-11-09-06.gz 1836014432 2025-11-09
+work目录下./searchGameFile.sh game*.txt.2025-11-13-14 1836014432
+selectUserGameData.sh查用户数据不去库
+./oss_shell.sh sendmsg 32001 -1 0 11001 0 0 "" "DExpansionPlanLevCfg.json"
+
+
+
+从推荐服拿出需要单服的服
+将要更新的包传到服务器
+分发包 ./autoScp.sh platEvent_release_v1_1.02.475.jar platEvent_release_v1_1.02.476.jar 
+调用/home/scmj_phone/shell下 oss_shell脚本./oss_shell.sh 10000 32001 861等到在线人数(第四位)为0时重启单服并加机器人 ssz 861 ; /home/scmj_phone/work目录下 ./restart861.sh;./autoTelRobot_861.sh
+修改UserDataInfo表的命令
+./oss_shell.sh updateUserDataInfoField 32001 1871856068 10006 0 0 Integer20 1773939661（中间两个0是固定值）
+
+sql审核通过后然后再调一下reloadItem,如果要刷新ctrl再调下reloadctrl ./reloadOther.sh LanguageTemplateCfgDA 创业卡

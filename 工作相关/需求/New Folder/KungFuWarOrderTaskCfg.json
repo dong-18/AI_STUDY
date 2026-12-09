@@ -1,0 +1,13 @@
+{
+"KungFuWarOrderTaskCfg":
+[
+{"taskId":"29030","sceneId":"631","revExp":"30"},
+{"taskId":"29031","sceneId":"632","revExp":"40"},
+{"taskId":"29032","sceneId":"633","revExp":"50"},
+{"taskId":"29033","sceneId":"634","revExp":"80"},
+{"taskId":"29034","sceneId":"635","revExp":"90"},
+{"taskId":"29035","sceneId":"636","revExp":"100"}
+]
+}
+
+

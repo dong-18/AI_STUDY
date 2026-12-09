@@ -1,0 +1,8 @@
+{
+    "ContinueRechargeTaskCfg":
+    [
+      {"type":"1","targetPay":"1","desc":"1元福利挡","itemId":"1428","packageId":"320014350"},
+      {"type":"2","targetPay":"6","desc":"6元福利挡","itemId":"1429","packageId":"320014351"},
+      {"type":"3","targetPay":"30","desc":"30元福利挡","itemId":"1430","packageId":"320014352"}
+    ]
+}

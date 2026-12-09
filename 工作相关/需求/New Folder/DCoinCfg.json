@@ -1,0 +1,10 @@
+{
+  "DCoinCfg":
+  [
+    {"appName":"douyin_lite","taskId":"170014","taskKey":"sichuan_mahjong"},
+    {"appName":"novelapp","taskId":"16009","taskKey":"sichuan_mahjong"},
+    {"appName":"reading","taskId":"16009","taskKey":"sichuan_mahjong"},
+    {"appName":"news_article_lite","taskId":"20031","taskKey":"sichuan_mahjong"}
+  ]
+}
+

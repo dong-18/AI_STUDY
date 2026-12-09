@@ -1,0 +1,8 @@
+{
+"IndulgenceShopCfg":
+[
+{"round":"1","idList":[1806,1807,1808,1809,1810],"limitList":[3,3,5,8,10],"limitPay":"3,000","limitRegister":"30","duration":"10","dailyPackageId":"320015920","countdown":"24","keyBonusList":[1957,1958,1959,1960,1961],"keyBonusItemList":[320015921,320015922,320015923,320015924,320015925]}
+]
+}
+
+

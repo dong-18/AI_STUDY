@@ -1,0 +1,14 @@
+{
+"RookieBookCfg":
+[
+{"channelId":"1000","index":"1","taskIdList":[32041,32042,32043,32044,32045,32046,32047,32048,32049],"extraTaskCount":"8","extraTaskAward":"400000213"},
+{"channelId":"1000","index":"2","taskIdList":[32050,32051,32052,32053,32054,32055,32056,32057],"extraTaskCount":"8","extraTaskAward":"400000214"},
+{"channelId":"1000","index":"3","taskIdList":[32058,32059,32060,32061,32062,32063,32064,32065],"extraTaskCount":"8","extraTaskAward":"400000215"},
+{"channelId":"1000","index":"4","taskIdList":[32066,32067,32068,32069,32070,32071,32072,32073],"extraTaskCount":"8","extraTaskAward":"400000216"},
+{"channelId":"1000","index":"5","taskIdList":[32074,32075,32076,32077,32078,32079,32080],"extraTaskCount":"7","extraTaskAward":"400000217"},
+{"channelId":"1000","index":"6","taskIdList":[32081,32082,32083,32084,32085,32086,32087],"extraTaskCount":"7","extraTaskAward":"400000218"},
+{"channelId":"1000","index":"7","taskIdList":[32088,32089,32090,32091,32092,32093,32094],"extraTaskCount":"7","extraTaskAward":"400000219"}
+]
+}
+
+

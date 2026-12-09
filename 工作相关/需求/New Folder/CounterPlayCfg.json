@@ -1,0 +1,14 @@
+{
+"CounterPlayCfg":
+[
+{"gameId":"32001","sceneId":"511","playId":"872","lower":"0","upper":"200","consumeType":"1","goodsId":"11102","winStreakRewardMap":{"2":320011900,"3":320011901,"4":320011902,"5":320011903,"6":320011904},"robotCounterRange":"[5,150]","makeUpMode":"1"},
+{"gameId":"32001","sceneId":"512","playId":"872","lower":"500","upper":"2000","consumeType":"1","goodsId":"11102","roundRewardMap":{"4":320011905},"recommendList":[250,500,1000,2000],"robotCounterRange":"[300,1000]"},
+{"gameId":"32001","sceneId":"513","playId":"872","lower":"2000","upper":"8000","consumeType":"1","goodsId":"11102","roundRewardMap":{"2":320011906},"recommendList":[1000,2000,4000,8000],"robotCounterRange":"[1500,4000]"},
+{"gameId":"32001","sceneId":"521","playId":"873","lower":"0","upper":"200","consumeType":"1","goodsId":"11102","winStreakRewardMap":{"2":320011900,"3":320011901,"4":320011902,"5":320011903,"6":320011904},"robotCounterRange":"[5,150]","makeUpMode":"1"},
+{"gameId":"32001","sceneId":"522","playId":"873","lower":"500","upper":"2000","consumeType":"1","goodsId":"11102","roundRewardMap":{"4":320011905},"recommendList":[250,500,1000,2000],"robotCounterRange":"[300,1000]"},
+{"gameId":"32001","sceneId":"523","playId":"873","lower":"2000","upper":"8000","consumeType":"1","goodsId":"11102","roundRewardMap":{"2":320011906},"recommendList":[1000,2000,4000,8000],"robotCounterRange":"[1500,4000]"},
+{"gameId":"32001","sceneId":"494","playId":"890","lower":"9999999","consumeType":"2","recommendList":[9999999,30000000],"exitAfterGameEnd":"1"}
+]
+}
+
+

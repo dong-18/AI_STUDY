@@ -1,0 +1,71 @@
+syntax = "proto2";
+package PlatEvent;
+//option optimize_for = LITE_RUNTIME;
+option java_package = "com.zengame.proto.game.PlatEvent";
+option java_outer_classname = "GodEggSmashProto";
+import "proto/PlatEvent.proto";
+
+//15007 获得雀神砸蛋挑战初始化信息
+message Req_GetGodEggSmashInfo{
+}
+
+message Rsp_GetGodEggSmashInfo{
+	optional int64 startTime= 1;//活动开始时间
+	optional int64 endTime= 2;//活动结束时间
+	optional int64 rewardTime= 3;//每日奖励领取时间
+	optional int32 dayReward= 4;//每天登陆领取的雀神运数值
+	optional int32 smashValue= 5;//当前雀神运值
+	optional int32 hitNum= 6;//当前可以砸金蛋的次数
+	repeated int32 progressValue= 7;//已领取进度值
+	repeated int32 costCard= 8;//消耗卡的道具id
+  	repeated GodEggSmash_info giftsInfo = 9; //礼包信息
+	optional int32 evolutionPoints= 10;//升级金蛋的临界值（》=生效）
+	repeated ProgressReward_info progressInfo = 11; //进度奖励信息
+	optional int32 flagBuy= 12;//是否在活动期间购买过相关item 0否1是
+	optional EAwardRet ret = 13;
+}
+message ProgressReward_info{
+	optional int32 progressNum= 1;//进度值
+	optional int32 rewardNum= 2;//奖励次数
+}
+message GodEggSmash_info{
+	optional int32 itemId= 1;//礼包id
+  	repeated GoodsInfo goodsInfo = 2; //奖励
+	optional int32 price= 3;//价格
+	optional int32 direction = 4;//方向，0是上边1是下边
+	optional int32 up= 5;//特权等级上限
+	optional int32 down= 6;//特权等级下限
+	optional int32 oldPrice= 7;//原价
+}
+//15008 获取每日奖励
+message Req_GetGodEggSmashReward{
+}
+message Rsp_GetGodEggSmashReward{
+	optional int32 smashValue= 1;//当前雀神运值
+	optional EAwardRet ret = 2;
+}
+//15009 获取进度奖励
+message Req_GetGodEggProgressReward{
+	optional int32 progressNum= 1;//进度值
+}
+message Rsp_GetGodEggProgressReward{
+	optional int32 smashValue= 1;//当前雀神运值
+	optional int32 hitNum= 2;//当前可以砸金蛋的次数
+	optional EAwardRet ret = 3;
+}
+//15024 砸金蛋
+message Req_GetGodEggHitReward{
+}
+message Rsp_GetGodEggHitReward{
+	repeated GoodsInfo goodsInfo = 1; //奖励
+	optional int32 hitNum= 2;//当前可以砸金蛋的次数
+	optional EAwardRet ret = 3;
+}
+//15028 获取入场卡的雀神值
+message Req_GetGodEggCardReward{
+	optional int32 cardId= 1;//卡id
+}
+message Rsp_GetGodEggCardReward{
+	optional int32 smashValue= 1;//当前雀神运值
+	optional EAwardRet ret = 2;
+}

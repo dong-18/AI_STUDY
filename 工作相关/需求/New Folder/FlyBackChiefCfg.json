@@ -1,0 +1,11 @@
+{
+"FlyBackChiefCfg":
+[
+{"id":"1","logOutDay":"15","lastActivateDay":"45","sustainDay":"15","flyBackAward":"320013050","buyMaka":"20","lottoTreasure":"20","buyJewel":"10","vitalityPid":"1","gamePlayNum":"0","singShiftPid":"1","taskIdMap":{"18520":20,"18521":20,"18522":30,"18523":10,"18524":10,"18525":10}},
+{"id":"2","logOutDay":"0","lastActivateDay":"0","sustainDay":"15","flyBackAward":"320013050","buyMaka":"20","lottoTreasure":"20","buyJewel":"10","vitalityPid":"2","gamePlayNum":"0","singShiftPid":"2","taskIdMap":{"18520":20,"18521":20,"18522":30,"18523":10,"18524":10,"18525":10},"checkNewUserPack":"0","flyBackDiamondItemIdStr":"|1468|1469|1470|1471|1472|1473|1474|1475|","flyBackDiamondItemIdStrTow":"|1468|1469|1470|1471|1472|1473|1474|1475|"},
+{"id":"11","logOutDay":"15","lastActivateDay":"45","sustainDay":"15","flyBackAward":"320013050","buyMaka":"20","lottoTreasure":"20","buyJewel":"10","vitalityPid":"11","gamePlayNum":"0","singShiftPid":"11","taskIdMap":{"18520":20,"18521":20,"18522":30,"18523":10,"18524":10,"18525":10}},
+{"id":"12","logOutDay":"15","lastActivateDay":"45","sustainDay":"15","flyBackAward":"620022196","buyMaka":"20","lottoTreasure":"20","buyJewel":"10","vitalityPid":"12","gamePlayNum":"0","singShiftPid":"12","taskIdMap":{"18520":20,"18521":20,"18522":50,"18523":10,"18524":10,"18525":10}}
+]
+}
+
+

@@ -1,0 +1,9 @@
+{
+"GameSectionSceneCfg":
+[
+{"id":"0","gameID":"32001","multiple":"892","sceneID":"541","firstPT":"45","initialRValue":"1500","initialPoint":"35000","lowerSection":"-1","upperSection":"10","lowerR":"-1","upperR":"-1","robotMinR":"1500","robotMaxR":"1600","robotRandomPlayCond":"100|30_3|28_3"},
+{"id":"1","gameID":"32001","multiple":"892","sceneID":"542","firstPT":"75","initialRValue":"1500","initialPoint":"35000","lowerSection":"9","upperSection":"-1","lowerR":"-1","upperR":"-1","robotMinR":"1600","robotMaxR":"1700","robotRandomPlayCond":"100|35_3|33_3"},
+{"id":"2","gameID":"32001","multiple":"892","sceneID":"543","firstPT":"105","initialRValue":"1500","initialPoint":"35000","lowerSection":"16","upperSection":"24","lowerR":"1600","upperR":"-1","robotMinR":"1800","robotMaxR":"2000","robotRandomPlayCond":"100|35_3|35_3"},
+{"id":"3","gameID":"32001","multiple":"892","sceneID":"544","firstPT":"135","initialRValue":"1500","initialPoint":"35000","lowerSection":"21","upperSection":"-1","lowerR":"1700","upperR":"-1","robotMinR":"1700","robotMaxR":"1900","robotRandomPlayCond":"100|40_3|33_3"}
+]
+}

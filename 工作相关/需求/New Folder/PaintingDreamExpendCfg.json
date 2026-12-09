@@ -1,0 +1,17 @@
+{
+"PaintingDreamExpendCfg":
+[
+{"pid":"1","round":"1","singleTimesExpend":"3"},
+{"pid":"1","round":"2","singleTimesExpend":"9"},
+{"pid":"1","round":"3","singleTimesExpend":"15"},
+{"pid":"1","round":"4","singleTimesExpend":"20"},
+{"pid":"1","round":"5","singleTimesExpend":"30"},
+{"pid":"1","round":"6","singleTimesExpend":"40"},
+{"pid":"1","round":"7","singleTimesExpend":"50"},
+{"pid":"1","round":"8","singleTimesExpend":"60"},
+{"pid":"1","round":"9","singleTimesExpend":"70"},
+{"pid":"1","round":"10","singleTimesExpend":"80"}
+]
+}
+
+

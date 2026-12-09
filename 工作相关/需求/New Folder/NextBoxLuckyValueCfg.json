@@ -1,0 +1,11 @@
+{
+"NextBoxLuckyValueCfg":
+[
+{"huntingId":"1","numStr":"10|10","weight":"500"},
+{"huntingId":"1","numStr":"10|20","weight":"400"},
+{"huntingId":"1","numStr":"20|30","weight":"70"},
+{"huntingId":"1","numStr":"30|50","weight":"30"}
+]
+}
+
+

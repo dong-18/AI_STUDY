@@ -1,0 +1,13 @@
+{
+"NextBoxOpenBoxCfg":
+[
+{"huntingId":"3","round":"1","targetNum":"1","lv":"1","desc":"开奖一次","packageId":"320016200"},
+{"huntingId":"3","round":"1","targetNum":"2","lv":"2","desc":"开奖二次","packageId":"320016201"},
+{"huntingId":"3","round":"1","targetNum":"3","lv":"3","desc":"开奖三次","packageId":"320016202"},
+{"huntingId":"3","round":"2","targetNum":"4","lv":"4","desc":"开奖四次","packageId":"320016203"},
+{"huntingId":"3","round":"2","targetNum":"5","lv":"5","desc":"开奖五次","packageId":"320016204"},
+{"huntingId":"3","round":"2","targetNum":"6","lv":"6","desc":"开奖六次","packageId":"320016205"}
+]
+}
+
+

@@ -1,0 +1,8 @@
+{
+"LiveCommonMatchCfg":
+[
+{"mode":"2","playId":"908","totalAward":"10000000000","bail":"5000000000","rounds":"3","roundMin":"5","limits":"100|200","limitRate":"1","rankPointMap":{"10":0,"50":10,"100":50,"200":150,"300":300},"afterRankPoint":"500"}
+]
+}
+
+

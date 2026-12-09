@@ -1,0 +1,70 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.15 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.15">
+  <diagram name="第 1 页" id="doehwpxrTEbp0lesbyzA">
+    <mxGraphModel dx="1434" dy="2013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-3" value="客户端" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="110" y="295" width="100" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-4" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="tt-HLa-mQ8CM9wm7723U-3">
+          <mxGeometry x="45" y="100" width="10" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-5" value="服务器" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="480" y="295" width="100" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-6" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="tt-HLa-mQ8CM9wm7723U-5">
+          <mxGeometry x="45" y="100" width="10" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-7" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="tt-HLa-mQ8CM9wm7723U-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="440" as="sourcePoint" />
+            <mxPoint x="450.5" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-8" value="cmd:200 进enterTable,选房间" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="200" y="418" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-9" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="-190" width="370" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-10" value="服务器" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-170" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="-140" width="320" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-12" value="服务器对象关系" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="390" y="-230" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-13" value="room对象（房间是唯一的，房间号也是如此）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="170" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-14" value="room对象，服务器启动时就会根据配置初始化各个房间，每个房间一般会初始化一个空闲桌子" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="-130" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-15" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="-90" width="223" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-16" value="&lt;br&gt;&lt;div style=&quot;white-space: pre-wrap;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;freeTableList，空闲桌子队列，&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;当等待匹配队列有人，&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;在休息桌子队列为0时使用&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="371.5" y="-80" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-17" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;restTableList休息桌子队列，当等待匹配队列有人，休息桌子有空位时使用&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="-10" width="225" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-18" value="&lt;div style=&quot;white-space-collapse: preserve;&quot; data-line=&quot;true&quot; data-line-index=&quot;0&quot; data-zone-id=&quot;0&quot;&gt;waitEnterList等待匹配队列，当有人选择房间时，就会加入这个队列等待匹配&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="366.5" y="60" width="223.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-19" value="enterTable方法流程（按第一次进入）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="890" y="-230" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-22" value="根据传来的gameId，和sceneId获得房间号，通过这个号码获得room对象" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="895" y="-160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tt-HLa-mQ8CM9wm7723U-23" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="895" y="-50" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

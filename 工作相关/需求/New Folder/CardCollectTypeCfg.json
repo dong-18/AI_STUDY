@@ -1,0 +1,11 @@
+{
+"CardCollectTypeCfg":
+[
+{"cardType":"1","pointNum":"10","silverDust":"2","goldDust":"0"},
+{"cardType":"2","pointNum":"30","silverDust":"6","goldDust":"0"},
+{"cardType":"3","pointNum":"60","silverDust":"18","goldDust":"2"},
+{"cardType":"4","pointNum":"120","silverDust":"90","goldDust":"6"}
+]
+}
+
+

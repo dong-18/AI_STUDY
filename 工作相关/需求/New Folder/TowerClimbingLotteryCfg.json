@@ -1,0 +1,17 @@
+{
+"TowerClimbingLotteryCfg":
+[
+{"round":"1","Level":"1","packageList":[620021392,620021393,620021394,620021395,620021396,620021397,620021398],"upIndexList":[0,2,4],"downIndexList":[],"packageHitWeightList":[10,15,20,5,20,20,10],"rewardLvList":[2,1,2,4,1,2,3]},
+{"round":"1","Level":"2","packageList":[620021399,620021400,620021401,620021402,620021403,620021404],"upIndexList":[0,5],"downIndexList":[2],"packageHitWeightList":[20,17.5,20,7.5,15,20],"rewardLvList":[1,3,2,4,2,2]},
+{"round":"1","Level":"3","packageList":[620021405,620021406,620021407,620021408,620021409],"upIndexList":[2],"downIndexList":[0,4],"packageHitWeightList":[15,10,25,25,25],"rewardLvList":[2,4,2,3,2]},
+{"round":"1","Level":"4","packageList":[620021410,620021411,620021412,620021413],"upIndexList":[2],"downIndexList":[0],"packageHitWeightList":[57.5,12.5,25,5],"rewardLvList":[3,4,2,3]},
+{"round":"1","Level":"5","packageList":[620021414,620021415,620021416],"upIndexList":[],"downIndexList":[0,2],"packageHitWeightList":[25,10,65],"rewardLvList":[4,3,3]},
+{"round":"2","Level":"1","packageList":[620021392,620021393,620021394,620021395,620021396,620021397,620021398],"upIndexList":[0,2,4],"downIndexList":[],"packageHitWeightList":[10,15,20,5,20,20,10],"rewardLvList":[2,1,2,4,1,2,3]},
+{"round":"2","Level":"2","packageList":[620021399,620021400,620021401,620021402,620021403,620021404],"upIndexList":[0,5],"downIndexList":[2],"packageHitWeightList":[20,17.5,20,7.5,15,20],"rewardLvList":[1,3,2,4,2,2]},
+{"round":"2","Level":"3","packageList":[620021405,620021406,620021407,620021408,620021409],"upIndexList":[2],"downIndexList":[0,4],"packageHitWeightList":[15,10,25,25,25],"rewardLvList":[2,4,2,3,2]},
+{"round":"2","Level":"4","packageList":[620021410,620021411,620021412,620021413],"upIndexList":[2],"downIndexList":[0],"packageHitWeightList":[57.5,12.5,25,5],"rewardLvList":[3,4,2,3]},
+{"round":"2","Level":"5","packageList":[620021414,620021415,620021416],"upIndexList":[],"downIndexList":[0,2],"packageHitWeightList":[25,10,65],"rewardLvList":[4,3,3]}
+]
+}
+
+
